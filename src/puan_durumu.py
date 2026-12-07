@@ -41,7 +41,7 @@ def puan_durumu(sezon):
 
 
 if __name__ == "__main__":
-    sezon = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
+    sezon = int(sys.argv[1]) if len(sys.argv) > 1 else 2024
     kalan_hak()
     puan_durumu(sezon)
     
