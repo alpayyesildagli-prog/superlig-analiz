@@ -20,6 +20,9 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | API anahtarı | Windows kullanıcı ortam değişkeni `API_FOOTBALL_KEY` | GitHub Codespaces secret `API_FOOTBALL_KEY` |
 | Terminal | PowerShell | bash |
 
+**Çalışma düzeni (7 Aralık 2026 kararı):** Ana yöntem ev bilgisayarındaki VS Code + Claude Code. Kullanıcı dışarıdayken Claude uygulamasından **Remote Control** ile bu oturuma bağlanır (ev bilgisayarı açık ve uyanık olmalı). Codespaces sadece yedek: gerektiğinde tarayıcıdan açılıp terminal işi yapılır. Codespace'te Claude Code `.devcontainer/devcontainer.json` sayesinde otomatik kurulu gelir, sadece giriş gerekir (giriş sırasında localhost hatası çıkarsa terminaldeki "Browser didn't open?" bağlantısı kullanılır). Konuşmalar cihazlar arasında aktarılmaz; ortak hafıza bu dosya, o yüzden önemli kararlar buraya yazılıp push'lanır.
+- Bazen ev arkadaşının (Alper) ortak yedek bilgisayarından girer. Oradaki VS Code'a Alper'in GitHub'ı bağlı, **dokunulmaz**; kullanıcı tarayıcıda kendi hesabıyla Codespaces kullanır.
+
 **Önemli, ev bilgisayarında hesap ayrımı:** Bu bilgisayarda başka birinin (ev arkadaşının) GitHub girişi ve kendi Instagram projesi var. **Onlara dokunulmayacak.**
 - Bu reponun remote adresi kullanıcı adını içeriyor: `https://alpayyesildagli-prog@github.com/alpayyesildagli-prog/superlig-analiz.git`. Böylece Git Credential Manager bu repo için ayrı bir giriş kullanıyor.
 - Git kimliği **sadece bu repoya özel** (`--global` değil) ayarlı: `user.name=alpayyesildagli-prog`.
@@ -49,7 +52,10 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `src/fikstur_cek.py` | Sezon fikstürünü `data/fikstur_2024.json` dosyasına kaydeder (1 istek) |
 | `src/mac_testi.py` | Tek bir maçın oyuncularını ekrana yazar (test amaçlı) |
 | `src/mac_verisi_cek.py` | Bitmiş maçların oyuncu verisini `data/maclar/2024/<mac_no>.json` olarak kaydeder. **Daha önce çekilmiş maçları atlar**, kaldığı yerden devam eder. Argüman: bir turdaki en fazla maç (varsayılan 90) |
+| `src/tek_mac_tablo.py` | pandas öğrenme adımı: tek maç dosyasını temiz bir tabloya çevirir |
+| `src/sezon_tablosu.py` | **Reyting motoru.** Tüm maçları birleştirir, oyuncu başına sezon tablosu çıkarır, `data/sezon_2024.csv`'ye yazar, dakika şartıyla sıralar. Argüman: minimum dakika (varsayılan 900). Örnek: `python src/sezon_tablosu.py 150` |
 | `.github/workflows/mac_verisi.yml` | GitHub Actions robotu |
+| `.devcontainer/devcontainer.json` | Yeni Codespace'lerde `requirements.txt`'yi ve Claude Code'u (CLI + VS Code eklentisi) otomatik kurar |
 
 ## Robot (GitHub Actions)
 - Her gün **03:15 UTC (TR 06:15)** çalışıyor, `mac_verisi_cek.py`'yi 90 limitle çalıştırıp `data/maclar` klasörünü `github-actions[bot]` adıyla commit'liyor.
@@ -63,12 +69,17 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 - Veri tamamlandıktan sonra robot ya kapatılacak ya da yeni bir göreve uyarlanacak (karar verilmedi).
 
 ## Kullanıcının öğrendikleri (bunları tekrar uzun uzun anlatmaya gerek yok)
-Repo, commit, push, pull, branch, pull request, merge, diff, clone, `.gitignore`, Markdown, JSON, API ve secret, sanal ortam (venv), fonksiyon, döngü, komut argümanı (`sys.argv`), GitHub Actions ve YAML'ın temel yapısı, Codespaces.
+Repo, commit, push, pull, branch, pull request, merge, diff, clone, `.gitignore`, Markdown, JSON, API ve secret, sanal ortam (venv), fonksiyon, döngü, komut argümanı (`sys.argv`), GitHub Actions ve YAML'ın temel yapısı, Codespaces, devcontainer, `pip install`, `requirements.txt`.
+pandas (7 Aralık'ta öğrendi): DataFrame, NaN, index, filtreleme (`tablo[koşul]`, `notna()`), `fillna`, `to_numeric`, `astype(int)`, `groupby().agg()` (first/last/count/sum/mean), `sort_values`, `round`, `head`, `shape`, `to_csv` (`utf-8-sig`), f-string, tek satırlık `if ... else`, `pathlib.Path.glob`.
+Tercih: git işlerini **terminal komutlarıyla** yapmak istiyor (Source Control paneli değil), "hızlı yapmayı öğrenelim".
 
 İş akışı: **branch aç → değiştir → commit → push → pull request → merge → main'e geç → pull.**
 
 ## Sıradaki adımlar
-1. **Reyting analiz motoru (bir sonraki iş, kullanıcı onayı bekleniyor).** `data/maclar/2024/*.json` dosyalarını okuyup oyuncu başına sezon tablosu çıkaracak: ortalama reyting, dakika, gol, asist, ayrıca şut, kilit pas, ikili mücadele gibi detaylar. Bu adımda **pandas** tanıtılacak (yeni kavram). Minimum dakika şartı konacak (örneğin 900 dk).
+1. **Reyting analiz motoru (DEVAM EDİYOR, branch: `reyting-analizi`).** 7 Aralık 2026 durumu: Adım 1–4 bitti ve push'landı (pandas kurulumu, tek maç tablosu, tüm maçları birleştirme + oyuncu başına sezon tablosu, dakika şartı + CSV). 13 maçla test edildi: 402 oyuncu-maç satırı.
+   - **Sıradaki adım 5 (kullanıcıya verildi ama yapılmadı, yeni oturumda baştan tarif et):** `sezon_tablosu.py`'de CSV kaydının hemen üstüne `ga_90` sütunu (`(gol+asist)/dakika*90`, 2 basamak); dosya sonuna 90 dk başına G+A sıralaması (ilk 10) ve pozisyona göre (G, D, M, F) en yüksek reytingli ilk 3. Test: `python src/sezon_tablosu.py 150`.
+   - Sonra: PR aç → merge. Veri tamamlanınca (11 Aralık) `900` ile gerçek sıralama.
+   - Veri tuzakları (kodda çözüldü): `null` → `NaN` → 0; `rating` metin geliyor (`"6.6"`); `passes.accuracy` yüzde değil **isabetli pas sayısı** (doğrulandı: hiçbir kayıtta toplamı geçmiyor); oyuna girmeyenlerin `minutes` değeri `null` (satır silinir); çok kısa oynayanın reytingi `null` olabilir (satır kalır, ortalamada atlanır); sezon ortası transfer için gruplama `oyuncu_id` ile, takım `last`.
    - Not: reytingler API-Football'un kendi formülü; Sofascore/FotMob ile karşılaştırılmamalı, paylaşımda kaynak belirtilmeli.
    - Maç dosyalarında oyuna girmeyen yedeklerin `rating` değeri `null`.
 2. **Transferler (done deal).** API'nin `/transfers?team=ID` uç noktası; önce ücretsiz planda çalışıp çalışmadığı 1 istekle test edilecek. Bonservis bedelleri çoğunlukla boş geliyor. Bedel için resmi kaynak **KAP** (BJK, FB, GS ve TS borsada işlem görüyor). Transferler haber gibi değil, kadro mühendisliği analizi olarak kullanılacak: gelen oyuncuların önceki sezon reytingleri, yaş profili değişimi.
