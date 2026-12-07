@@ -1,4 +1,5 @@
-import json
+import json 
+import sys
 from pathlib import Path
 import pandas as pd
 
@@ -56,5 +57,13 @@ sezon = tablo.groupby("oyuncu_id").agg(
 sezon["reyting"] = sezon["reyting"].round(2)
 sezon = sezon.sort_values("reyting", ascending=False)
 
-print("Oyuncu sayısı:", len(sezon))
-print(sezon[["oyuncu", "takim", "mac", "dakika", "reyting", "gol", "asist"]].head(10))
+# Tüm oyuncuları CSV'ye kaydet
+sezon.to_csv("data/sezon_2024.csv", encoding="utf-8-sig")
+print("Kaydedildi: data/sezon_2024.csv,", len(sezon), "oyuncu")
+
+# Dakika şartıyla sıralama
+MIN_DAKIKA = int(sys.argv[1]) if len(sys.argv) > 1 else 900
+liste = sezon[sezon["dakika"] >= MIN_DAKIKA]
+
+print(f"En az {MIN_DAKIKA} dakika oynayan: {len(liste)} oyuncu")
+print(liste[["oyuncu", "takim", "mac", "dakika", "reyting", "gol", "asist"]].head(10))
