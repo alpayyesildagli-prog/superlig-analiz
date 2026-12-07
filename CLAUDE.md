@@ -1,0 +1,75 @@
+# superlig-analiz: Claude için proje notları
+
+Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi, alınan kararlar ve çalışma kuralları burada.
+
+## Kullanıcı ve çalışma tarzı
+- Kullanıcı yazılıma **sıfırdan** başladı. Amacı VS Code, Git/GitHub ve otomasyon (GitHub Actions) öğrenmek. Bu proje bir **öğrenme projesi**; amaç sadece kodun çalışması değil, kullanıcının ne yaptığını anlaması.
+- İletişim **Türkçe**. Samimi ama net ve doğrudan; laf kalabalığı yok.
+- **Her mesajda tek bir iş.** Birden fazla adımı aynı anda yığma; kullanıcı "kafamı karıştırıyorsun" uyarısı yaptı.
+- Kullanıcının daha önce görmediği **hiçbir kavramı bildiğini varsayma.** Yeni bir terim çıkınca önce kısaca ne olduğunu açıkla ("Yeni kavram: ...").
+- Kullanıcının görmediği bir şeyi ("data klasörü açmıştık" gibi) yapılmış sayma.
+- Kodu kullanıcının kendisinin yazıp/yapıştırıp çalıştırması, commit'lemesi tercih ediliyor; komutları tek tek ve ne işe yaradıklarıyla birlikte ver.
+- VS Code arayüzü Victus'ta İngilizce; iş bilgisayarında tarayıcı çevirisi yüzünden Türkçe görünebiliyor. Buton adlarında gerekirse ikisini birden yaz.
+- Kullanıcı Beşiktaşlı. Analizler tarafsız kalmalı.
+
+## Çalışma ortamları
+| | Ev (HP Victus, Windows 11) | İş bilgisayarı |
+|---|---|---|
+| Nerede | `C:\Users\alpay\Projeler\superlig-analiz`, yerel VS Code | Tarayıcıda GitHub Codespaces (kurulum yok) |
+| Python | Projeye özel sanal ortam: `.venv` (Python 3.14). Terminalde `(.venv)` yoksa: `.venv\Scripts\Activate.ps1` | Codespace içinde hazır |
+| API anahtarı | Windows kullanıcı ortam değişkeni `API_FOOTBALL_KEY` | GitHub Codespaces secret `API_FOOTBALL_KEY` |
+| Terminal | PowerShell | bash |
+
+**Önemli, ev bilgisayarında hesap ayrımı:** Bu bilgisayarda başka birinin (ev arkadaşının) GitHub girişi ve kendi Instagram projesi var. **Onlara dokunulmayacak.**
+- Bu reponun remote adresi kullanıcı adını içeriyor: `https://alpayyesildagli-prog@github.com/alpayyesildagli-prog/superlig-analiz.git`. Böylece Git Credential Manager bu repo için ayrı bir giriş kullanıyor.
+- Git kimliği **sadece bu repoya özel** (`--global` değil) ayarlı: `user.name=alpayyesildagli-prog`.
+- `git config --global` ile kimlik ayarlama, kayıtlı Windows kimlik bilgilerini (cmdkey) silme, ev arkadaşının girişini değiştirme.
+
+## Veri kaynağı: API-Football (ücretsiz plan)
+- Base URL `https://v3.football.api-sports.io`, header `x-apisports-key`. Süper Lig `league=203`.
+- **Ücretsiz planın sınırları (test edilerek bulundu):**
+  - Sadece **2022–2024 sezonları**. Güncel sezon (2026) için hata veriyor: `Free plans do not have access to this season, try from 2022 to 2024.` Bu yüzden çalışılan sezon **2024 (2024-25)**.
+  - Günde **100 istek**, dakikada ~10 istek (istekler arası 7 sn bekleme kullanılıyor).
+  - Sayfalı uç noktalarda **en fazla 3 sayfa** (`page` ≤ 3).
+- 2024-25 Süper Lig'de **19 takım**, takım başına 36 maç, toplam **342 maç**.
+- Günlük kota **00:00 UTC'de (TR 03:00) sıfırlanıyor.**
+
+## Alınan kararlar ve nedenleri
+1. **`/players` uç noktası yetersiz çıktı.** Ligin tamamı 3 sayfa sınırına takıldı. Takım takım çekildi (`src/oyuncu_cek.py`), ama 8 takımda kadro 60'ı aştığı için eksik kaldı. `src/kontrol.py` ile dakika toplamları kontrol edildi (beklenen 36 × 990 = 35.640): Fenerbahçe %60, Trabzonspor %70, Beşiktaş %84. Livaković, Szymański, En-Nesyri gibi as oyuncular eksikti. **Sonuç: `data/oyuncular_2024.json` güvenilir değil, analizde kullanılmayacak.**
+2. **Çözüm: maç maç veri.** `/fixtures/players?fixture=ID` her maçın tüm oyuncu istatistiklerini veriyor (dakika, reyting, gol, asist, şut, pas, ikili mücadele, kart...). 342 istek gerekiyor; günde 90'ar istekle 4 güne bölündü.
+3. **Logo, oyuncu fotoğrafı ve maç görüntüsü kullanılmayacak** (marka ve telif hakkı). Görseller kendi tasarımımız olacak: takım adları metin olarak, kulüp renkleri, grafikler. Hedef ileride bir Instagram istatistik sayfası.
+
+## Dosyalar
+| Dosya | Ne yapar |
+|---|---|
+| `src/puan_durumu.py` | Puan durumunu ekrana yazar (varsayılan sezon 2024) |
+| `src/veri_cek.py` | Puan durumunu `data/puan_durumu_2024.json` dosyasına kaydeder |
+| `src/oyuncu_cek.py` | Eski yöntem (takım bazlı oyuncu listesi). Eksik veri verir, kullanılmıyor |
+| `src/kontrol.py` | Oyuncu verisinin eksiksizliğini dakika toplamıyla kontrol eder (API isteği atmaz) |
+| `src/fikstur_cek.py` | Sezon fikstürünü `data/fikstur_2024.json` dosyasına kaydeder (1 istek) |
+| `src/mac_testi.py` | Tek bir maçın oyuncularını ekrana yazar (test amaçlı) |
+| `src/mac_verisi_cek.py` | Bitmiş maçların oyuncu verisini `data/maclar/2024/<mac_no>.json` olarak kaydeder. **Daha önce çekilmiş maçları atlar**, kaldığı yerden devam eder. Argüman: bir turdaki en fazla maç (varsayılan 90) |
+| `.github/workflows/mac_verisi.yml` | GitHub Actions robotu |
+
+## Robot (GitHub Actions)
+- Her gün **03:15 UTC (TR 06:15)** çalışıyor, `mac_verisi_cek.py`'yi 90 limitle çalıştırıp `data/maclar` klasörünü `github-actions[bot]` adıyla commit'liyor.
+- Elle çalıştırma: Actions → "Günlük maç verisi" → Run workflow (limit girilebilir).
+- Anahtar repo Actions secret'ı olan `API_FOOTBALL_KEY`'den geliyor.
+- 7 Aralık 2026 itibarıyla 13/342 maç çekildi. Tahmini tamamlanma **11 Aralık 2026**.
+- **Kurallar:**
+  - `mac_verisi_cek.py` **elle çalıştırılmayacak**, yoksa robotla çakışır.
+  - TR 03:00–06:15 arası API kullanılmayacak, robotun kotası yenmesin.
+  - Bot her gün commit attığı için, **çalışmaya başlarken önce `git pull`.**
+- Veri tamamlandıktan sonra robot ya kapatılacak ya da yeni bir göreve uyarlanacak (karar verilmedi).
+
+## Kullanıcının öğrendikleri (bunları tekrar uzun uzun anlatmaya gerek yok)
+Repo, commit, push, pull, branch, pull request, merge, diff, clone, `.gitignore`, Markdown, JSON, API ve secret, sanal ortam (venv), fonksiyon, döngü, komut argümanı (`sys.argv`), GitHub Actions ve YAML'ın temel yapısı, Codespaces.
+
+İş akışı: **branch aç → değiştir → commit → push → pull request → merge → main'e geç → pull.**
+
+## Sıradaki adımlar
+1. **Reyting analiz motoru (bir sonraki iş, kullanıcı onayı bekleniyor).** `data/maclar/2024/*.json` dosyalarını okuyup oyuncu başına sezon tablosu çıkaracak: ortalama reyting, dakika, gol, asist, ayrıca şut, kilit pas, ikili mücadele gibi detaylar. Bu adımda **pandas** tanıtılacak (yeni kavram). Minimum dakika şartı konacak (örneğin 900 dk).
+   - Not: reytingler API-Football'un kendi formülü; Sofascore/FotMob ile karşılaştırılmamalı, paylaşımda kaynak belirtilmeli.
+   - Maç dosyalarında oyuna girmeyen yedeklerin `rating` değeri `null`.
+2. **Transferler (done deal).** API'nin `/transfers?team=ID` uç noktası; önce ücretsiz planda çalışıp çalışmadığı 1 istekle test edilecek. Bonservis bedelleri çoğunlukla boş geliyor. Bedel için resmi kaynak **KAP** (BJK, FB, GS ve TS borsada işlem görüyor). Transferler haber gibi değil, kadro mühendisliği analizi olarak kullanılacak: gelen oyuncuların önceki sezon reytingleri, yaş profili değişimi.
+3. Diğer fikirler: Instagram formatında (1080×1350) puan durumu görseli (matplotlib), proje toparlama (tekrar eden API ayarlarını ortak bir modüle almak, eski `oyuncu_cek.py` / `oyuncular_2024.json` / `mac_testi.py` dosyalarını kaldırmak), robot için Telegram bildirimi, GitHub Pages panosu.
