@@ -1,0 +1,41 @@
+name: Günlük maç verisi
+
+on:
+  schedule:
+    - cron: "15 3 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Bu turda çekilecek en fazla maç sayısı"
+        default: "90"
+
+permissions:
+  contents: write
+
+jobs:
+  veri-cek:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v5
+
+      - name: Python kur
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Kütüphaneleri kur
+        run: pip install -r requirements.txt
+
+      - name: Maç verisini çek
+        run: python src/mac_verisi_cek.py ${{ inputs.limit || '90' }}
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/maclar
+          git diff --cached --quiet || git commit -m "Maç verisi güncellendi"
+          git push
