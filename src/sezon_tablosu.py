@@ -56,7 +56,8 @@ sezon = tablo.groupby("oyuncu_id").agg(
 
 sezon["reyting"] = sezon["reyting"].round(2)
 sezon = sezon.sort_values("reyting", ascending=False)
-
+# 90 dakika başına gol+asist
+sezon["ga_90"] = ((sezon["gol"] + sezon["asist"]) / sezon["dakika"] * 90).round(2)
 # Tüm oyuncuları CSV'ye kaydet
 sezon.to_csv("data/sezon_2024.csv", encoding="utf-8-sig")
 print("Kaydedildi: data/sezon_2024.csv,", len(sezon), "oyuncu")
@@ -67,3 +68,10 @@ liste = sezon[sezon["dakika"] >= MIN_DAKIKA]
 
 print(f"En az {MIN_DAKIKA} dakika oynayan: {len(liste)} oyuncu")
 print(liste[["oyuncu", "takim", "mac", "dakika", "reyting", "gol", "asist"]].head(10))
+print("\n90 dakika başına gol+asist:")
+print(liste.sort_values("ga_90", ascending=False)[["oyuncu", "takim", "dakika", "gol", "asist", "ga_90"]].head(10))
+
+print("\nPozisyona göre en yüksek reyting:")
+for poz in ["G", "D", "M", "F"]:
+    print(f"\n{poz}:")
+    print(liste[liste["pozisyon"] == poz][["oyuncu", "takim", "reyting"]].head(3))
