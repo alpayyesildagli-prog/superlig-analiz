@@ -32,10 +32,16 @@ jobs:
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
 
+      - name: Takım istatistiklerini (xG) çek
+        run: python src/takim_ist_cek.py 90
+        continue-on-error: true  # bu adım hata verse de oyuncu verisi kaydedilsin
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+
       - name: Değişiklikleri kaydet
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/maclar
+          git add data/maclar data/takim_ist
           git diff --cached --quiet || git commit -m "Maç verisi güncellendi"
           git push
