@@ -2,6 +2,12 @@
 
 Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi, alınan kararlar ve çalışma kuralları burada.
 
+## Ürün hedefi (8 Aralık 2026'da netleşti)
+**2024-25 verisi sadece prototip.** Asıl hedef: **2026 sezonunu (güncel sezon) gün gün** işleyip Instagram'da yayınlamak. Bu yüzden:
+- Kaynak seçerken "tek seferlik indirme" değil, **sürekli/günlük çalışan, yayına izin veren** kaynak düşünülmeli. 2026 için zaten ücretli plan gerekecek (API-Football ücretsiz planı güncel sezonu vermiyor); prototipin amacı hangi servise para verileceğine veriyle karar vermek.
+- Prototipte **ücretsiz denenebilecek her şey denenmeli.**
+- **Kazıma (scraping) yok:** Sofascore/FotMob vb. kullanım koşulları yasaklıyor, xG/xA lisanslı veri (FBref Ocak 2026'da Opta'nın talebiyle tüm gelişmiş istatistikleri kaldırdı). Günlük + herkese açık yayın en riskli senaryo.
+
 ## Kullanıcı ve çalışma tarzı
 - Kullanıcı yazılıma **sıfırdan** başladı. Amacı VS Code, Git/GitHub ve otomasyon (GitHub Actions) öğrenmek. Bu proje bir **öğrenme projesi**; amaç sadece kodun çalışması değil, kullanıcının ne yaptığını anlaması.
 - İletişim **Türkçe**. Samimi ama net ve doğrudan; laf kalabalığı yok.
@@ -54,6 +60,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `src/mac_verisi_cek.py` | Bitmiş maçların oyuncu verisini `data/maclar/2024/<mac_no>.json` olarak kaydeder. **Daha önce çekilmiş maçları atlar**, kaldığı yerden devam eder. Argüman: bir turdaki en fazla maç (varsayılan 90) |
 | `src/tek_mac_tablo.py` | pandas öğrenme adımı: tek maç dosyasını temiz bir tabloya çevirir |
 | `src/sezon_tablosu.py` | **Reyting motoru.** Tüm maçları birleştirir, oyuncu başına sezon tablosu çıkarır, `data/sezon_2024.csv`'ye yazar, dakika şartıyla sıralar. Argüman: minimum dakika (varsayılan 900). Örnek: `python src/sezon_tablosu.py 150` |
+| `src/xg_testi.py` | Tek maçın **takım** istatistiklerini (`/fixtures/statistics`) yazar, 1 istek. xG'nin varlığını kanıtlamak için yazıldı |
 | `.github/workflows/mac_verisi.yml` | GitHub Actions robotu |
 | `.devcontainer/devcontainer.json` | Yeni Codespace'lerde `requirements.txt`'yi ve Claude Code'u (CLI + VS Code eklentisi) otomatik kurar |
 
@@ -66,7 +73,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
   - `mac_verisi_cek.py` **elle çalıştırılmayacak**, yoksa robotla çakışır.
   - TR 03:00–06:15 arası API kullanılmayacak, robotun kotası yenmesin.
   - Bot her gün commit attığı için, **çalışmaya başlarken önce `git pull`.**
-- Veri tamamlandıktan sonra robot ya kapatılacak ya da yeni bir göreve uyarlanacak (karar verilmedi).
+- Veri tamamlandıktan sonra robot ya kapatılacak ya da yeni bir göreve uyarlanacak. **Güçlü aday (8 Aralık):** 342 maçın `/fixtures/statistics` verisini (takım xG dahil) çekmek, yine günde ~90 istek.
 
 ## Kullanıcının öğrendikleri (bunları tekrar uzun uzun anlatmaya gerek yok)
 Repo, commit, push, pull, branch, pull request, merge, diff, clone, `.gitignore`, Markdown, JSON, API ve secret, sanal ortam (venv), fonksiyon, döngü, komut argümanı (`sys.argv`), GitHub Actions ve YAML'ın temel yapısı, Codespaces, devcontainer, `pip install`, `requirements.txt`.
@@ -82,5 +89,11 @@ Tercih: git işlerini **terminal komutlarıyla** yapmak istiyor (Source Control 
    - Veri tuzakları (kodda çözüldü): `null` → `NaN` → 0; `rating` metin geliyor (`"6.6"`); `passes.accuracy` yüzde değil **isabetli pas sayısı** (doğrulandı: hiçbir kayıtta toplamı geçmiyor); oyuna girmeyenlerin `minutes` değeri `null` (satır silinir); çok kısa oynayanın reytingi `null` olabilir (satır kalır, ortalamada atlanır); sezon ortası transfer için gruplama `oyuncu_id` ile, takım `last`.
    - Not: reytingler API-Football'un kendi formülü; Sofascore/FotMob ile karşılaştırılmamalı, paylaşımda kaynak belirtilmeli.
    - Maç dosyalarında oyuna girmeyen yedeklerin `rating` değeri `null`.
-2. **Transferler (done deal).** API'nin `/transfers?team=ID` uç noktası; önce ücretsiz planda çalışıp çalışmadığı 1 istekle test edilecek. Bonservis bedelleri çoğunlukla boş geliyor. Bedel için resmi kaynak **KAP** (BJK, FB, GS ve TS borsada işlem görüyor). Transferler haber gibi değil, kadro mühendisliği analizi olarak kullanılacak: gelen oyuncuların önceki sezon reytingleri, yaş profili değişimi.
-3. Diğer fikirler: Instagram formatında (1080×1350) puan durumu görseli (matplotlib), proje toparlama (tekrar eden API ayarlarını ortak bir modüle almak, eski `oyuncu_cek.py` / `oyuncular_2024.json` / `mac_testi.py` dosyalarını kaldırmak), robot için Telegram bildirimi, GitHub Pages panosu.
+2. **xG / xA (8 Aralık araştırması).**
+   - **API-Football takım xG'si VAR** (ücretsiz plan, Süper Lig 2024 test edildi): `/fixtures/statistics?fixture=ID` → `expected_goals` (örn. 0.76) ve `goals_prevented` (kaleci, örn. -0.86). Maç başına 1 istek. İçerik fikirleri: xG'ye göre "hak eden" puan durumu, şanslı/şanssız takımlar, üretilen/izin verilen xG.
+   - **Oyuncu xG / xA API-Football'da YOK** (`/fixtures/players`'ta alan yok). Şimdilik vekil ölçü: 90 dk başına kilit pas, paylaşımda "fırsat yaratma" diye adlandırılacak, xA denmeyecek.
+   - Oyuncu xG için en somut ücretli aday **Sportmonks xG Basic eklentisi** (oyuncu xG + şut bazında xG; temel paket üstüne ayrıca ücretli; ücretsiz planda yok). Süper Lig'de xA olup olmadığı ve fiyat **doğrulanmadı**, sitesinden/destekten teyit edilecek. TheStatsAPI, Goal API: xA doğrulanmadı.
+   - Kendi xG modelimiz (StatsBomb açık verisiyle eğitilebilir) için Süper Lig **şut koordinatı** gerekiyor; ücretsiz kaynakta yok.
+   - **Adım 6 (verildi, henüz yapılmadı):** `sezon_tablosu.py`'ye faul, sarı/kırmızı kart; `kilit_pas_90`, `faul_90`, `kart`; sıralamalar: orta saha kilit pas/90, defans faul/90, en çok kart, en az kart (eşitlikte çok oynayan önde, `sort_values(["kart","dakika"], ascending=[True, False])`).
+3. **Transferler (done deal).** API'nin `/transfers?team=ID` uç noktası; önce ücretsiz planda çalışıp çalışmadığı 1 istekle test edilecek. Bonservis bedelleri çoğunlukla boş geliyor. Bedel için resmi kaynak **KAP** (BJK, FB, GS ve TS borsada işlem görüyor). Transferler haber gibi değil, kadro mühendisliği analizi olarak kullanılacak: gelen oyuncuların önceki sezon reytingleri, yaş profili değişimi.
+4. Diğer fikirler: Instagram formatında (1080×1350) puan durumu görseli (matplotlib), proje toparlama (tekrar eden API ayarlarını ortak bir modüle almak, eski `oyuncu_cek.py` / `oyuncular_2024.json` / `mac_testi.py` dosyalarını kaldırmak), robot için Telegram bildirimi, GitHub Pages panosu.
