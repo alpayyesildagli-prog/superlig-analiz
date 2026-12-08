@@ -15,6 +15,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 - Kullanıcının daha önce görmediği **hiçbir kavramı bildiğini varsayma.** Yeni bir terim çıkınca önce kısaca ne olduğunu açıkla ("Yeni kavram: ...").
 - Kullanıcının görmediği bir şeyi ("data klasörü açmıştık" gibi) yapılmış sayma.
 - Kodu kullanıcının kendisinin yazıp/yapıştırıp çalıştırması, commit'lemesi tercih ediliyor; komutları tek tek ve ne işe yaradıklarıyla birlikte ver.
+- **İş bölümü "duruma göre" (8 Aralık):** Yeni bir şey öğrenecekse kullanıcı yapar; rutin/tekrar işleri kullanıcı isterse Claude kendisi yapar ve sadece kararları sorar. Claude yaparken de aynı akış: branch → küçük, anlamlı commit'ler → push → kullanıcıya PR linki (merge'ü kullanıcı yapar; ev bilgisayarında `gh` yok). Kullanıcı Codespace'ten `git pull`/`git log` ile izleyebilir.
 - VS Code arayüzü Victus'ta İngilizce; iş bilgisayarında tarayıcı çevirisi yüzünden Türkçe görünebiliyor. Buton adlarında gerekirse ikisini birden yaz.
 - Kullanıcı Beşiktaşlı. Analizler tarafsız kalmalı.
 
@@ -60,6 +61,9 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `src/mac_verisi_cek.py` | Bitmiş maçların oyuncu verisini `data/maclar/2024/<mac_no>.json` olarak kaydeder. **Daha önce çekilmiş maçları atlar**, kaldığı yerden devam eder. Argüman: bir turdaki en fazla maç (varsayılan 90) |
 | `src/tek_mac_tablo.py` | pandas öğrenme adımı: tek maç dosyasını temiz bir tabloya çevirir |
 | `src/sezon_tablosu.py` | **Reyting motoru.** Tüm maçları birleştirir, oyuncu başına sezon tablosu çıkarır, `data/sezon_2024.csv`'ye yazar, dakika şartıyla sıralar. Argüman: minimum dakika (varsayılan 900). Örnek: `python src/sezon_tablosu.py 150` |
+| `src/takim_ist_cek.py` | Bitmiş maçların **takım istatistiklerini** (xG dahil, `/fixtures/statistics`) `data/takim_ist/2024/<mac_no>.json` olarak kaydeder. Atlayarak devam eder. Başta `/status` ile kalan kotaya bakar (kotadan düşmez, ama sayaç gecikmeli güncellenebiliyor), en fazla `kalan - 1` çeker. Robot bunu oyuncu verisinden sonra çalıştırır; elle çalıştırmak serbest ama TR 03:00–06:15 arası değil |
+| `src/takim_xg.py` | Takım xG analizi: `data/takim_xg_2024.csv` (xG/xGA ve gerçek golle fark), `data/xpts_2024.csv` (hak eden puan durumu: maç başına Poisson ile beklenen puan), `data/ic_dis_2024.csv` (iç saha/deplasman). API isteği atmaz |
+| `src/kaleci.py` | Kaleci kurtarış yüzdesi (oyuncu verisinden: kurtarış / (kurtarış + yenilen)), `data/kaleci_2024.csv`. Argüman: min dakika (varsayılan 900) |
 | `src/xg_testi.py` | Tek maçın **takım** istatistiklerini (`/fixtures/statistics`) yazar, 1 istek. xG'nin varlığını kanıtlamak için yazıldı |
 | `.github/workflows/mac_verisi.yml` | GitHub Actions robotu |
 | `.devcontainer/devcontainer.json` | Yeni Codespace'lerde `requirements.txt`'yi ve Claude Code'u (CLI + VS Code eklentisi) otomatik kurar |
@@ -73,7 +77,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
   - `mac_verisi_cek.py` **elle çalıştırılmayacak**, yoksa robotla çakışır.
   - TR 03:00–06:15 arası API kullanılmayacak, robotun kotası yenmesin.
   - Bot her gün commit attığı için, **çalışmaya başlarken önce `git pull`.**
-- Veri tamamlandıktan sonra robot ya kapatılacak ya da yeni bir göreve uyarlanacak. **Güçlü aday (8 Aralık):** 342 maçın `/fixtures/statistics` verisini (takım xG dahil) çekmek, yine günde ~90 istek.
+- **8 Aralık'tan itibaren ikinci görev:** oyuncu verisinden sonra `takim_ist_cek.py` kalan kotayla takım istatistiklerini çeker (`continue-on-error`, hata verse de oyuncu verisi commit'lenir). Oyuncu verisi bitince (11 Aralık) bütün kota buna kalır; takım verisi tahminen ~15 Aralık'ta tamamlanır. Sonrasında robotun kapatılması ya da 2026'ya uyarlanması kararı açık.
 
 ## Kullanıcının öğrendikleri (bunları tekrar uzun uzun anlatmaya gerek yok)
 Repo, commit, push, pull, branch, pull request, merge, diff, clone, `.gitignore`, Markdown, JSON, API ve secret, sanal ortam (venv), fonksiyon, döngü, komut argümanı (`sys.argv`), GitHub Actions ve YAML'ın temel yapısı, Codespaces, devcontainer, `pip install`, `requirements.txt`.
@@ -90,7 +94,7 @@ Tercih: git işlerini **terminal komutlarıyla** yapmak istiyor (Source Control 
    - Not: reytingler API-Football'un kendi formülü; Sofascore/FotMob ile karşılaştırılmamalı, paylaşımda kaynak belirtilmeli.
    - Maç dosyalarında oyuna girmeyen yedeklerin `rating` değeri `null`.
 2. **xG / xA (8 Aralık araştırması).**
-   - **API-Football takım xG'si VAR** (ücretsiz plan, Süper Lig 2024 test edildi): `/fixtures/statistics?fixture=ID` → `expected_goals` (örn. 0.76) ve `goals_prevented` (kaleci, örn. -0.86). Maç başına 1 istek. İçerik fikirleri: xG'ye göre "hak eden" puan durumu, şanslı/şanssız takımlar, üretilen/izin verilen xG.
+   - **API-Football takım xG'si VAR** (ücretsiz plan, Süper Lig 2024 test edildi): `/fixtures/statistics?fixture=ID` → `expected_goals` (örn. 0.76). **`goals_prevented` HATALI:** her maçta iki takıma aynı değer geliyor, kullanılmıyor; kaleci için kurtarış yüzdesi seçildi (kullanıcı kararı). Takım xG boru hattı kuruldu (`takim_ist_cek.py`, `takim_xg.py`, `kaleci.py`); kullanıcı dört çıktının hepsini ayrı ayrı istedi. Maç başına 1 istek. İçerik fikirleri: xG'ye göre "hak eden" puan durumu, şanslı/şanssız takımlar, üretilen/izin verilen xG.
    - **Oyuncu xG / xA API-Football'da YOK** (`/fixtures/players`'ta alan yok). Şimdilik vekil ölçü: 90 dk başına kilit pas, paylaşımda "fırsat yaratma" diye adlandırılacak, xA denmeyecek.
    - Oyuncu xG için en somut ücretli aday **Sportmonks xG Basic eklentisi** (oyuncu xG + şut bazında xG; temel paket üstüne ayrıca ücretli; ücretsiz planda yok). Süper Lig'de xA olup olmadığı ve fiyat **doğrulanmadı**, sitesinden/destekten teyit edilecek. TheStatsAPI, Goal API: xA doğrulanmadı.
    - Kendi xG modelimiz (StatsBomb açık verisiyle eğitilebilir) için Süper Lig **şut koordinatı** gerekiyor; ücretsiz kaynakta yok.
