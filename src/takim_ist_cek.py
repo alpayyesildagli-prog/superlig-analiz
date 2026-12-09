@@ -35,6 +35,9 @@ def bitmis_maclar(sezon):
 
 def kalan_kota():
     cevap = requests.get(f"{BASE_URL}/status", headers=HEADERS, timeout=30).json()
+    if cevap["errors"]:  # kota dolunca /status da hata döndürüyor
+        print("Kota bilgisi alınamadı:", cevap["errors"])
+        return 0
     istekler = cevap["response"]["requests"]
     return istekler["limit_day"] - istekler["current"]
 
