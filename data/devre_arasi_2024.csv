@@ -1,20 +1,20 @@
-﻿takim,devre_sira,mac,puan,devre_puani,geri_donus,kacan_galibiyet,ikinci_yari_etkisi,gercek_sira,sira_farki
-Galatasaray,1,36,95,82,1,2,13,1,0
-Fenerbahçe,2,36,84,67,5,2,17,2,0
-Beşiktaş,3,36,62,62,1,4,0,4,1
-Göztepe,4,36,50,61,0,6,-11,8,4
-Eyüpspor,5,36,53,57,1,3,-4,6,1
-Samsunspor,6,36,64,56,3,3,8,3,-3
-Alanyaspor,7,36,45,49,1,5,-4,12,5
-Trabzonspor,8,36,51,49,0,2,2,7,-1
-Kasımpaşa,9,36,47,45,2,6,2,10,1
-Başakşehir,10,36,54,44,2,2,10,5,-5
-Kayserispor,11,36,45,43,0,2,2,12,1
-Konyaspor,12,36,46,42,2,4,4,11,-1
-Bodrum FK,13,36,37,41,0,3,-4,16,3
-Hatayspor,14,36,26,41,0,7,-15,18,4
-Gaziantep FK,15,36,45,39,1,3,6,12,-3
-Rizespor,16,36,49,39,2,3,10,9,-7
-Antalyaspor,17,36,44,33,2,1,11,15,-2
-Adana Demirspor,18,36,14,25,2,5,-11,19,1
-Sivasspor,19,36,35,25,3,1,10,17,-2
+﻿takim,devre_sira,mac,puan,devre_puani,geri_donus,kacan_galibiyet,averaj,atilan,devre_averaj,devre_atilan,ikinci_yari_etkisi,gercek_sira,sira_farki
+Galatasaray,1,36,95,82,1,2,58,89,34,45,13,1,0
+Fenerbahçe,2,36,84,67,5,2,51,90,19,37,17,2,0
+Beşiktaş,3,36,62,62,1,4,23,59,14,32,0,4,1
+Göztepe,4,36,50,61,0,6,9,59,10,30,-11,8,4
+Eyüpspor,5,36,53,57,1,3,5,52,13,25,-4,6,1
+Samsunspor,6,36,64,56,3,3,14,55,5,21,8,3,-3
+Trabzonspor,7,36,51,49,0,2,13,58,7,25,2,7,0
+Alanyaspor,8,36,45,49,1,5,-7,43,-1,23,-4,13,5
+Kasımpaşa,9,36,47,45,2,6,-1,62,-5,23,2,10,1
+Başakşehir,10,36,54,44,2,2,4,60,-1,25,10,5,-5
+Kayserispor,11,36,45,43,0,2,-12,45,-8,18,2,14,3
+Konyaspor,12,36,46,42,2,4,-5,45,-4,20,4,11,-1
+Hatayspor,13,36,26,41,0,7,-27,47,-3,28,-15,18,5
+Bodrum FK,14,36,37,41,0,3,-17,26,-11,12,-4,16,2
+Gaziantep FK,15,36,45,39,1,3,-5,45,-4,20,6,12,-3
+Rizespor,16,36,49,39,2,3,-6,52,-7,17,10,9,-7
+Antalyaspor,17,36,44,33,2,1,-25,37,-16,16,11,15,-2
+Sivasspor,18,36,35,25,3,1,-16,44,-18,16,10,17,-1
+Adana Demirspor,19,36,14,25,2,5,-56,34,-24,17,-11,19,0
