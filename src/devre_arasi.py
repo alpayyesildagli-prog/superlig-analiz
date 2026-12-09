@@ -27,6 +27,10 @@ for _, m in f.iterrows():
             "takim": takim,
             "puan": puan(a, y),
             "devre_puani": puan(ad, yd),
+            "averaj": a - y,
+            "atilan": a,
+            "devre_averaj": ad - yd,
+            "devre_atilan": ad,
             "geri_donus": int(ad < yd and a > y),
             "kacan_galibiyet": int(ad > yd and a <= y),
         })
@@ -37,10 +41,16 @@ tablo = pd.DataFrame(satirlar).groupby("takim").agg(
     devre_puani=("devre_puani", "sum"),
     geri_donus=("geri_donus", "sum"),
     kacan_galibiyet=("kacan_galibiyet", "sum"),
+    averaj=("averaj", "sum"),
+    atilan=("atilan", "sum"),
+    devre_averaj=("devre_averaj", "sum"),
+    devre_atilan=("devre_atilan", "sum"),
 )
 tablo["ikinci_yari_etkisi"] = tablo["puan"] - tablo["devre_puani"]  # + ise ikinci yarılar puan getirmiş
-tablo["gercek_sira"] = tablo["puan"].rank(ascending=False, method="min").astype(int)
-tablo = tablo.sort_values("devre_puani", ascending=False)
+# Sıralama: puan, sonra averaj, sonra atılan gol (puan silme cezaları dahil değil)
+tablo = tablo.sort_values(["puan", "averaj", "atilan"], ascending=False)
+tablo["gercek_sira"] = range(1, len(tablo) + 1)
+tablo = tablo.sort_values(["devre_puani", "devre_averaj", "devre_atilan"], ascending=False)
 tablo.insert(0, "devre_sira", range(1, len(tablo) + 1))
 tablo["sira_farki"] = tablo["gercek_sira"] - tablo["devre_sira"]  # + ise devre arası tablosunda daha yukarıda
 
