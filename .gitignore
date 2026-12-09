@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Prototip görselleri: kulüp logoları tescilli marka, repoya girmez
+gorseller/logolar/
+gorseller/*.png

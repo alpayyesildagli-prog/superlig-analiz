@@ -44,6 +44,39 @@ plt.rcParams.update({
 })
 
 
+LOGO_KLASORU = Path("gorseller/logolar")  # .gitignore'da: logolar repoya girmez
+
+
+def logo(takim_adi, sezon=2024):
+    """Takımın logosunu döndürür (ilk seferde API-Football'un medya adresinden indirir).
+
+    SADECE PROTOTİP: Logolar kulüplerin tescilli markası. Yayın öncesi kaldırılacak.
+    Medya adresi API kotasından düşmüyor.
+    """
+    import json
+
+    import requests
+
+    with open(f"data/fikstur_{sezon}.json", encoding="utf-8") as f:
+        fikstur = json.load(f)
+    takimlar = {}
+    for mac in fikstur:
+        for taraf in ("home", "away"):
+            takimlar[mac["teams"][taraf]["name"]] = mac["teams"][taraf]["id"]
+
+    takim_id = takimlar[takim_adi]
+    dosya = LOGO_KLASORU / f"{takim_id}.png"
+    if not dosya.exists():
+        LOGO_KLASORU.mkdir(parents=True, exist_ok=True)
+        cevap = requests.get(f"https://media.api-sports.io/football/teams/{takim_id}.png", timeout=30)
+        dosya.write_bytes(cevap.content)
+    # Bazı logolar uzantısı .png olsa da aslında JPEG geliyor; Pillow ikisini de açar
+    import numpy as np
+    from PIL import Image
+
+    return np.asarray(Image.open(dosya).convert("RGBA").resize((150, 150)))
+
+
 def yeni_kart(baslik, alt_baslik, alan=(0.30, 0.09, 0.58, 0.66)):
     """1080x1350 boş bir kart açar; başlığı ve alt başlığı yazar, çizim alanını döndürür.
 
