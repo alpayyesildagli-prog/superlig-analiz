@@ -15,6 +15,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 - Kullanıcının daha önce görmediği **hiçbir kavramı bildiğini varsayma.** Yeni bir terim çıkınca önce kısaca ne olduğunu açıkla ("Yeni kavram: ...").
 - Kullanıcının görmediği bir şeyi ("data klasörü açmıştık" gibi) yapılmış sayma.
 - Kodu kullanıcının kendisinin yazıp/yapıştırıp çalıştırması, commit'lemesi tercih ediliyor; komutları tek tek ve ne işe yaradıklarıyla birlikte ver.
+- **9 Aralık:** Kullanıcı meşgulken "push/pull dahil her şeyi sen yap" dedi; o durumda Claude branch'leri kendisi main'e merge edip push'layabilir (ev bilgisayarında `gh` yok, PR yerine yerel `git merge --no-ff`). Merge edilmiş branch'ler silinir.
 - **İş bölümü "duruma göre" (8 Aralık):** Yeni bir şey öğrenecekse kullanıcı yapar; rutin/tekrar işleri kullanıcı isterse Claude kendisi yapar ve sadece kararları sorar. Claude yaparken de aynı akış: branch → küçük, anlamlı commit'ler → push → kullanıcıya PR linki (merge'ü kullanıcı yapar; ev bilgisayarında `gh` yok). Kullanıcı Codespace'ten `git pull`/`git log` ile izleyebilir.
 - VS Code arayüzü Victus'ta İngilizce; iş bilgisayarında tarayıcı çevirisi yüzünden Türkçe görünebiliyor. Buton adlarında gerekirse ikisini birden yaz.
 - Kullanıcı Beşiktaşlı. Analizler tarafsız kalmalı.
@@ -47,7 +48,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 ## Alınan kararlar ve nedenleri
 1. **`/players` uç noktası yetersiz çıktı.** Ligin tamamı 3 sayfa sınırına takıldı. Takım takım çekildi (`src/oyuncu_cek.py`), ama 8 takımda kadro 60'ı aştığı için eksik kaldı. `src/kontrol.py` ile dakika toplamları kontrol edildi (beklenen 36 × 990 = 35.640): Fenerbahçe %60, Trabzonspor %70, Beşiktaş %84. Livaković, Szymański, En-Nesyri gibi as oyuncular eksikti. **Sonuç: `data/oyuncular_2024.json` güvenilir değil, analizde kullanılmayacak.**
 2. **Çözüm: maç maç veri.** `/fixtures/players?fixture=ID` her maçın tüm oyuncu istatistiklerini veriyor (dakika, reyting, gol, asist, şut, pas, ikili mücadele, kart...). 342 istek gerekiyor; günde 90'ar istekle 4 güne bölündü.
-3. **Logo, oyuncu fotoğrafı ve maç görüntüsü kullanılmayacak** (marka ve telif hakkı). Görseller kendi tasarımımız olacak: takım adları metin olarak, kulüp renkleri, grafikler. Hedef ileride bir Instagram istatistik sayfası.
+3. **Logo, oyuncu fotoğrafı ve maç görüntüsü yayında kullanılmayacak** (marka ve telif hakkı). **İstisna (9 Aralık, kullanıcı kararı):** prototip görsellerde kulüp logoları kullanılıyor (`tema.logo()`, API-Football medya adresi, kotadan düşmüyor). Logolar ve logolu PNG'ler `.gitignore`'da, repoya girmez; yayın öncesi kaldırılacak. Görseller kendi tasarımımız olacak: takım adları metin olarak, kulüp renkleri, grafikler. Hedef ileride bir Instagram istatistik sayfası.
 
 ## Dosyalar
 | Dosya | Ne yapar |
@@ -61,11 +62,11 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `src/mac_verisi_cek.py` | Bitmiş maçların oyuncu verisini `data/maclar/2024/<mac_no>.json` olarak kaydeder. **Daha önce çekilmiş maçları atlar**, kaldığı yerden devam eder. Argüman: bir turdaki en fazla maç (varsayılan 90) |
 | `src/tek_mac_tablo.py` | pandas öğrenme adımı: tek maç dosyasını temiz bir tabloya çevirir |
 | `src/sezon_tablosu.py` | **Reyting motoru.** Tüm maçları birleştirir, oyuncu başına sezon tablosu çıkarır, `data/sezon_2024.csv`'ye yazar, dakika şartıyla sıralar. Argüman: minimum dakika (varsayılan 900). Örnek: `python src/sezon_tablosu.py 150` |
-| `src/takim_ist_cek.py` | Bitmiş maçların **takım istatistiklerini** (xG dahil, `/fixtures/statistics`) `data/takim_ist/2024/<mac_no>.json` olarak kaydeder. Atlayarak devam eder. Başta `/status` ile kalan kotaya bakar (kotadan düşmez, ama sayaç gecikmeli güncellenebiliyor), en fazla `kalan - 1` çeker. Robot bunu oyuncu verisinden sonra çalıştırır; elle çalıştırmak serbest ama TR 03:00–06:15 arası değil |
+| `src/takim_ist_cek.py` | Bitmiş maçların **takım istatistiklerini** (xG dahil, `/fixtures/statistics`) `data/takim_ist/2024/<mac_no>.json` olarak kaydeder. Atlayarak devam eder. Başta `/status` ile kalan kotaya bakar (kotadan düşmez, ama sayaç gecikmeli güncellenebiliyor; kota dolunca `/status` da hata döner, betik bunu 0 sayar), en fazla `kalan - 1` çeker. Robot bunu oyuncu verisinden sonra çalıştırır; elle çalıştırmak serbest ama TR 03:00–06:15 arası değil |
 | `src/takim_xg.py` | Takım xG analizi: `data/takim_xg_2024.csv` (xG/xGA ve gerçek golle fark), `data/xpts_2024.csv` (hak eden puan durumu: maç başına Poisson ile beklenen puan), `data/ic_dis_2024.csv` (iç saha/deplasman). API isteği atmaz |
 | `src/kaleci.py` | Kaleci kurtarış yüzdesi (oyuncu verisinden: kurtarış / (kurtarış + yenilen)), `data/kaleci_2024.csv`. Argüman: min dakika (varsayılan 900) |
 | `src/tema.py` | **Görsel şablonu.** Koyu yeşil tema renkleri (`RENK`), `yeni_kart(baslik, alt_baslik)` 1080×1350 kart açar, `kaydet(fig, yol, kaynak)` alt bilgiyle PNG yazar. Font DejaVu Sans (Türkçe destekli, her ortamda var). Renkler koyu zeminde kontrast kontrolünden geçti: turuncu `fazla` / mavi `az` (renk körlüğüne uygun çift) |
-| `src/gorsel_xpts.py` | İlk görsel: hak eden puan durumu (halka = xPts, nokta = gerçek puan, çizgi rengi farkın yönü). Çıktı `gorseller/xpts_2024.png`. Proje kökünden çalıştırılır |
+| `src/gorsel_xpts.py` | İlk görsel: hak eden puan durumu (halka = xPts, nokta = gerçek puan; turuncu ▲ şanslı, mavi ▼ şanssız, anlamları görselde yazılı, kullanıcı ilk versiyonda renklerin anlamını anlamadı). Logolu. Çıktı `gorseller/xpts_2024.png`. Proje kökünden çalıştırılır |
 | `src/xg_testi.py` | Tek maçın **takım** istatistiklerini (`/fixtures/statistics`) yazar, 1 istek. xG'nin varlığını kanıtlamak için yazıldı |
 | `.github/workflows/mac_verisi.yml` | GitHub Actions robotu |
 | `.devcontainer/devcontainer.json` | Yeni Codespace'lerde `requirements.txt`'yi ve Claude Code'u (CLI + VS Code eklentisi) otomatik kurar |
@@ -74,7 +75,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 - Her gün **03:15 UTC (TR 06:15)** çalışıyor, `mac_verisi_cek.py`'yi 90 limitle çalıştırıp `data/maclar` klasörünü `github-actions[bot]` adıyla commit'liyor.
 - Elle çalıştırma: Actions → "Günlük maç verisi" → Run workflow (limit girilebilir).
 - Anahtar repo Actions secret'ı olan `API_FOOTBALL_KEY`'den geliyor.
-- 7 Aralık 2026 itibarıyla 13/342 maç çekildi. Tahmini tamamlanma **11 Aralık 2026**.
+- 9 Aralık 2026 itibarıyla oyuncu verisi 193/342, takım istatistiği 21/342 maç. Oyuncu verisi tahmini **11 Aralık**, takım verisi ~**15 Aralık**.
 - **Kurallar:**
   - `mac_verisi_cek.py` **elle çalıştırılmayacak**, yoksa robotla çakışır.
   - TR 03:00–06:15 arası API kullanılmayacak, robotun kotası yenmesin.
