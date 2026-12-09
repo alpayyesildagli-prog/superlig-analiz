@@ -63,6 +63,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `src/tek_mac_tablo.py` | pandas öğrenme adımı: tek maç dosyasını temiz bir tabloya çevirir |
 | `src/sezon_tablosu.py` | **Reyting motoru.** Tüm maçları birleştirir, oyuncu başına sezon tablosu çıkarır, `data/sezon_2024.csv`'ye yazar, dakika şartıyla sıralar. Argüman: minimum dakika (varsayılan 900). Örnek: `python src/sezon_tablosu.py 150` |
 | `src/takim_ist_cek.py` | Bitmiş maçların **takım istatistiklerini** (xG dahil, `/fixtures/statistics`) `data/takim_ist/2024/<mac_no>.json` olarak kaydeder. Atlayarak devam eder. Başta `/status` ile kalan kotaya bakar (kotadan düşmez, ama sayaç gecikmeli güncellenebiliyor; kota dolunca `/status` da hata döner, betik bunu 0 sayar), en fazla `kalan - 1` çeker. Robot bunu oyuncu verisinden sonra çalıştırır; elle çalıştırmak serbest ama TR 03:00–06:15 arası değil |
+| `src/olay_cek.py` | Maç olaylarını (gol dakikası, kart, değişiklik; `/fixtures/events`) `data/olaylar/2024/<mac_no>.json` olarak kaydeder. `takim_ist_cek.py` ile aynı yapı (kota kontrolü, atlayarak devam). Boş gelen maç kaydedilmez. Puan kazandıran goller ve son 15 dk puan durumu için |
 | `src/takim_xg.py` | Takım xG analizi: `data/takim_xg_2024.csv` (xG/xGA ve gerçek golle fark), `data/xpts_2024.csv` (hak eden puan durumu: maç başına Poisson ile beklenen puan), `data/ic_dis_2024.csv` (iç saha/deplasman). API isteği atmaz |
 | `src/kaleci.py` | Kaleci kurtarış yüzdesi (oyuncu verisinden: kurtarış / (kurtarış + yenilen)), `data/kaleci_2024.csv`. Argüman: min dakika (varsayılan 900) |
 | `src/tema.py` | **Görsel şablonu.** Koyu yeşil tema renkleri (`RENK`), `yeni_kart(baslik, alt_baslik)` 1080×1350 kart açar, `kaydet(fig, yol, kaynak)` alt bilgiyle PNG yazar. Font DejaVu Sans (Türkçe destekli, her ortamda var). Renkler koyu zeminde kontrast kontrolünden geçti: turuncu `fazla` / mavi `az` (renk körlüğüne uygun çift) |
@@ -80,6 +81,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
   - `mac_verisi_cek.py` **elle çalıştırılmayacak**, yoksa robotla çakışır.
   - TR 03:00–06:15 arası API kullanılmayacak, robotun kotası yenmesin.
   - Bot her gün commit attığı için, **çalışmaya başlarken önce `git pull`.**
+- **9 Aralık'tan itibaren sıra (kullanıcı kararı): oyuncu verisi → olaylar (`olay_cek.py`) → takım xG.** Her ek adım `continue-on-error`. Tahmini: oyuncu 11 Ara, olaylar ~15 Ara, takım xG ~19 Ara.
 - **8 Aralık'tan itibaren ikinci görev:** oyuncu verisinden sonra `takim_ist_cek.py` kalan kotayla takım istatistiklerini çeker (`continue-on-error`, hata verse de oyuncu verisi commit'lenir). Oyuncu verisi bitince (11 Aralık) bütün kota buna kalır; takım verisi tahminen ~15 Aralık'ta tamamlanır. Sonrasında robotun kapatılması ya da 2026'ya uyarlanması kararı açık.
 
 ## Kullanıcının öğrendikleri (bunları tekrar uzun uzun anlatmaya gerek yok)
