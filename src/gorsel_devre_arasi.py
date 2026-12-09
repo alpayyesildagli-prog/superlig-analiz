@@ -1,4 +1,7 @@
-"""Devre Arası Puan Durumu görseli (Instagram, 1080x1350), liste düzeni.
+""""Maçlar İlk Yarıda Bitseydi" görseli (Instagram, 1080x1350), liste düzeni.
+
+Başlık kullanıcı kararı: "Devre arası puan durumu" sezonun ortasındaki tablo gibi
+okunuyordu; her maçın ilk yarı skoru olduğu net olsun diye değiştirildi.
 
 data/devre_arasi_2024.csv'yi (devre_arasi.py üretir) okur. Her satır:
   devre sırası, logo, takım, devre arası puanı, gerçek puanı, gerçek sırası
@@ -18,8 +21,8 @@ en_buyuk = tablo["ikinci_yari_etkisi"].abs().max()
 KAZANC, KAYIP = RENK["az"], RENK["fazla"]  # mavi: ikinci yarıda kazanılan, turuncu: kaybedilen
 
 fig, ax = yeni_kart(
-    "Devre Arası Puan Durumu",
-    "Süper Lig 2024-25 maçları ilk yarıda bitseydi\npuan durumu nasıl olurdu?",
+    "Maçlar İlk Yarıda Bitseydi",
+    "Süper Lig 2024-25 puan durumu,\nher maçın ilk yarı skoruyla",
     alan="piksel",
 )
 
@@ -38,7 +41,7 @@ ax.add_patch(FancyBboxPatch((SOL, UST - 52), SAG - SOL, SATIR * len(tablo) + 64,
                             boxstyle="round,pad=0,rounding_size=16", facecolor=RENK["kart"], edgecolor="none"))
 
 # Sütun başlıkları
-for x, ad, hiza in [(DEVRE_X, "Devre\npuanı", "right"), (GERCEK_X, "Gerçek\npuan", "right"),
+for x, ad, hiza in [(DEVRE_X, "İlk yarı\npuanı", "right"), (GERCEK_X, "Gerçek\npuan", "right"),
                     (GSIRA_X + 32, "Gerçek\nsıra", "right"), (SIFIR_X, "İkinci yarıların\netkisi", "center")]:
     ax.text(x, UST - 26, ad, fontsize=12, color=RENK["ikincil"], va="center", ha=hiza, linespacing=1.15)
 # Çubuk sütununun sıfır çizgisi
