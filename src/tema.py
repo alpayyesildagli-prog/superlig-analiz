@@ -74,7 +74,12 @@ def logo(takim_adi, sezon=2024):
     import numpy as np
     from PIL import Image
 
-    return np.asarray(Image.open(dosya).convert("RGBA").resize((150, 150)))
+    # Oranı bozmadan 150x150 şeffaf bir karenin ortasına yerleştir (basık logo olmasın)
+    resim = Image.open(dosya).convert("RGBA")
+    resim.thumbnail((150, 150))
+    kare = Image.new("RGBA", (150, 150), (0, 0, 0, 0))
+    kare.paste(resim, ((150 - resim.width) // 2, (150 - resim.height) // 2), resim)
+    return np.asarray(kare)
 
 
 def yeni_kart(baslik, alt_baslik, alan=(0.30, 0.09, 0.58, 0.66)):
@@ -87,6 +92,14 @@ def yeni_kart(baslik, alt_baslik, alan=(0.30, 0.09, 0.58, 0.66)):
     fig.text(0.06, 0.955, baslik, fontsize=40, fontweight="bold", va="top")
     fig.text(0.06, 0.895, alt_baslik, fontsize=17, color=RENK["ikincil"], va="top", linespacing=1.5)
     fig.add_artist(plt.Line2D([0.06, 0.16], [0.975, 0.975], color=RENK["vurgu"], linewidth=5))
+
+    if alan == "piksel":
+        # Serbest yerleşim: tüm kart tek bir alan, koordinatlar piksel (x sağa, y aşağı)
+        ax = fig.add_axes((0, 0, 1, 1), facecolor="none")
+        ax.set_xlim(0, GENISLIK * DPI)
+        ax.set_ylim(YUKSEKLIK * DPI, 0)
+        ax.axis("off")
+        return fig, ax
 
     ax = fig.add_axes(alan, facecolor=RENK["kart"])
     for kenar in ax.spines.values():
