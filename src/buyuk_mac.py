@@ -5,10 +5,14 @@ takımlara karşı ortalama reytingi karşılaştırılır. Büyük 4 oyuncular�
 "büyük maç" = diğer üç büyüğe karşı maçlar.
 
 Sadece en az MIN_DAKIKA oynanan maçlar sayılır (kısa süreli oyuna girişler
-reytingi oynatır). Küçük örneklem uyarısı: oyuncu büyüklere karşı en fazla 6-8 maç
-oynar; en az MIN_BUYUK büyük maç ve MIN_DIGER diğer maç şartı aranır.
+reytingi oynatır).
 
-Kullanım: python src/buyuk_mac.py [min_buyuk_mac]   (varsayılan 4)
+Adil şart: büyük 4 oyuncusunun önünde en fazla 6 büyük maç var (3 rakip x 2),
+diğerlerinin önünde 8 (4 rakip x 2). Sabit "en az 4 büyük maç" şartı büyük 4
+oyuncularını listeden atıyordu. Bu yüzden şart herkes için oynayabileceği büyük
+maçların ORAN'ı (varsayılan yarısı): büyük 4 oyuncusu 3, diğerleri 4 maç.
+
+Kullanım: python src/buyuk_mac.py [oran]   (varsayılan 0.5)
 Çıktı:    data/buyuk_mac_2024.csv
 """
 import sys
@@ -21,8 +25,9 @@ pd.set_option("display.width", 200)
 pd.set_option("display.max_columns", None)
 
 MIN_DAKIKA = 45
-MIN_BUYUK = int(sys.argv[1]) if len(sys.argv) > 1 else 4
+ORAN = float(sys.argv[1]) if len(sys.argv) > 1 else 0.5
 MIN_DIGER = 8
+BUYUK_ADLAR = set(BUYUK_DORT.values())
 
 t = oyuncu_maclari()
 t = t[(t["dakika"] >= MIN_DAKIKA) & t["reyting"].notna()].copy()
@@ -40,14 +45,17 @@ for ad, filtre in [("buyuk", t["buyuk_mac"]), ("diger", ~t["buyuk_mac"])]:
     ozet[f"{ad}_ga"] = g["gol"].sum() + g["asist"].sum()
 ozet = ozet.fillna({"buyuk_mac": 0, "diger_mac": 0}).astype({"buyuk_mac": int, "diger_mac": int})
 ozet["fark"] = (ozet["buyuk_reyting"] - ozet["diger_reyting"]).round(2)
+ozet["buyuk_takim"] = ozet["takim"].isin(BUYUK_ADLAR)
+ozet["min_buyuk"] = ozet["buyuk_takim"].map({True: 6, False: 8}) * ORAN
+ozet["yeterli"] = (ozet["buyuk_mac"] >= ozet["min_buyuk"]) & (ozet["diger_mac"] >= MIN_DIGER)
 ozet.to_csv("data/buyuk_mac_2024.csv", encoding="utf-8-sig")
 
-liste = ozet[(ozet["buyuk_mac"] >= MIN_BUYUK) & (ozet["diger_mac"] >= MIN_DIGER)]
+liste = ozet[ozet["yeterli"]]
 # Kaleciler ayrı: büyüklere karşı çok şut geldiği için kurtarış ve reytingleri yapısal olarak artıyor
 kaleciler = liste[liste["pozisyon"] == "G"]
 liste = liste[liste["pozisyon"] != "G"]
 sutunlar = ["oyuncu", "takim", "buyuk_mac", "buyuk_reyting", "diger_mac", "diger_reyting", "fark", "buyuk_ga"]
-print(f"{t['mac'].nunique()} maç. Şart: en az {MIN_BUYUK} büyük maç, {MIN_DIGER} diğer maç "
+print(f"{t['mac'].nunique()} maç. Şart: oynayabileceği büyük maçların %{ORAN*100:.0f}'i, {MIN_DIGER} diğer maç "
       f"(her biri {MIN_DAKIKA}+ dk). {len(liste)} oyuncu.\n")
 print("BÜYÜK MAÇ ADAMLARI (büyüklere karşı daha iyi):")
 print(liste.sort_values("fark", ascending=False)[sutunlar].head(10), "\n")

@@ -2,7 +2,8 @@
 
 fikstur()       -> maç başına bir satır: tarih, hakem, takımlar, devre ve maç sonu skoru
 oyuncu_maclari() -> oyuncu-maç başına bir satır: dakika, reyting, ilk 11 mi, rakip,
-                    maçın sonucu (takımın aldığı puan) ve temel istatistikler
+                    maçın sonucu (takımın aldığı puan) ve istatistikler (gol, pas, çalım,
+                    top kapma, ikili mücadele, şut, faul, kart...)
 """
 import json
 from pathlib import Path
@@ -82,9 +83,28 @@ def oyuncu_maclari(sezon=SEZON):
                     "kirmizi": ist["cards"]["red"] or 0,
                     "penalti_kazanilan": ist["penalty"]["won"] or 0,
                     "penalti_yaptirilan": ist["penalty"]["commited"] or 0,
+                    "penalti_gol": ist["penalty"]["scored"] or 0,
+                    "sut": ist["shots"]["total"] or 0,
+                    "isabetli_sut": ist["shots"]["on"] or 0,
+                    "pas": ist["passes"]["total"] or 0,
+                    "isabetli_pas": int(ist["passes"]["accuracy"] or 0),  # yüzde değil, sayı
+                    "kilit_pas": ist["passes"]["key"] or 0,
+                    "calim_deneme": ist["dribbles"]["attempts"] or 0,
+                    "calim_basarili": ist["dribbles"]["success"] or 0,
+                    "gecilme": ist["dribbles"]["past"] or 0,           # çalımla geçildiği an
+                    "top_kapma": ist["tackles"]["total"] or 0,
+                    "blok": ist["tackles"]["blocks"] or 0,
+                    "araya_girme": ist["tackles"]["interceptions"] or 0,
+                    "ikili": ist["duels"]["total"] or 0,
+                    "ikili_kazanilan": ist["duels"]["won"] or 0,
                 })
     tablo = pd.DataFrame(satirlar)
     adlar = takim_adlari(sezon)
     tablo["takim"] = tablo["takim_id"].map(adlar)
     tablo["rakip"] = tablo["rakip_id"].map(adlar)
     return tablo
+
+
+def mac_sayisi(sezon=SEZON):
+    """Oyuncu verisi inmiş maç sayısı (görsellerdeki "ÖN İZLEME x/342" notu için)."""
+    return len(list(Path(f"data/maclar/{sezon}").glob("*.json")))
