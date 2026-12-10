@@ -89,7 +89,8 @@ def yeni_kart(baslik, alt_baslik, alan=(0.30, 0.09, 0.58, 0.66)):
     takım/oyuncu adlarına, sağda değer etiketlerine yer bırakır.
     """
     fig = plt.figure(figsize=(GENISLIK, YUKSEKLIK), dpi=DPI, facecolor=RENK["zemin"])
-    fig.text(0.06, 0.955, baslik, fontsize=40, fontweight="bold", va="top")
+    fig.text(0.06, 0.955, baslik, fontsize=min(40, 40 * 24 / len(baslik)),  # uzun başlık sığsın diye küçülür
+             fontweight="bold", va="top")
     fig.text(0.06, 0.895, alt_baslik, fontsize=17, color=RENK["ikincil"], va="top", linespacing=1.5)
     fig.add_artist(plt.Line2D([0.06, 0.16], [0.975, 0.975], color=RENK["vurgu"], linewidth=5))
 

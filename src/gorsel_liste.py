@@ -35,7 +35,8 @@ def _isaretli(deger, bicim):
 
 
 def liste_gorseli(yol, baslik, alt_baslik, gruplar, sutunlar, cubuk, kaynak,
-                  aciklama=None, baslangic_y=290):
+                  aciklama=None, baslangic_y=290, ortak_olcek=True):
+    """ortak_olcek=False: her grubun çubukları kendi en büyüğüne göre (gruplar farklı birimdeyse)."""
     fig, ax = yeni_kart(baslik, alt_baslik, alan="piksel")
 
     gruplar = [g for g in gruplar if len(g[0])]
@@ -59,6 +60,7 @@ def liste_gorseli(yol, baslik, alt_baslik, gruplar, sutunlar, cubuk, kaynak,
 
     y = baslangic_y
     for tablo, renk, grup_basligi in gruplar:
+        olcek = en_buyuk if ortak_olcek else (tablo[alan].abs().max() or 1)
         yukseklik = GRUP_BASLIGI + SATIR * len(tablo) + 8
         ax.add_patch(FancyBboxPatch((SOL, y), SAG - SOL, yukseklik, boxstyle="round,pad=0,rounding_size=16",
                                     facecolor=RENK["kart"], edgecolor="none"))
@@ -73,18 +75,18 @@ def liste_gorseli(yol, baslik, alt_baslik, gruplar, sutunlar, cubuk, kaynak,
             ax.plot([SOL + 20, SAG - 16], [ust, ust], color=RENK["cizgi"], linewidth=1)
 
             ax.text(SIRA_X, orta, f"{i + 1}", fontsize=16, fontweight="bold", va="center", ha="right")
-            ax.add_artist(AnnotationBbox(OffsetImage(logo(s["takim"]), zoom=32 / 150), (LOGO_X, orta),
+            ax.add_artist(AnnotationBbox(OffsetImage(logo(s["takim"]), zoom=min(32, SATIR - 12) / 150), (LOGO_X, orta),
                                          frameon=False))
-            ad_boyu = 16.5 if len(s["ad"]) <= 18 else 14.5
-            ax.text(AD_X, orta - 9, s["ad"], fontsize=ad_boyu, fontweight="bold", va="center")
-            ax.text(AD_X, orta + 12, s["alt"], fontsize=11.5, color=RENK["ikincil"], va="center")
+            ad_boyu = 16.5 if len(s["ad"]) <= 18 else 14.5 if len(s["ad"]) <= 21 else 13
+            ax.text(AD_X, orta - SATIR * 0.18, s["ad"], fontsize=ad_boyu if SATIR >= 48 else ad_boyu - 1.5, fontweight="bold", va="center")
+            ax.text(AD_X, orta + SATIR * 0.25, s["alt"], fontsize=11.5 if SATIR >= 48 else 10.5, color=RENK["ikincil"], va="center")
 
             for x, (sutun, _, bicim, kalin) in zip(sutun_x, sutunlar):
                 ax.text(x, orta, _isaretli(s[sutun], bicim), fontsize=18 if kalin else 16,
                         fontweight="bold" if kalin else "normal",
                         color=RENK["metin"] if kalin else RENK["ikincil"], va="center", ha="right")
 
-            en = CUBUK_EN * abs(s[alan]) / en_buyuk
+            en = CUBUK_EN * abs(s[alan]) / olcek
             ax.add_patch(FancyBboxPatch((CUBUK_X, orta - 9), max(en, 4), 18,
                                         boxstyle="round,pad=0,rounding_size=4", facecolor=renk, edgecolor="none"))
             ax.text(DEGER_X, orta, _isaretli(s[alan], cubuk_bicim), fontsize=15, fontweight="bold",
