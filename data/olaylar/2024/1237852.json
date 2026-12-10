@@ -1,0 +1,244 @@
+[
+  {
+    "time": {
+      "elapsed": 29,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 103550,
+      "name": "Azizbek Turgunboev"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 39,
+      "name": "S. Savić"
+    },
+    "assist": {
+      "id": 21087,
+      "name": "B. Mendy"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 61,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 47443,
+      "name": "O. Yokuşlu"
+    },
+    "assist": {
+      "id": 19104,
+      "name": "J. Lundstram"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 319514,
+      "name": "C. Çanak"
+    },
+    "assist": {
+      "id": 49891,
+      "name": "A. Nwakaeme"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 50204,
+      "name": "E. Başsan"
+    },
+    "assist": {
+      "id": 87818,
+      "name": "Q. Menig"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 43092,
+      "name": "D. Drăguș"
+    },
+    "assist": {
+      "id": 49942,
+      "name": "O. Tufan"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 103550,
+      "name": "A. Turgunboev"
+    },
+    "assist": {
+      "id": 26741,
+      "name": "A. Poungouras"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 19051,
+      "name": "A. Pritchard"
+    },
+    "assist": {
+      "id": 197114,
+      "name": "T. Böke"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 47461,
+      "name": "E. Bardhi"
+    },
+    "assist": {
+      "id": 182422,
+      "name": "E. Destan"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 8532,
+      "name": "C. Charisis"
+    },
+    "assist": {
+      "id": 50083,
+      "name": "Z. Erdal"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 61870,
+      "name": "M. Paluli"
+    },
+    "assist": {
+      "id": 62033,
+      "name": "A. Okumuş"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

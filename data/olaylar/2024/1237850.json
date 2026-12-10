@@ -1,0 +1,266 @@
+[
+  {
+    "time": {
+      "elapsed": 18,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 422,
+      "name": "Ahmed Kutucu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 36,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 61847,
+      "name": "R. Niyaz"
+    },
+    "assist": {
+      "id": 47263,
+      "name": "Samu Sáiz"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 36901,
+      "name": "F. Midtsjø"
+    },
+    "assist": {
+      "id": 62285,
+      "name": "T. İlter"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 1978,
+      "name": "C. Erkin"
+    },
+    "assist": {
+      "id": 50223,
+      "name": "U. Meraş"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 47263,
+      "name": "Samu Sáiz"
+    },
+    "assist": {
+      "id": 422,
+      "name": "A. Kutucu"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 286825,
+      "name": "Y. Özdemir"
+    },
+    "assist": {
+      "id": 25053,
+      "name": "S. Dursun"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2211,
+      "name": "N. Janvier"
+    },
+    "assist": {
+      "id": 41975,
+      "name": "G. Makouta"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2457,
+      "name": "S. Córdova"
+    },
+    "assist": {
+      "id": 289306,
+      "name": "Loide Augusto"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 443,
+      "name": "E. Akbaba"
+    },
+    "assist": {
+      "id": 50176,
+      "name": "T. Bingöl"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 422,
+      "name": "A. Kutucu"
+    },
+    "assist": {
+      "id": 26748,
+      "name": "T. Chatzigiovanis"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2457,
+      "name": "S. Córdova"
+    },
+    "assist": {
+      "id": 62378,
+      "name": "F. Bayır"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 282946,
+      "name": "Nuno Lima"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  }
+]
