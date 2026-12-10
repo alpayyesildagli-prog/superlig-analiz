@@ -78,7 +78,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 - Her gün **03:15 UTC (TR 06:15)** çalışıyor, `mac_verisi_cek.py`'yi 90 limitle çalıştırıp `data/maclar` klasörünü `github-actions[bot]` adıyla commit'liyor.
 - Elle çalıştırma: Actions → "Günlük maç verisi" → Run workflow (limit girilebilir).
 - Anahtar repo Actions secret'ı olan `API_FOOTBALL_KEY`'den geliyor.
-- 9 Aralık 2026 itibarıyla oyuncu verisi 193/342, takım istatistiği 21/342 maç. Oyuncu verisi tahmini **11 Aralık**, takım verisi ~**15 Aralık**.
+- 10 Aralık 2026 itibarıyla oyuncu verisi 283/342, olaylar 11/342 (olay adımı çalışıyor), takım istatistiği 24/342 maç. Oyuncu verisi tahmini **11 Aralık**, takım verisi ~**15 Aralık**.
 - **Kurallar:**
   - `mac_verisi_cek.py` **elle çalıştırılmayacak**, yoksa robotla çakışır.
   - TR 03:00–06:15 arası API kullanılmayacak, robotun kotası yenmesin.
@@ -117,4 +117,13 @@ Tercih: git işlerini **terminal komutlarıyla** yapmak istiyor (Source Control 
    - 🟡 **Puan Kazandıran Goller** ("çok önemli, bu ülke gol atan adam seviyor"): gol dakikası lazım → `/fixtures/events` (342 istek). Ayrıca 8'i (son 15 dk puan durumu) da mümkün kılar.
    - ❌ "Kim taşıyor (G+A payı)" elendi: kullanıcıya göre gol/asist maç getirmez, 25 kurtarış yapan kaleciyi görmez.
    - Sonra düşünülecek: haftalık şanslı/şanssız (xG), son 15 dakika puan durumu.
+   - **Harman istatistik fikirleri (10 Aralık, kullanıcı onayladı; hepsi maç dosyalarındaki alanlardan, yeni API isteği yok):**
+     - **Hem Çok, Hem Doğru, Hem Dikine** (kullanıcının fikri): orta saha pas/90 + hacme göre beklenenden yüksek pas isabeti + kilit pas/90. Not: "kilit pas isabeti" yok; kilit pas = şutla biten pas, denenen sayısı bilinmiyor.
+     - **Sirk mi, Silah mı?** çalım denemesi/başarısı vs sonuç (kilit pas, şut, gol).
+     - **Temiz Sertler:** top kapma + araya girme + ikili mücadele/90 yüksek, faul + kart düşük (karşıtı: boş sertler).
+     - **Geçit Vermeyen:** defans, ikili mücadeleye karşı 90 dk'da çalımla geçilme (`dribbles.past`).
+     - **Bitirici mi, Savurgan mı?** penaltı hariç isabetli şut başına gol.
+     - **Kısır Hakimiyet (takım):** topa sahip olma yüksek, xG düşük.
+     - **Süper Yedek:** oyuna sonradan girip G+A (olay verisi gerekir); teknik direktör değişiklik karnesi.
+     - Elenen: Faul Mıknatısı.
 7. Diğer fikirler: Instagram formatında (1080×1350) puan durumu görseli (matplotlib), proje toparlama (tekrar eden API ayarlarını ortak bir modüle almak, eski `oyuncu_cek.py` / `oyuncular_2024.json` / `mac_testi.py` dosyalarını kaldırmak), robot için Telegram bildirimi, GitHub Pages panosu.
