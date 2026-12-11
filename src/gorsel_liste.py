@@ -70,6 +70,9 @@ def _kapak_ciz(fig, ax, baslik, kapak):
         ust = int((resim.height - FOTO_Y) * kapak.get("dikey", 0.3))  # yüzler genelde üstte
         resim = resim.crop((sol, ust, sol + w, ust + FOTO_Y))
         ax.imshow(np.asarray(resim), extent=(0, w, FOTO_Y, 0), aspect="auto", zorder=0)
+        if kapak.get("foto_kaynak"):  # serbest lisanslar (CC BY/BY-SA) fotoğrafçının adını ister
+            ax.text(w - 20, 20, kapak["foto_kaynak"], fontsize=10, color="white", alpha=0.85,
+                    ha="right", va="top", zorder=3)
     else:
         ax.add_patch(Rectangle((0, 0), w, FOTO_Y, facecolor=RENK["kart"], edgecolor="none", zorder=0))
         ax.text(w / 2, FOTO_Y * 0.38, f"FOTOĞRAF ALANI\n{kapak['ad']} · {kapak.get('foto_notu', 'maç içinden')}",
@@ -111,7 +114,7 @@ def liste_gorseli(yol, baslik, alt_baslik, gruplar, sutunlar, cubuk, kaynak,
                   aciklama=None, baslangic_y=290, ortak_olcek=True, kapak=None):
     """ortak_olcek=False: her grubun çubukları kendi en büyüğüne göre (gruplar farklı birimdeyse).
 
-    kapak: {"oyuncu_id", "ad", "etiket", "deger", "deger_notu", "renk", "foto_notu", "dikey"}
+    kapak: {"oyuncu_id", "ad", "etiket", "deger", "deger_notu", "renk", "foto_notu", "dikey", "foto_kaynak"}
     verilirse kapaklı düzen çizilir (alt_baslik kullanılmaz, liste fotoğrafın altından başlar).
     """
     if kapak:
