@@ -225,3 +225,6 @@ __marimo__/
 # Prototip görselleri: kulüp logoları tescilli marka, repoya girmez
 gorseller/logolar/
 gorseller/*.png
+
+# Maç fotoğrafları telifli (ajans/kulüp): sadece yerel prototip, repoya girmez
+gorseller/fotolar/
