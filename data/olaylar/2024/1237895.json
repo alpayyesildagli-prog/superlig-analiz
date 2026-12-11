@@ -1,0 +1,398 @@
+[
+  {
+    "time": {
+      "elapsed": 13,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 301272,
+      "name": "T. Altıkardeş"
+    },
+    "assist": {
+      "id": 174609,
+      "name": "I. Solet"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 18,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 326102,
+      "name": "Rômulo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 27,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 414142,
+      "name": "Anthony Junior Dennis"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 3
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 26737,
+      "name": "D. Kolovetsios"
+    },
+    "assist": {
+      "id": 24860,
+      "name": "Carlos Mané"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 62419,
+      "name": "R. Civelek"
+    },
+    "assist": {
+      "id": 3407,
+      "name": "S. Bahoken"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 54,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 1345,
+      "name": "Hasan Ali Kaldırım"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 65,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": 351013,
+      "name": "K. Matsuki"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 134564,
+      "name": "O. Bayrak"
+    },
+    "assist": {
+      "id": 49964,
+      "name": "N. Sangaré"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 2711,
+      "name": "M. Bourabia"
+    },
+    "assist": {
+      "id": 371932,
+      "name": "B. Gezek"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 1345,
+      "name": "H. Kaldırım"
+    },
+    "assist": {
+      "id": 180756,
+      "name": "T. Sarıarslan"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 174609,
+      "name": "Isaac Solet"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 53659,
+      "name": "Miguel Cardoso"
+    },
+    "assist": {
+      "id": 182275,
+      "name": "E. Özbek"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 326102,
+      "name": "Rômulo"
+    },
+    "assist": {
+      "id": 352371,
+      "name": "Victor Hugo"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 174609,
+      "name": "I. Solet"
+    },
+    "assist": {
+      "id": 49913,
+      "name": "A. Ildız"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 109691,
+      "name": "D. Tijanič"
+    },
+    "assist": {
+      "id": 7213,
+      "name": "D. Erdoğan"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 41370,
+      "name": "Aylton Boa Morte"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 7213,
+      "name": "D. Erdoğan"
+    },
+    "assist": {
+      "id": 49964,
+      "name": "N. Sangaré"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

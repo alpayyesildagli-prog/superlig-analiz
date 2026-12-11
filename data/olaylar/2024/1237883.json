@@ -1,0 +1,464 @@
+[
+  {
+    "time": {
+      "elapsed": 5,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "Ciro Immobile"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 25,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 18816,
+      "name": "Arthur Masuaku"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty confirmed",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 27,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 41,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 61870,
+      "name": "Murat Paluli"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 44,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 50082,
+      "name": "Uğur Çiftçi"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 59,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 42006,
+      "name": "Mutassim Al Musrati"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "assist": {
+      "id": 336567,
+      "name": "S. Kılıçsoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 103550,
+      "name": "A. Turgunboev"
+    },
+    "assist": {
+      "id": 213,
+      "name": "K. Baldé"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 25324,
+      "name": "Milot Rashica"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 42006,
+      "name": "Al Musrati"
+    },
+    "assist": {
+      "id": 311083,
+      "name": "C. Ndour"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 40722,
+      "name": "J. Biegański"
+    },
+    "assist": {
+      "id": 21101,
+      "name": "S. Moutoussamy"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 50078,
+      "name": "Ali Şaşal Vural"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 19051,
+      "name": "A. Pritchard"
+    },
+    "assist": {
+      "id": 50204,
+      "name": "E. Başsan"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 66013,
+      "name": "U. Radaković"
+    },
+    "assist": {
+      "id": 197114,
+      "name": "T. Böke"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 569,
+      "name": "Gedson Fernandes"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 50046,
+      "name": "Emirhan Topçu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 48091,
+      "name": "Noah Sonko Sundberg"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 46725,
+      "name": "Rey Manaj"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "assist": {
+      "id": 26275,
+      "name": "O. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 50046,
+      "name": "E. Topçu"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

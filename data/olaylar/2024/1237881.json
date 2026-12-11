@@ -1,0 +1,222 @@
+[
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 53659,
+      "name": "Miguel Cardoso"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 49919,
+      "name": "D. Aleksić"
+    },
+    "assist": {
+      "id": 111314,
+      "name": "E. Boateng"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 61939,
+      "name": "O. Ülgün"
+    },
+    "assist": {
+      "id": 152845,
+      "name": "M. İbrahimoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 45020,
+      "name": "D. Nazon"
+    },
+    "assist": {
+      "id": 182275,
+      "name": "E. Özbek"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 182072,
+      "name": "Pedrinho"
+    },
+    "assist": {
+      "id": 194880,
+      "name": "A. Ndao"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50234,
+      "name": "Y. Erdoğan"
+    },
+    "assist": {
+      "id": 15650,
+      "name": "L. Prip"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 1998,
+      "name": "K. Yılmaz"
+    },
+    "assist": {
+      "id": 29770,
+      "name": "A. Karimi"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50008,
+      "name": "M. Jevtović"
+    },
+    "assist": {
+      "id": 161880,
+      "name": "T. Taşçı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 24860,
+      "name": "Carlos Mané"
+    },
+    "assist": {
+      "id": 62419,
+      "name": "R. Civelek"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 111314,
+      "name": "Emmanuel Boateng"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  }
+]

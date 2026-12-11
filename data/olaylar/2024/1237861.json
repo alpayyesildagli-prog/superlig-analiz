@@ -1,0 +1,354 @@
+[
+  {
+    "time": {
+      "elapsed": 5,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 158431,
+      "name": "Melih Kabasakal"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 30,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 11307,
+      "name": "Z. Dimitrov"
+    },
+    "assist": {
+      "id": 152078,
+      "name": "Ü. Ergün"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 8682,
+      "name": "G. Bruno"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 51,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 305863,
+      "name": "Musah Mohammed"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 55,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50464,
+      "name": "M. Thiam"
+    },
+    "assist": {
+      "id": 8682,
+      "name": "G. Bruno"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 22168,
+      "name": "Pedro Brazão"
+    },
+    "assist": {
+      "id": 31562,
+      "name": "G. Pușcaș"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 62530,
+      "name": "S. Yalçın"
+    },
+    "assist": {
+      "id": 327386,
+      "name": "A. Aslan"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 8682,
+      "name": "G. Bruno"
+    },
+    "assist": {
+      "id": 50174,
+      "name": "H. Akbunar"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 443,
+      "name": "E. Akbaba"
+    },
+    "assist": {
+      "id": 47263,
+      "name": "Samu Sáiz"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50176,
+      "name": "T. Bingöl"
+    },
+    "assist": {
+      "id": 61901,
+      "name": "T. Kaçar"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 11307,
+      "name": "Z. Dimitrov"
+    },
+    "assist": {
+      "id": 301382,
+      "name": "H. Osman"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 49986,
+      "name": "Fredy"
+    },
+    "assist": {
+      "id": 182155,
+      "name": "E. Bilsel"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 47263,
+      "name": "Samu Sáiz"
+    },
+    "assist": {
+      "id": 422,
+      "name": "A. Kutucu"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 422,
+      "name": "A. Kutucu"
+    },
+    "assist": {
+      "id": 109987,
+      "name": "S. Sešlar"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 36901,
+      "name": "F. Midtsjø"
+    },
+    "assist": {
+      "id": 1985,
+      "name": "D. Toköz"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50174,
+      "name": "H. Akbunar"
+    },
+    "assist": {
+      "id": 109987,
+      "name": "S. Sešlar"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

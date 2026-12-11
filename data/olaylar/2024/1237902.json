@@ -1,0 +1,420 @@
+[
+  {
+    "time": {
+      "elapsed": 6,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 49917,
+      "name": "Robin Yalçın"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 20,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "assist": {
+      "id": 206,
+      "name": "João Mário"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 61,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50464,
+      "name": "Mame Thiam"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty confirmed",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 443,
+      "name": "E. Akbaba"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 42006,
+      "name": "Al Musrati"
+    },
+    "assist": {
+      "id": 336567,
+      "name": "S. Kılıçsoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 47263,
+      "name": "Samu Sáiz"
+    },
+    "assist": {
+      "id": 18904,
+      "name": "J. Shelvey"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 443,
+      "name": "E. Akbaba"
+    },
+    "assist": {
+      "id": 50174,
+      "name": "H. Akbunar"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 650,
+      "name": "L. Dubois"
+    },
+    "assist": {
+      "id": 50223,
+      "name": "U. Meraş"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 1978,
+      "name": "C. Erkin"
+    },
+    "assist": {
+      "id": 50176,
+      "name": "T. Bingöl"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 422,
+      "name": "A. Kutucu"
+    },
+    "assist": {
+      "id": 14565,
+      "name": "P. Ampem"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 36901,
+      "name": "Fredrik Midtsjø"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 18816,
+      "name": "Arthur Masuaku"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 336567,
+      "name": "Semih Kılıçsoy"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty confirmed",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 9
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50174,
+      "name": "Halil Akbunar"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50464,
+      "name": "Mame Thiam"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 50046,
+      "name": "E. Topçu"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": 41748,
+      "name": "J. Onana"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 10
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "assist": {
+      "id": 26275,
+      "name": "O. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 3
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  }
+]

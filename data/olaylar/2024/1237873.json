@@ -1,0 +1,354 @@
+[
+  {
+    "time": {
+      "elapsed": 11,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 63274,
+      "name": "B. Yılmaz"
+    },
+    "assist": {
+      "id": 332,
+      "name": "D. Mertens"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 26,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 454,
+      "name": "Y. Akgün"
+    },
+    "assist": {
+      "id": 2927,
+      "name": "M. Batshuayi"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 36,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 25448,
+      "name": "Kaan Ayhan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 163188,
+      "name": "M. Cihan"
+    },
+    "assist": {
+      "id": 20607,
+      "name": "C. Mandouki"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 442,
+      "name": "E. Taşdemir"
+    },
+    "assist": {
+      "id": 21008,
+      "name": "S. M'Bakata"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 47292,
+      "name": "K. Kodro"
+    },
+    "assist": {
+      "id": 63304,
+      "name": "İ. Karakaş"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 332,
+      "name": "D. Mertens"
+    },
+    "assist": {
+      "id": 717,
+      "name": "K. Demirbay"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 454,
+      "name": "Y. Akgün"
+    },
+    "assist": {
+      "id": 131294,
+      "name": "Y. Demir"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 64304,
+      "name": "Kacper Kozłowski"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 2927,
+      "name": "M. Batshuayi"
+    },
+    "assist": {
+      "id": 63274,
+      "name": "B. Yılmaz"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 25448,
+      "name": "K. Ayhan"
+    },
+    "assist": {
+      "id": 341234,
+      "name": "E. Jelert"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 168,
+      "name": "D. Sánchez"
+    },
+    "assist": {
+      "id": 15912,
+      "name": "V. Nelsson"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 25921,
+      "name": "A. Maxim"
+    },
+    "assist": {
+      "id": 50239,
+      "name": "F. Soyalp"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 50239,
+      "name": "F. Soyalp"
+    },
+    "assist": {
+      "id": 63304,
+      "name": "İ. Karakaş"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 645,
+      "name": "Galatasaray",
+      "logo": "https://media.api-sports.io/football/teams/645.png"
+    },
+    "player": {
+      "id": 63274,
+      "name": "B. Yılmaz"
+    },
+    "assist": {
+      "id": 371929,
+      "name": "E. Akman"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 43194,
+      "name": "D. Sorescu"
+    },
+    "assist": {
+      "id": 143295,
+      "name": "O. Özçiçek"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

@@ -1,0 +1,266 @@
+[
+  {
+    "time": {
+      "elapsed": 54,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 443,
+      "name": "E. Akbaba"
+    },
+    "assist": {
+      "id": 8682,
+      "name": "G. Bruno"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 55,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 49917,
+      "name": "Robin Yalçın"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Handball"
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 158431,
+      "name": "Melih Kabasakal"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 47263,
+      "name": "Samu Sáiz"
+    },
+    "assist": {
+      "id": 109987,
+      "name": "S. Sešlar"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50176,
+      "name": "T. Bingöl"
+    },
+    "assist": {
+      "id": 1985,
+      "name": "D. Toköz"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 319514,
+      "name": "C. Çanak"
+    },
+    "assist": {
+      "id": 47461,
+      "name": "E. Bardhi"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 109987,
+      "name": "Svit Sešlar"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 109987,
+      "name": "Svit Sešlar"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Simulation"
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50464,
+      "name": "M. Thiam"
+    },
+    "assist": {
+      "id": 26748,
+      "name": "T. Chatzigiovanis"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 158431,
+      "name": "M. Kabasakal"
+    },
+    "assist": {
+      "id": 61901,
+      "name": "T. Kaçar"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 1330,
+      "name": "M. Oršić"
+    },
+    "assist": {
+      "id": 371930,
+      "name": "P. Yıldırım"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 182422,
+      "name": "E. Destan"
+    },
+    "assist": {
+      "id": 146008,
+      "name": "M. Cham"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  }
+]

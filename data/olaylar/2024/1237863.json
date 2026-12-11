@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 41,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 73509,
+      "name": "H. Aliqulov"
+    },
+    "assist": {
+      "id": 15579,
+      "name": "C. Højer"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 62384,
+      "name": "T. Aydoğan"
+    },
+    "assist": {
+      "id": 8681,
+      "name": "N. Alioui"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 53,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Yusuf Sarı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "D. Varešanović"
+    },
+    "assist": {
+      "id": 50006,
+      "name": "A. Hadžiahmetović"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 37019,
+      "name": "José Rodríguez"
+    },
+    "assist": {
+      "id": 70346,
+      "name": "A. Aymbetov"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 11012,
+      "name": "A. Sowe"
+    },
+    "assist": {
+      "id": 151971,
+      "name": "T. Şahin"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 125450,
+      "name": "B. Balat"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 216247,
+      "name": "J. Manev"
+    },
+    "assist": {
+      "id": 143268,
+      "name": "A. Burak"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 127164,
+      "name": "A. Zeqiri"
+    },
+    "assist": {
+      "id": 383860,
+      "name": "E. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 268572,
+      "name": "É. Michut"
+    },
+    "assist": {
+      "id": 461,
+      "name": "A. Kol"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 61987,
+      "name": "Semih Güler"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 180644,
+      "name": "I. Olawoyin"
+    },
+    "assist": {
+      "id": 137430,
+      "name": "A. Yaşar"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 1186,
+      "name": "D. Akintola"
+    },
+    "assist": {
+      "id": 11116,
+      "name": "M. Minchev"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 8
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 36906,
+      "name": "Y. Barası"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  }
+]

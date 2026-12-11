@@ -1,0 +1,354 @@
+[
+  {
+    "time": {
+      "elapsed": 13,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 50061,
+      "name": "Veysel Sarı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 18,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 1964,
+      "name": "Erdal Rakip"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 32,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 47304,
+      "name": "K. Rodrigues"
+    },
+    "assist": {
+      "id": 8642,
+      "name": "M. Fall"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 39,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 3418,
+      "name": "Nicholas Opoku"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 42,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2114,
+      "name": "Moussa Djenepo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2114,
+      "name": "M. Djenepo"
+    },
+    "assist": {
+      "id": 153565,
+      "name": "O. Petrusenko"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 59,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 30803,
+      "name": "A. Barák"
+    },
+    "assist": {
+      "id": 50067,
+      "name": "H. Hajradinović"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2865,
+      "name": "S. Larsson"
+    },
+    "assist": {
+      "id": 37182,
+      "name": "S. van de Streek"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 56115,
+      "name": "Kenan Pirić"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 197784,
+      "name": "Jakub Kałuziński"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 40401,
+      "name": "Cafú"
+    },
+    "assist": {
+      "id": 25522,
+      "name": "G. Gül"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 10563,
+      "name": "Cláudio Winck"
+    },
+    "assist": {
+      "id": 16528,
+      "name": "J. Espinoza"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 2762,
+      "name": "Josip Brekalo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 18854,
+      "name": "A. Townsend"
+    },
+    "assist": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 1964,
+      "name": "E. Rakip"
+    },
+    "assist": {
+      "id": 62915,
+      "name": "S. Dikmen"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 128850,
+      "name": "Mert Yilmaz"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  }
+]

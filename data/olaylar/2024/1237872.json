@@ -1,0 +1,508 @@
+[
+  {
+    "time": {
+      "elapsed": 5,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 41370,
+      "name": "Aylton Boa Morte"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 7,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 53659,
+      "name": "Miguel Cardoso"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty confirmed",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 10,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 49838,
+      "name": "Joseph Attamah"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Missed Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 12,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 1345,
+      "name": "H. Kaldırım"
+    },
+    "assist": {
+      "id": 45020,
+      "name": "D. Nazon"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 14,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 39,
+      "name": "S. Savić"
+    },
+    "assist": {
+      "id": 49942,
+      "name": "O. Tufan"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 47461,
+      "name": "E. Bardhi"
+    },
+    "assist": {
+      "id": 49891,
+      "name": "A. Nwakaeme"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 1330,
+      "name": "M. Oršić"
+    },
+    "assist": {
+      "id": 371930,
+      "name": "P. Yıldırım"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 19347,
+      "name": "J. Jeanvier"
+    },
+    "assist": {
+      "id": 26737,
+      "name": "D. Kolovetsios"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 54,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 53659,
+      "name": "Miguel Cardoso"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 41370,
+      "name": "Aylton Boa Morte"
+    },
+    "assist": {
+      "id": 45020,
+      "name": "D. Nazon"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 47443,
+      "name": "O. Yokuşlu"
+    },
+    "assist": {
+      "id": 19104,
+      "name": "J. Lundstram"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 62158,
+      "name": "Gökhan Sazdağı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 2711,
+      "name": "Mehdi Bourabia"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 1345,
+      "name": "H. Kaldırım"
+    },
+    "assist": {
+      "id": 182275,
+      "name": "E. Özbek"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 43092,
+      "name": "D. Drăguș"
+    },
+    "assist": {
+      "id": 21447,
+      "name": "U. Bozok"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 22245,
+      "name": "L. Carole"
+    },
+    "assist": {
+      "id": 62419,
+      "name": "R. Civelek"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 62158,
+      "name": "Gökhan Sazdağı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 62158,
+      "name": "Gökhan Sazdağı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 45020,
+      "name": "Duckens Nazon"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 21447,
+      "name": "U. Bozok"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 45020,
+      "name": "D. Nazon"
+    },
+    "assist": {
+      "id": 64261,
+      "name": "Y. Ackah"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 41370,
+      "name": "Aylton Boa Morte"
+    },
+    "assist": {
+      "id": 371932,
+      "name": "B. Gezek"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 8
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 67,
+      "name": "S. Denswil"
+    },
+    "assist": {
+      "id": 49891,
+      "name": "A. Nwakaeme"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]
