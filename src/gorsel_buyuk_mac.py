@@ -30,7 +30,9 @@ tablo["alt"] = tablo["takim"] + " · " + tablo["buyuk_mac"].astype(str) + " büy
 lider = tablo.nlargest(1, "fark").iloc[0]
 kapak = {"oyuncu_id": int(lider["oyuncu_id"]), "ad": lider["oyuncu"], "etiket": "BÜYÜK MAÇ ADAMI",
          "deger": f"+{lider['fark']:.2f}", "deger_notu": "büyüklere karşı reyting farkı",
-         "renk": RENK["az"], "foto_notu": "büyük maçta sevinç anı"} if KAPAK else None
+         "renk": RENK["az"], "foto_notu": "büyük maçta sevinç anı",
+         # Prototip fotoğrafı: Wikimedia Commons, "João Mário (04.08.2021).jpg" (Benfica formasıyla)
+         "foto_kaynak": "Fotoğraf: Антон Зайцев · CC BY-SA 3.0 · Wikimedia Commons", "dikey": 0.03} if KAPAK else None
 
 liste_gorseli(
     "gorseller/buyuk_mac_2024" + ("_kapak" if KAPAK else "") + ".png",
