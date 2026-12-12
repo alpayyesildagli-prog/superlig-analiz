@@ -1,0 +1,244 @@
+[
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 45020,
+      "name": "D. Nazon"
+    },
+    "assist": {
+      "id": 24860,
+      "name": "Carlos Mané"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 61927,
+      "name": "K. Alıcı"
+    },
+    "assist": {
+      "id": 264118,
+      "name": "Joelson Fernandes"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 371932,
+      "name": "B. Gezek"
+    },
+    "assist": {
+      "id": 29770,
+      "name": "A. Karimi"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 2711,
+      "name": "M. Bourabia"
+    },
+    "assist": {
+      "id": 3407,
+      "name": "S. Bahoken"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 48312,
+      "name": "C. Strandberg"
+    },
+    "assist": {
+      "id": 28630,
+      "name": "F. Bamgboye"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 41953,
+      "name": "Rui Pedro"
+    },
+    "assist": {
+      "id": 49885,
+      "name": "A. Parmak"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 1998,
+      "name": "K. Yılmaz"
+    },
+    "assist": {
+      "id": 3407,
+      "name": "S. Bahoken"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 3407,
+      "name": "Stéphane Bahoken"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 119029,
+      "name": "L. Diack"
+    },
+    "assist": {
+      "id": 358558,
+      "name": "J. Okoronkwo"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 53659,
+      "name": "Miguel Cardoso"
+    },
+    "assist": {
+      "id": 26737,
+      "name": "D. Kolovetsios"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 1998,
+      "name": "K. Yılmaz"
+    },
+    "assist": {
+      "id": 64261,
+      "name": "Y. Ackah"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

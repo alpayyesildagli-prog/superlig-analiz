@@ -1,0 +1,332 @@
+[
+  {
+    "time": {
+      "elapsed": 55,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 50079,
+      "name": "F. Aksoy"
+    },
+    "assist": {
+      "id": 282946,
+      "name": "Nuno Lima"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 55,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 266487,
+      "name": "B. Bulut"
+    },
+    "assist": {
+      "id": 2211,
+      "name": "N. Janvier"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 60,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 50202,
+      "name": "T. Antalyalı"
+    },
+    "assist": {
+      "id": 49986,
+      "name": "Fredy"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 60,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 22168,
+      "name": "Pedro Brazão"
+    },
+    "assist": {
+      "id": 143705,
+      "name": "G. Bayrakdar"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 305863,
+      "name": "Musah Mohammed"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Card upgrade",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 305863,
+      "name": "Musah Mohammed"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 65,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 11307,
+      "name": "Z. Dimitrov"
+    },
+    "assist": {
+      "id": 327386,
+      "name": "A. Aslan"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 31562,
+      "name": "George Pușcaș"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 48211,
+      "name": "Fidan Aliti"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 49941,
+      "name": "E. Karaca"
+    },
+    "assist": {
+      "id": 2910,
+      "name": "Hwang Ui-Jo"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 48566,
+      "name": "Arlind Ajeti"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 25053,
+      "name": "S. Dursun"
+    },
+    "assist": {
+      "id": 286825,
+      "name": "Y. Özdemir"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 48698,
+      "name": "T. Seferi"
+    },
+    "assist": {
+      "id": 301382,
+      "name": "H. Osman"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 31562,
+      "name": "G. Pușcaș"
+    },
+    "assist": {
+      "id": 63072,
+      "name": "C. Dumanlı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 7
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 143705,
+      "name": "Gökdeniz Bayrakdar"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  }
+]

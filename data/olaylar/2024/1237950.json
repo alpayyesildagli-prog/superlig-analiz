@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 20,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 569,
+      "name": "Gedson Fernandes"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 1
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50018,
+      "name": "Ö. Şahiner"
+    },
+    "assist": {
+      "id": 62114,
+      "name": "O. Ergün"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "assist": {
+      "id": 24885,
+      "name": "B. Özcan"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 65,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 137223,
+      "name": "Jerome Opoku"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 336567,
+      "name": "S. Kılıçsoy"
+    },
+    "assist": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 61820,
+      "name": "B. Özdemir"
+    },
+    "assist": {
+      "id": 85205,
+      "name": "O. Kemen"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50180,
+      "name": "S. Gürler"
+    },
+    "assist": {
+      "id": 69942,
+      "name": "João Figueiredo"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "K. Piątek"
+    },
+    "assist": {
+      "id": 21270,
+      "name": "P. Keny"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 206,
+      "name": "João Mário"
+    },
+    "assist": {
+      "id": 31058,
+      "name": "S. Uçan"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "assist": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 36889,
+      "name": "Jonas Svensson"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50218,
+      "name": "Muhammed Şengezer"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 49837,
+      "name": "Mert Günok"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  }
+]

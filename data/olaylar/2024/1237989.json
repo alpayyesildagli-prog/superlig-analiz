@@ -1,0 +1,354 @@
+[
+  {
+    "time": {
+      "elapsed": 9,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 100612,
+      "name": "Christophe Lungoyi"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 34,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 100612,
+      "name": "C. Lungoyi"
+    },
+    "assist": {
+      "id": 442,
+      "name": "E. Taşdemir"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 37,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2211,
+      "name": "Nicolas Janvier"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 3
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 48211,
+      "name": "Fidan Aliti"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 53,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 41100,
+      "name": "Bruno Viana"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Handball"
+  },
+  {
+    "time": {
+      "elapsed": 54,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 48211,
+      "name": "F. Aliti"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 63284,
+      "name": "A. Kızıldağ"
+    },
+    "assist": {
+      "id": 50220,
+      "name": "E. Ersoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 65,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 143295,
+      "name": "O. Özçiçek"
+    },
+    "assist": {
+      "id": 47292,
+      "name": "K. Kodro"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 23121,
+      "name": "Quentin Daubin"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 49941,
+      "name": "E. Karaca"
+    },
+    "assist": {
+      "id": 111,
+      "name": "Rony Lopes"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2211,
+      "name": "N. Janvier"
+    },
+    "assist": {
+      "id": 10240,
+      "name": "Richard"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 289306,
+      "name": "Loide Augusto"
+    },
+    "assist": {
+      "id": 2910,
+      "name": "Hwang Ui-Jo"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 21008,
+      "name": "S. MBakata"
+    },
+    "assist": {
+      "id": 163188,
+      "name": "M. Cihan"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2910,
+      "name": "Hwang Ui-Jo"
+    },
+    "assist": {
+      "id": 19042,
+      "name": "F. Hadergjonaj"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 50079,
+      "name": "F. Aksoy"
+    },
+    "assist": {
+      "id": 266487,
+      "name": "B. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2910,
+      "name": "Hwang Ui-Jo"
+    },
+    "assist": {
+      "id": 111,
+      "name": "Rony Lopes"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

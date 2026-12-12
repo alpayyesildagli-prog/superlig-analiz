@@ -1,0 +1,398 @@
+[
+  {
+    "time": {
+      "elapsed": 21,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 915,
+      "name": "Gabriel Paulista"
+    },
+    "assist": {
+      "id": 50046,
+      "name": "E. Topçu"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 29,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "Ciro Immobile"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty confirmed",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 31,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 32,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 451,
+      "name": "Badou Ndiaye"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 38,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "Ciro Immobile"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 43,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 43194,
+      "name": "Deian Sorescu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 44,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 100612,
+      "name": "Christophe Lungoyi"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 3
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 104808,
+      "name": "Enric Saborit"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 55,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 50046,
+      "name": "Emirhan Topçu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 50220,
+      "name": "E. Ersoy"
+    },
+    "assist": {
+      "id": 62323,
+      "name": "M. Eskihellaç"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 64304,
+      "name": "Kacper Kozłowski"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 64304,
+      "name": "K. Kozłowski"
+    },
+    "assist": {
+      "id": 47292,
+      "name": "K. Kodro"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 206,
+      "name": "João Mário"
+    },
+    "assist": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 100612,
+      "name": "C. Lungoyi"
+    },
+    "assist": {
+      "id": 37440,
+      "name": "H. Dervişoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 53533,
+      "name": "B. Zaynutdinov"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "assist": {
+      "id": 61993,
+      "name": "T. Sanuç"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 25921,
+      "name": "A. Maxim"
+    },
+    "assist": {
+      "id": 41100,
+      "name": "Bruno Viana"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

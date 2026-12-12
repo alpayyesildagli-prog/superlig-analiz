@@ -1,0 +1,420 @@
+[
+  {
+    "time": {
+      "elapsed": 5,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 134564,
+      "name": "Ogün Bayrak"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 39,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": 326102,
+      "name": "Rômulo"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 42,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 326102,
+      "name": "Rômulo"
+    },
+    "assist": {
+      "id": 107332,
+      "name": "Djalma Silva"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 2
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 62384,
+      "name": "Tayfun Aydoğan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 62384,
+      "name": "T. Aydoğan"
+    },
+    "assist": {
+      "id": 8681,
+      "name": "N. Alioui"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 54,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 56,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 282773,
+      "name": "İ. Çelik"
+    },
+    "assist": {
+      "id": 70346,
+      "name": "A. Aymbetov"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 59,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 109691,
+      "name": "D. Tijanič"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": 291476,
+      "name": "D. Fofana"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 109691,
+      "name": "D. Tijanič"
+    },
+    "assist": {
+      "id": 351013,
+      "name": "K. Matsuki"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 291476,
+      "name": "D. Fofana"
+    },
+    "assist": {
+      "id": 303493,
+      "name": "N. Miroshi"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 134564,
+      "name": "Ogün Bayrak"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 134564,
+      "name": "Ogün Bayrak"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 352371,
+      "name": "Victor Hugo"
+    },
+    "assist": {
+      "id": 49964,
+      "name": "N. Sangaré"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 107332,
+      "name": "Djalma Silva"
+    },
+    "assist": {
+      "id": 1346,
+      "name": "İ. Köybaşı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 36906,
+      "name": "Y. Barası"
+    },
+    "assist": {
+      "id": 456146,
+      "name": "O. Demirbag"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 70346,
+      "name": "A. Aymbetov"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 3
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 350319,
+      "name": "O. Kaynak"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 3
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 143268,
+      "name": "A. Burak"
+    },
+    "assist": {
+      "id": 335577,
+      "name": "B. Ersoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

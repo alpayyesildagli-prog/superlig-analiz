@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 31,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50180,
+      "name": "S. Gürler"
+    },
+    "assist": {
+      "id": 41161,
+      "name": "Davidson"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 39,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 20968,
+      "name": "Ousseynou Ba"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 56,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 85205,
+      "name": "Olivier Kemen"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 47443,
+      "name": "O. Yokuşlu"
+    },
+    "assist": {
+      "id": 286839,
+      "name": "S. Saatçı"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 146008,
+      "name": "M. Cham"
+    },
+    "assist": {
+      "id": 47461,
+      "name": "E. Bardhi"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50126,
+      "name": "D. Türüç"
+    },
+    "assist": {
+      "id": 24885,
+      "name": "B. Özcan"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 85205,
+      "name": "O. Kemen"
+    },
+    "assist": {
+      "id": 69942,
+      "name": "João Figueiredo"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 43092,
+      "name": "D. Drăguș"
+    },
+    "assist": {
+      "id": 319514,
+      "name": "C. Çanak"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "K. Piątek"
+    },
+    "assist": {
+      "id": 21270,
+      "name": "P. Keny"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 137223,
+      "name": "Jerome Opoku"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49860,
+      "name": "E. Višća"
+    },
+    "assist": {
+      "id": 1738,
+      "name": "B. Barišić"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "assist": {
+      "id": 62114,
+      "name": "O. Ergün"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49860,
+      "name": "E. Višća"
+    },
+    "assist": {
+      "id": 50057,
+      "name": "E. Elmalı"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

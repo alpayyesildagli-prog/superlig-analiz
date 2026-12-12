@@ -1,0 +1,332 @@
+[
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 383860,
+      "name": "E. Bulut"
+    },
+    "assist": {
+      "id": 127164,
+      "name": "A. Zeqiri"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 66127,
+      "name": "V. Jurečka"
+    },
+    "assist": {
+      "id": 11012,
+      "name": "A. Sowe"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 50,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 180644,
+      "name": "Ibrahim Olawoyin"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 52,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 50006,
+      "name": "Amir Hadžiahmetović"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 58,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 48566,
+      "name": "Arlind Ajeti"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 60,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 49986,
+      "name": "Fredy"
+    },
+    "assist": {
+      "id": 50202,
+      "name": "T. Antalyalı"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 61812,
+      "name": "İ. Pehlivan"
+    },
+    "assist": {
+      "id": 151943,
+      "name": "M. Pala"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "D. Varešanović"
+    },
+    "assist": {
+      "id": 18780,
+      "name": "R. Ghezzal"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 11307,
+      "name": "Z. Dimitrov"
+    },
+    "assist": {
+      "id": 182155,
+      "name": "E. Bilsel"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 22168,
+      "name": "Pedro Brazão"
+    },
+    "assist": {
+      "id": 61972,
+      "name": "K. Özer"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 73509,
+      "name": "H. Aliqulov"
+    },
+    "assist": {
+      "id": 137430,
+      "name": "A. Yaşar"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 11012,
+      "name": "A. Sowe"
+    },
+    "assist": {
+      "id": 18780,
+      "name": "R. Ghezzal"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 305863,
+      "name": "M. Mohammed"
+    },
+    "assist": {
+      "id": 62530,
+      "name": "S. Yalçın"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 327386,
+      "name": "A. Aslan"
+    },
+    "assist": {
+      "id": 63072,
+      "name": "C. Dumanlı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 63072,
+      "name": "Celal Dumanli"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  }
+]

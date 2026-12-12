@@ -1,0 +1,420 @@
+[
+  {
+    "time": {
+      "elapsed": 23,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49860,
+      "name": "E. Višća"
+    },
+    "assist": {
+      "id": 49942,
+      "name": "O. Tufan"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 44,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "Dal Varešanović"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 10
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 2335,
+      "name": "Attila Mocsi"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 8
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "Dal Varešanović"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 182422,
+      "name": "Enis Destan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 10
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 50006,
+      "name": "A. Hadžiahmetović                                 "
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 59,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 182422,
+      "name": "E. Destan"
+    },
+    "assist": {
+      "id": 43092,
+      "name": "D. Drăguș"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 59,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49942,
+      "name": "O. Tufan"
+    },
+    "assist": {
+      "id": 319514,
+      "name": "C. Çanak"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "D. Varešanović"
+    },
+    "assist": {
+      "id": 329377,
+      "name": "M. Buljubašić"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 1186,
+      "name": "D. Akintola"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 67,
+      "name": "S. Denswil"
+    },
+    "assist": {
+      "id": 146008,
+      "name": "M. Cham"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 180644,
+      "name": "I. Olawoyin"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 47443,
+      "name": "Okay Yokuşlu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49860,
+      "name": "E. Višća"
+    },
+    "assist": {
+      "id": 21447,
+      "name": "U. Bozok"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 302152,
+      "name": "Pedro Malheiro"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 180644,
+      "name": "I. Olawoyin"
+    },
+    "assist": {
+      "id": 137430,
+      "name": "A. Yaşar"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 11012,
+      "name": "A. Sowe"
+    },
+    "assist": {
+      "id": 66127,
+      "name": "V. Jurečka"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 1186,
+      "name": "D. Akintola"
+    },
+    "assist": {
+      "id": 383860,
+      "name": "E. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 18780,
+      "name": "R. Ghezzal"
+    },
+    "assist": {
+      "id": 338502,
+      "name": "E. Korkmaz"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

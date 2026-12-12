@@ -1,0 +1,332 @@
+[
+  {
+    "time": {
+      "elapsed": 32,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 569,
+      "name": "Gedson Fernandes"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Handball"
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 611,
+      "name": "Fenerbahce",
+      "logo": "https://media.api-sports.io/football/teams/611.png"
+    },
+    "player": {
+      "id": 790,
+      "name": "E. Džeko"
+    },
+    "assist": {
+      "id": 47422,
+      "name": "Y. En-Nesyri"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 611,
+      "name": "Fenerbahce",
+      "logo": "https://media.api-sports.io/football/teams/611.png"
+    },
+    "player": {
+      "id": 22173,
+      "name": "A. Saint-Maximin"
+    },
+    "assist": {
+      "id": 40403,
+      "name": "S. Szymański"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 31058,
+      "name": "S. Uçan"
+    },
+    "assist": {
+      "id": 297,
+      "name": "A. Oxlade-Chamberlain"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 61993,
+      "name": "T. Sanuç"
+    },
+    "assist": {
+      "id": 53533,
+      "name": "B. Zaynutdinov"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 297,
+      "name": "A. Oxlade-Chamberlain"
+    },
+    "assist": {
+      "id": 18816,
+      "name": "A. Masuaku"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": 336567,
+      "name": "S. Kılıçsoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "assist": {
+      "id": 311083,
+      "name": "C. Ndour"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 611,
+      "name": "Fenerbahce",
+      "logo": "https://media.api-sports.io/football/teams/611.png"
+    },
+    "player": {
+      "id": 1821,
+      "name": "F. Kostić"
+    },
+    "assist": {
+      "id": 49857,
+      "name": "İ. Kahveci"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 611,
+      "name": "Fenerbahce",
+      "logo": "https://media.api-sports.io/football/teams/611.png"
+    },
+    "player": {
+      "id": 905,
+      "name": "Fred"
+    },
+    "assist": {
+      "id": 18768,
+      "name": "C. Tosun"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 611,
+      "name": "Fenerbahce",
+      "logo": "https://media.api-sports.io/football/teams/611.png"
+    },
+    "player": {
+      "id": 1719,
+      "name": "M. Müldür"
+    },
+    "assist": {
+      "id": 19588,
+      "name": "B. Osayi-Samuel"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 611,
+      "name": "Fenerbahce",
+      "logo": "https://media.api-sports.io/football/teams/611.png"
+    },
+    "player": {
+      "id": 21633,
+      "name": "Alexander Djiku"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 569,
+      "name": "Gedson Fernandes"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 569,
+      "name": "Gedson Fernandes"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 5,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 282946,
+      "name": "Nuno Lima"
+    },
+    "assist": {
+      "id": 2211,
+      "name": "N. Janvier"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 7,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 31,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 286825,
+      "name": "Yusuf Özdemir"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 31058,
+      "name": "S. Uçan"
+    },
+    "assist": {
+      "id": 311083,
+      "name": "C. Ndour"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 56,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 50079,
+      "name": "F. Aksoy"
+    },
+    "assist": {
+      "id": 10240,
+      "name": "Richard"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 282946,
+      "name": "Nuno Lima"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "assist": {
+      "id": 297,
+      "name": "A. Oxlade-Chamberlain"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 53533,
+      "name": "B. Zaynutdinov"
+    },
+    "assist": {
+      "id": 18816,
+      "name": "A. Masuaku"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 49941,
+      "name": "E. Karaca"
+    },
+    "assist": {
+      "id": 2910,
+      "name": "Hwang Ui-Jo"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 289306,
+      "name": "Loide Augusto"
+    },
+    "assist": {
+      "id": 111,
+      "name": "Rony Lopes"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 2211,
+      "name": "N. Janvier"
+    },
+    "assist": {
+      "id": 266487,
+      "name": "B. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 286825,
+      "name": "Yusuf Özdemir"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 42006,
+      "name": "Al Musrati"
+    },
+    "assist": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 3
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 436179,
+      "name": "Mustafa Hekimoglu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  }
+]

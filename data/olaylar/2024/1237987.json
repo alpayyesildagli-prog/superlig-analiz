@@ -1,0 +1,376 @@
+[
+  {
+    "time": {
+      "elapsed": 17,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 50046,
+      "name": "Emirhan Topçu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 31,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 36906,
+      "name": "Y. Barası"
+    },
+    "assist": {
+      "id": 62472,
+      "name": "T. Kalender"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 39,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 70346,
+      "name": "A. Aymbetov"
+    },
+    "assist": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 18816,
+      "name": "A. Masuaku"
+    },
+    "assist": {
+      "id": 53533,
+      "name": "B. Zaynutdinov"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 297,
+      "name": "A. Oxlade-Chamberlain"
+    },
+    "assist": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 237120,
+      "name": "Maestro"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 282773,
+      "name": "İzzet Çelik"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 42006,
+      "name": "Al Musrati"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 128955,
+      "name": "C. Keleş"
+    },
+    "assist": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 61993,
+      "name": "Tayyip Talha Sanuç"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Professional foul last man"
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 282773,
+      "name": "İ. Çelik"
+    },
+    "assist": {
+      "id": 62384,
+      "name": "T. Aydoğan"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 70346,
+      "name": "A. Aymbetov"
+    },
+    "assist": {
+      "id": 306566,
+      "name": "F. Shehu"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 31058,
+      "name": "S. Uçan"
+    },
+    "assist": {
+      "id": 206,
+      "name": "João Mário"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 3
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 62384,
+      "name": "Tayfun Aydoğan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 36906,
+      "name": "Y. Barası"
+    },
+    "assist": {
+      "id": 456146,
+      "name": "O. Demirbag"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 11
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 335577,
+      "name": "B. Ersoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 461,
+      "name": "A. Kol"
+    },
+    "assist": {
+      "id": 125450,
+      "name": "B. Balat"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

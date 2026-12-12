@@ -1,0 +1,288 @@
+[
+  {
+    "time": {
+      "elapsed": 41,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 61870,
+      "name": "Murat Paluli"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 19051,
+      "name": "A. Pritchard"
+    },
+    "assist": {
+      "id": 197114,
+      "name": "T. Böke"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 103550,
+      "name": "A. Turgunboev"
+    },
+    "assist": {
+      "id": 26741,
+      "name": "A. Poungouras"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 50067,
+      "name": "H. Hajradinović"
+    },
+    "assist": {
+      "id": 40401,
+      "name": "Cafú"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 21101,
+      "name": "S. Moutoussamy"
+    },
+    "assist": {
+      "id": 50204,
+      "name": "E. Başsan"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 8642,
+      "name": "M. Fall"
+    },
+    "assist": {
+      "id": 2762,
+      "name": "J. Brekalo"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 50074,
+      "name": "Bengali-Fodé Koita"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 70,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 25522,
+      "name": "Gökhan Gül"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 8532,
+      "name": "Charis Charisis"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 8532,
+      "name": "C. Charisis"
+    },
+    "assist": {
+      "id": 50083,
+      "name": "Z. Erdal"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 44612,
+      "name": "Garry Rodrigues"
+    },
+    "assist": {
+      "id": 46725,
+      "name": "R. Manaj"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 50235,
+      "name": "A. Kara"
+    },
+    "assist": {
+      "id": 50071,
+      "name": "L. Sadiku"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 25522,
+      "name": "G. Gül"
+    },
+    "assist": {
+      "id": 30803,
+      "name": "A. Barák"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  }
+]
