@@ -1,0 +1,332 @@
+[
+  {
+    "time": {
+      "elapsed": 17,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 20674,
+      "name": "S. Banza"
+    },
+    "assist": {
+      "id": 49860,
+      "name": "E. Višća"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 44,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 50046,
+      "name": "Emirhan Topçu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 53,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 18816,
+      "name": "A. Masuaku"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 56,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 18816,
+      "name": "Arthur Masuaku"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 61,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 297,
+      "name": "A. Oxlade-Chamberlain"
+    },
+    "assist": {
+      "id": 50006,
+      "name": "A. Hadžiahmetović"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 65,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 63627,
+      "name": "A. Batahov"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Own Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49942,
+      "name": "O. Tufan"
+    },
+    "assist": {
+      "id": 105320,
+      "name": "O. Zubkov"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 146008,
+      "name": "M. Cham"
+    },
+    "assist": {
+      "id": 19104,
+      "name": "J. Lundstram"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "assist": {
+      "id": 336567,
+      "name": "S. Kılıçsoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "assist": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 61993,
+      "name": "T. Sanuç"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 19104,
+      "name": "John Lundstram"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 107303,
+      "name": "D. Sikan"
+    },
+    "assist": {
+      "id": 182422,
+      "name": "E. Destan"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 39,
+      "name": "Stefan Savić"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49860,
+      "name": "Edin Višća"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  }
+]

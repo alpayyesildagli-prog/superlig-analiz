@@ -1,0 +1,398 @@
+[
+  {
+    "time": {
+      "elapsed": -5,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 1346,
+      "name": "İsmail Köybaşı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 24,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 107332,
+      "name": "Djalma Silva"
+    },
+    "assist": {
+      "id": 1346,
+      "name": "İ. Köybaşı"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 29,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 1953,
+      "name": "Lasse Nielsen"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 44,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 15837,
+      "name": "Carlo Holse"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 5
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 303493,
+      "name": "N. Miroshi"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 51,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": 326102,
+      "name": "Rômulo"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 351013,
+      "name": "K. Matsuki"
+    },
+    "assist": {
+      "id": 50244,
+      "name": "K. Kanatsızkuş"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 1434,
+      "name": "L. Dimata"
+    },
+    "assist": {
+      "id": 24970,
+      "name": "K. Schindler"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 24970,
+      "name": "K. Schindler"
+    },
+    "assist": {
+      "id": 50091,
+      "name": "E. Kılınç"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 50244,
+      "name": "Kubilay Kanatsızkuş"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 273762,
+      "name": "Y. Çift"
+    },
+    "assist": {
+      "id": 49848,
+      "name": "S. Aydoğdu"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 453,
+      "name": "C. Yüksel"
+    },
+    "assist": {
+      "id": 137403,
+      "name": "A. Muja"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 109691,
+      "name": "D. Tijanič"
+    },
+    "assist": {
+      "id": 352371,
+      "name": "Victor Hugo"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 414142,
+      "name": "A. Dennis"
+    },
+    "assist": {
+      "id": 7213,
+      "name": "D. Erdoğan"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 7
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 7213,
+      "name": "Doğan Erdoğan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 50091,
+      "name": "E. Kılınç"
+    },
+    "assist": {
+      "id": 368103,
+      "name": "B. Çetin"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 3
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 24873,
+      "name": "R. van Drongelen"
+    },
+    "assist": {
+      "id": 20044,
+      "name": "M. Bola"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

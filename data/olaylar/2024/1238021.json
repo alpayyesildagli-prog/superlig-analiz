@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 26,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 25921,
+      "name": "Alexandru Maxim"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 4
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 143705,
+      "name": "Gökdeniz Bayrakdar"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 51,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 61949,
+      "name": "B. Bozan"
+    },
+    "assist": {
+      "id": 26730,
+      "name": "S. Dioudis"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 143705,
+      "name": "G. Bayrakdar"
+    },
+    "assist": {
+      "id": 11307,
+      "name": "Z. Dimitrov"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 48698,
+      "name": "T. Seferi"
+    },
+    "assist": {
+      "id": 31562,
+      "name": "G. Pușcaș"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 305863,
+      "name": "M. Mohammed"
+    },
+    "assist": {
+      "id": 22168,
+      "name": "Pedro Brazão"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 25921,
+      "name": "A. Maxim"
+    },
+    "assist": {
+      "id": 100612,
+      "name": "C. Lungoyi"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 107268,
+      "name": "C. Şen"
+    },
+    "assist": {
+      "id": 152078,
+      "name": "Ü. Ergün"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 37382,
+      "name": "Jonathan Okita"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 62323,
+      "name": "Mustafa Eskihellaç"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 50202,
+      "name": "Taylan Antalyalı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 30848,
+      "name": "D. Okereke"
+    },
+    "assist": {
+      "id": 47292,
+      "name": "K. Kodro"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 37382,
+      "name": "J. Okita"
+    },
+    "assist": {
+      "id": 63072,
+      "name": "C. Dumanlı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 37440,
+      "name": "H. Dervişoğlu"
+    },
+    "assist": {
+      "id": 143295,
+      "name": "O. Özçiçek"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  }
+]

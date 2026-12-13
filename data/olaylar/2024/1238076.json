@@ -1,0 +1,398 @@
+[
+  {
+    "time": {
+      "elapsed": -5,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 62684,
+      "name": "Suleyman Ozdamar"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 10,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 305863,
+      "name": "Musah Mohammed"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 26,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 335577,
+      "name": "Burhan Ersoy"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 38,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 50105,
+      "name": "V. Karakuş"
+    },
+    "assist": {
+      "id": 442408,
+      "name": "M. Eser"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 1
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 47461,
+      "name": "Enis Bardhi"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 328155,
+      "name": "A. Kurtulan"
+    },
+    "assist": {
+      "id": 456146,
+      "name": "O. Demirbag"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 70346,
+      "name": "A. Aymbetov"
+    },
+    "assist": {
+      "id": 273763,
+      "name": "S. Kavrazlı"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 327386,
+      "name": "A. Aslan"
+    },
+    "assist": {
+      "id": 48698,
+      "name": "T. Seferi"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 335577,
+      "name": "B. Ersoy"
+    },
+    "assist": {
+      "id": 87368,
+      "name": "A. Aktaş"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 47461,
+      "name": "E. Bardhi"
+    },
+    "assist": {
+      "id": 143705,
+      "name": "G. Bayrakdar"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 31562,
+      "name": "G. Pușcaș"
+    },
+    "assist": {
+      "id": 11307,
+      "name": "Z. Dimitrov"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 37382,
+      "name": "J. Okita"
+    },
+    "assist": {
+      "id": 182155,
+      "name": "E. Bilsel"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 49957,
+      "name": "Ondřej Čelůstka"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 36906,
+      "name": "Y. Barası"
+    },
+    "assist": {
+      "id": 350319,
+      "name": "O. Kaynak"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 49957,
+      "name": "O. Čelůstka"
+    },
+    "assist": {
+      "id": 63072,
+      "name": "C. Dumanlı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 8
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 442408,
+      "name": "Murat Uğur Eser"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 182155,
+      "name": "Ege Bilsel"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 8
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 456146,
+      "name": "O. Demirbag"
+    },
+    "assist": {
+      "id": 498252,
+      "name": "A. Yılmaz"
+    },
+    "type": "subst",
+    "detail": "Substitution 6",
+    "comments": null
+  }
+]

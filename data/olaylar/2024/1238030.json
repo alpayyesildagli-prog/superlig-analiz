@@ -1,0 +1,508 @@
+[
+  {
+    "time": {
+      "elapsed": 5,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 46725,
+      "name": "R. Manaj"
+    },
+    "assist": {
+      "id": 50204,
+      "name": "E. Başsan"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 10,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 134492,
+      "name": "O. Piri"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Own Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 23,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 3407,
+      "name": "Stéphane Bahoken"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Violent conduct"
+  },
+  {
+    "time": {
+      "elapsed": 33,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 44612,
+      "name": "Garry Rodrigues"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 44,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 24860,
+      "name": "Carlos Mané"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 1
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 44612,
+      "name": "Garry Rodrigues"
+    },
+    "assist": {
+      "id": 46725,
+      "name": "R. Manaj"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 29770,
+      "name": "A. Karimi"
+    },
+    "assist": {
+      "id": 45020,
+      "name": "D. Nazon"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 62419,
+      "name": "R. Civelek"
+    },
+    "assist": {
+      "id": 64261,
+      "name": "Y. Ackah"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 45020,
+      "name": "D. Nazon"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 44612,
+      "name": "Garry Rodrigues"
+    },
+    "assist": {
+      "id": 26128,
+      "name": "E. Bekiroğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 24860,
+      "name": "Carlos Mané"
+    },
+    "assist": {
+      "id": 41370,
+      "name": "Aylton Boa Morte"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 26128,
+      "name": "Efkan Bekiroğlu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 50204,
+      "name": "E. Başsan"
+    },
+    "assist": {
+      "id": 46725,
+      "name": "R. Manaj"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 1355,
+      "name": "T. Ciğerci"
+    },
+    "assist": {
+      "id": 26741,
+      "name": "A. Poungouras"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 49838,
+      "name": "Joseph Attamah"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 49838,
+      "name": "Joseph Attamah"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 49838,
+      "name": "Joseph Attamah"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 50082,
+      "name": "U. Çiftçi"
+    },
+    "assist": {
+      "id": 50083,
+      "name": "Z. Erdal"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 21101,
+      "name": "S. Moutoussamy"
+    },
+    "assist": {
+      "id": 454288,
+      "name": "O. Aksoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 50204,
+      "name": "E. Başsan"
+    },
+    "assist": {
+      "id": 448426,
+      "name": "M. Kaya"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 53659,
+      "name": "Miguel Cardoso"
+    },
+    "assist": {
+      "id": 2686,
+      "name": "M. Hosseini"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 1001,
+      "name": "Kayserispor",
+      "logo": "https://media.api-sports.io/football/teams/1001.png"
+    },
+    "player": {
+      "id": 41370,
+      "name": "Aylton Boa Morte"
+    },
+    "assist": {
+      "id": 1998,
+      "name": "K. Yılmaz"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 1002,
+      "name": "Sivasspor",
+      "logo": "https://media.api-sports.io/football/teams/1002.png"
+    },
+    "player": {
+      "id": 46725,
+      "name": "R. Manaj"
+    },
+    "assist": {
+      "id": 61870,
+      "name": "M. Paluli"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

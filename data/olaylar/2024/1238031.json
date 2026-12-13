@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 41,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 42006,
+      "name": "Mutassim Al Musrati"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa Silva"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 36889,
+      "name": "J. Svensson"
+    },
+    "assist": {
+      "id": 26275,
+      "name": "O. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 336567,
+      "name": "S. Kılıçsoy"
+    },
+    "assist": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 297,
+      "name": "A. Oxlade-Chamberlain"
+    },
+    "assist": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 61,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2114,
+      "name": "Moussa Djenepo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2114,
+      "name": "M. Djenepo"
+    },
+    "assist": {
+      "id": 18854,
+      "name": "A. Townsend"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 50043,
+      "name": "B. Samudio"
+    },
+    "assist": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 25324,
+      "name": "M. Rashica"
+    },
+    "assist": {
+      "id": 206,
+      "name": "João Mário"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 50046,
+      "name": "E. Topçu"
+    },
+    "assist": {
+      "id": 53533,
+      "name": "B. Zaynutdinov"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2865,
+      "name": "S. Larsson"
+    },
+    "assist": {
+      "id": 111274,
+      "name": "R. Safouri"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 1964,
+      "name": "E. Rakip"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 49963,
+      "name": "B. Öztürk"
+    },
+    "assist": {
+      "id": 9737,
+      "name": "Thalisson Kelven"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  }
+]
