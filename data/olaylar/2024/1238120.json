@@ -1,0 +1,266 @@
+[
+  {
+    "time": {
+      "elapsed": 27,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "assist": {
+      "id": 206,
+      "name": "João Mário"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 31058,
+      "name": "S. Uçan"
+    },
+    "assist": {
+      "id": 26275,
+      "name": "O. Bulut"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 14602,
+      "name": "I. Brnić"
+    },
+    "assist": {
+      "id": 69942,
+      "name": "João Figueiredo"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 915,
+      "name": "Gabriel Paulista"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 297,
+      "name": "A. Oxlade-Chamberlain"
+    },
+    "assist": {
+      "id": 414405,
+      "name": "K. Arroyo"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50018,
+      "name": "Ö. Şahiner"
+    },
+    "assist": {
+      "id": 137223,
+      "name": "J. Opoku"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 50126,
+      "name": "D. Türüç"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "assist": {
+      "id": 1863,
+      "name": "C. Immobile"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "K. Piątek"
+    },
+    "assist": {
+      "id": 21270,
+      "name": "P. Keny"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 85205,
+      "name": "O. Kemen"
+    },
+    "assist": {
+      "id": 128968,
+      "name": "U. Güneş"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 4,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 119780,
+      "name": "Blaž Kramer"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 30,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 40472,
+      "name": "Guilherme"
+    },
+    "assist": {
+      "id": 62023,
+      "name": "Y. Subaşı"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 37,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 152845,
+      "name": "Melih Ibrahimoglu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 41,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 85205,
+      "name": "Olivier Kemen"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 14602,
+      "name": "I. Brnić"
+    },
+    "assist": {
+      "id": 50126,
+      "name": "D. Türüç"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "K. Piątek"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50126,
+      "name": "Deniz Türüç"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 49919,
+      "name": "D. Aleksić"
+    },
+    "assist": {
+      "id": 50246,
+      "name": "U. Nayir"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 443739,
+      "name": "H. Güreler"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 182072,
+      "name": "Pedrinho"
+    },
+    "assist": {
+      "id": 61939,
+      "name": "O. Ülgün"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50008,
+      "name": "M. Jevtović"
+    },
+    "assist": {
+      "id": 15650,
+      "name": "L. Prip"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "K. Piątek"
+    },
+    "assist": {
+      "id": 21270,
+      "name": "P. Keny"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "assist": {
+      "id": 128968,
+      "name": "U. Güneş"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 85205,
+      "name": "O. Kemen"
+    },
+    "assist": {
+      "id": 69942,
+      "name": "João Figueiredo"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

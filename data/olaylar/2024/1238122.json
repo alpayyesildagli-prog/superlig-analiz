@@ -1,0 +1,332 @@
+[
+  {
+    "time": {
+      "elapsed": 7,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 180916,
+      "name": "Juan"
+    },
+    "assist": {
+      "id": 321648,
+      "name": "Emersonn"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 24,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 119780,
+      "name": "B. Kramer"
+    },
+    "assist": {
+      "id": 50008,
+      "name": "M. Jevtović"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 34,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 119682,
+      "name": "Héliton"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 119682,
+      "name": "Héliton"
+    },
+    "assist": {
+      "id": 1953,
+      "name": "L. Nielsen"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 61939,
+      "name": "O. Ülgün"
+    },
+    "assist": {
+      "id": 49919,
+      "name": "D. Aleksić"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 1346,
+      "name": "İ. Köybaşı"
+    },
+    "assist": {
+      "id": 49964,
+      "name": "N. Sangaré"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 134564,
+      "name": "O. Bayrak"
+    },
+    "assist": {
+      "id": 87633,
+      "name": "M. Bokélé"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 119780,
+      "name": "Blaž Kramer"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 7213,
+      "name": "D. Erdoğan"
+    },
+    "assist": {
+      "id": 352371,
+      "name": "Victor Hugo"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 61986,
+      "name": "Adil Demirbağ"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 182072,
+      "name": "Pedrinho"
+    },
+    "assist": {
+      "id": 94576,
+      "name": "M. Bjørlo"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50234,
+      "name": "Y. Erdoğan"
+    },
+    "assist": {
+      "id": 50246,
+      "name": "U. Nayir"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 194880,
+      "name": "Alassane Ndao"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 62023,
+      "name": "Y. Subaşı"
+    },
+    "assist": {
+      "id": 48625,
+      "name": "N. Boranijašević"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 402493,
+      "name": "Deniz Ertaş"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  }
+]

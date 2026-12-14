@@ -1,0 +1,244 @@
+[
+  {
+    "time": {
+      "elapsed": 28,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 451,
+      "name": "Badou Ndiaye"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 39,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 50239,
+      "name": "Furkan Soyalp"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 30848,
+      "name": "D. Okereke"
+    },
+    "assist": {
+      "id": 37440,
+      "name": "H. Dervişoğlu"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 53,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 197784,
+      "name": "Jakub Kałuziński"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "assist": {
+      "id": 50043,
+      "name": "B. Samudio"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 50239,
+      "name": "F. Soyalp"
+    },
+    "assist": {
+      "id": 143295,
+      "name": "O. Özçiçek"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 62915,
+      "name": "S. Dikmen"
+    },
+    "assist": {
+      "id": 101413,
+      "name": "A. Dursun"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 49963,
+      "name": "B. Öztürk"
+    },
+    "assist": {
+      "id": 505211,
+      "name": "B. Topdemir"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 49969,
+      "name": "B. Balcı"
+    },
+    "assist": {
+      "id": 128850,
+      "name": "M. Yılmaz"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 64304,
+      "name": "K. Kozłowski"
+    },
+    "assist": {
+      "id": 100612,
+      "name": "C. Lungoyi"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 111274,
+      "name": "Ramzi Safuri"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  }
+]

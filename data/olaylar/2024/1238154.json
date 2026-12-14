@@ -1,0 +1,464 @@
+[
+  {
+    "time": {
+      "elapsed": 4,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 48312,
+      "name": "C. Strandberg"
+    },
+    "assist": {
+      "id": 25076,
+      "name": "G. Sağlam"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 9,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "K. Piątek"
+    },
+    "assist": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 25,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 28630,
+      "name": "Funsho Bamgboye"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 30,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 41973,
+      "name": "Miguel Crespo"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 2
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "Krzysztof Piątek"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Missed Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 56,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 21589,
+      "name": "B. Boutobba"
+    },
+    "assist": {
+      "id": 49870,
+      "name": "K. Çörekçi"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 50126,
+      "name": "D. Türüç"
+    },
+    "assist": {
+      "id": 14602,
+      "name": "I. Brnić"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 49870,
+      "name": "K. Çörekçi"
+    },
+    "assist": {
+      "id": 61927,
+      "name": "K. Alıcı"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 28630,
+      "name": "F. Bamgboye"
+    },
+    "assist": {
+      "id": 63030,
+      "name": "B. Yılmaz"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 61820,
+      "name": "B. Özdemir"
+    },
+    "assist": {
+      "id": 128968,
+      "name": "U. Güneş"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 85205,
+      "name": "O. Kemen"
+    },
+    "assist": {
+      "id": 69942,
+      "name": "João Figueiredo"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 291531,
+      "name": "Chandrel Massanga"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 14602,
+      "name": "I. Brnić"
+    },
+    "assist": {
+      "id": 128968,
+      "name": "U. Güneş"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 20836,
+      "name": "Christopher Operi"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 25076,
+      "name": "G. Sağlam"
+    },
+    "assist": {
+      "id": 505018,
+      "name": "D. Aksoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1651,
+      "name": "K. Piątek"
+    },
+    "assist": {
+      "id": 21270,
+      "name": "P. Keny"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 1921,
+      "name": "Y. Sarı"
+    },
+    "assist": {
+      "id": 161638,
+      "name": "F. Ebosele"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 20805,
+      "name": "Guy-Marcelin Kilama"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 63030,
+      "name": "Recep Burak Yılmaz"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 62195,
+      "name": "C. Sertel"
+    },
+    "assist": {
+      "id": 359301,
+      "name": "B. Sarka"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 564,
+      "name": "Istanbul Basaksehir",
+      "logo": "https://media.api-sports.io/football/teams/564.png"
+    },
+    "player": {
+      "id": 69942,
+      "name": "João Figueiredo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "time": {
+      "elapsed": 19,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 50244,
+      "name": "K. Kanatsızkuş"
+    },
+    "assist": {
+      "id": 1953,
+      "name": "L. Nielsen"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 27,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 21589,
+      "name": "B. Boutobba"
+    },
+    "assist": {
+      "id": 25076,
+      "name": "G. Sağlam"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 50244,
+      "name": "K. Kanatsızkuş"
+    },
+    "assist": {
+      "id": 321648,
+      "name": "Emersonn"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 109691,
+      "name": "D. Tijanič"
+    },
+    "assist": {
+      "id": 352371,
+      "name": "Victor Hugo"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 2830,
+      "name": "Francisco Calvo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 25076,
+      "name": "Görkem Sağlam"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 48312,
+      "name": "Carlos Strandberg"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Red Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 134564,
+      "name": "O. Bayrak"
+    },
+    "assist": {
+      "id": 49964,
+      "name": "N. Sangaré"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 63030,
+      "name": "B. Yılmaz"
+    },
+    "assist": {
+      "id": 194850,
+      "name": "C. Demir"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 21589,
+      "name": "B. Boutobba"
+    },
+    "assist": {
+      "id": 264118,
+      "name": "Joelson Fernandes"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 49870,
+      "name": "K. Çörekçi"
+    },
+    "assist": {
+      "id": 63149,
+      "name": "S. Temel"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 119682,
+      "name": "Héliton"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 30772,
+      "name": "Koray Günter"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 1
+    },
+    "team": {
+      "id": 994,
+      "name": "Goztepe",
+      "logo": "https://media.api-sports.io/football/teams/994.png"
+    },
+    "player": {
+      "id": 49913,
+      "name": "A. Ildız"
+    },
+    "assist": {
+      "id": 119682,
+      "name": "Héliton"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 3575,
+      "name": "Hatayspor",
+      "logo": "https://media.api-sports.io/football/teams/3575.png"
+    },
+    "player": {
+      "id": 25076,
+      "name": "G. Sağlam"
+    },
+    "assist": {
+      "id": 505018,
+      "name": "D. Aksoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  }
+]

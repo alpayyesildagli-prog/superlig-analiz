@@ -1,0 +1,288 @@
+[
+  {
+    "time": {
+      "elapsed": 30,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 8642,
+      "name": "M. Fall"
+    },
+    "assist": {
+      "id": 25522,
+      "name": "G. Gül"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 36,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 50067,
+      "name": "H. Hajradinović"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 38,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 37157,
+      "name": "T. Vilhena"
+    },
+    "assist": {
+      "id": 10240,
+      "name": "Richard"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 50079,
+      "name": "F. Aksoy"
+    },
+    "assist": {
+      "id": 2910,
+      "name": "Hwang Ui-Jo"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 49,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 286825,
+      "name": "Yusuf Özdemir"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 376039,
+      "name": "Y. Özcan"
+    },
+    "assist": {
+      "id": 2762,
+      "name": "J. Brekalo"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 134490,
+      "name": "E. Keskin"
+    },
+    "assist": {
+      "id": 49941,
+      "name": "E. Karaca"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 16528,
+      "name": "Jhon Espinoza"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 22265,
+      "name": "Nuno da Costa"
+    },
+    "assist": {
+      "id": 128955,
+      "name": "C. Keleş"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 128955,
+      "name": "Can Keleş"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 996,
+      "name": "Alanyaspor",
+      "logo": "https://media.api-sports.io/football/teams/996.png"
+    },
+    "player": {
+      "id": 19042,
+      "name": "F. Hadergjonaj"
+    },
+    "assist": {
+      "id": 2211,
+      "name": "N. Janvier"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 5
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 49469,
+      "name": "M. Ben Ouanes"
+    },
+    "assist": {
+      "id": 1343,
+      "name": "S. Çiftpınar"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 1004,
+      "name": "Kasimpasa",
+      "logo": "https://media.api-sports.io/football/teams/1004.png"
+    },
+    "player": {
+      "id": 25522,
+      "name": "G. Gül"
+    },
+    "assist": {
+      "id": 40401,
+      "name": "Cafú"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  }
+]

@@ -1,0 +1,288 @@
+[
+  {
+    "time": {
+      "elapsed": 20,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 442,
+      "name": "E. Taşdemir"
+    },
+    "assist": {
+      "id": 100612,
+      "name": "C. Lungoyi"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 25,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 24885,
+      "name": "Berkay Özcan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 56,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 62490,
+      "name": "Samet Akaydın"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 61,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 66127,
+      "name": "V. Jurečka"
+    },
+    "assist": {
+      "id": 1186,
+      "name": "D. Akintola"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 24885,
+      "name": "B. Özcan"
+    },
+    "assist": {
+      "id": 151943,
+      "name": "M. Pala"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 30848,
+      "name": "D. Okereke"
+    },
+    "assist": {
+      "id": 3429,
+      "name": "E. Boateng"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "D. Varešanović"
+    },
+    "assist": {
+      "id": 329377,
+      "name": "M. Buljubašić"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 1186,
+      "name": "Babajide David Akintola"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 11012,
+      "name": "A. Sowe"
+    },
+    "assist": {
+      "id": 180644,
+      "name": "I. Olawoyin"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 64304,
+      "name": "K. Kozłowski"
+    },
+    "assist": {
+      "id": 50239,
+      "name": "F. Soyalp"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 3573,
+      "name": "Gazişehir Gaziantep",
+      "logo": "https://media.api-sports.io/football/teams/3573.png"
+    },
+    "player": {
+      "id": 61987,
+      "name": "S. Güler"
+    },
+    "assist": {
+      "id": 47292,
+      "name": "K. Kodro"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 127164,
+      "name": "A. Zeqiri"
+    },
+    "assist": {
+      "id": 380253,
+      "name": "A. Karapo"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 180644,
+      "name": "I. Olawoyin"
+    },
+    "assist": {
+      "id": 11012,
+      "name": "A. Sowe"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

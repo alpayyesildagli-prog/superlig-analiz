@@ -1,0 +1,354 @@
+[
+  {
+    "time": {
+      "elapsed": 18,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 151943,
+      "name": "Mithat Pala"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 151943,
+      "name": "M. Pala"
+    },
+    "assist": {
+      "id": 49883,
+      "name": "A. Ömür"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 47,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50246,
+      "name": "U. Nayir"
+    },
+    "assist": {
+      "id": 40472,
+      "name": "Guilherme"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 52,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 73509,
+      "name": "Husniddin Alikulov"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 59,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50008,
+      "name": "M. Jevtović"
+    },
+    "assist": {
+      "id": 182072,
+      "name": "Pedrinho"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "D. Varešanović"
+    },
+    "assist": {
+      "id": 151971,
+      "name": "T. Şahin"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 73,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50234,
+      "name": "Y. Erdoğan"
+    },
+    "assist": {
+      "id": 43284,
+      "name": "H. Keyta"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50246,
+      "name": "U. Nayir"
+    },
+    "assist": {
+      "id": 50063,
+      "name": "U. Yazğılı"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 127164,
+      "name": "A. Zeqiri"
+    },
+    "assist": {
+      "id": 1186,
+      "name": "D. Akintola"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 24885,
+      "name": "B. Özcan"
+    },
+    "assist": {
+      "id": 18780,
+      "name": "R. Ghezzal"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50063,
+      "name": "U. Yazğılı"
+    },
+    "assist": {
+      "id": 48625,
+      "name": "N. Boranijašević"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 50246,
+      "name": "U. Nayir"
+    },
+    "assist": {
+      "id": 119780,
+      "name": "B. Kramer"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 1007,
+      "name": "Rizespor",
+      "logo": "https://media.api-sports.io/football/teams/1007.png"
+    },
+    "player": {
+      "id": 138833,
+      "name": "D. Varešanović"
+    },
+    "assist": {
+      "id": 66127,
+      "name": "V. Jurečka"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 94576,
+      "name": "M. Bjørlo"
+    },
+    "assist": {
+      "id": 62023,
+      "name": "Y. Subaşı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 6
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 48625,
+      "name": "Nikola Boranijašević"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": null
+    },
+    "team": {
+      "id": 607,
+      "name": "Konyaspor",
+      "logo": "https://media.api-sports.io/football/teams/607.png"
+    },
+    "player": {
+      "id": 402493,
+      "name": "Deniz Ertaş"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  }
+]

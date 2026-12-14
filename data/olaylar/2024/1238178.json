@@ -1,0 +1,310 @@
+[
+  {
+    "time": {
+      "elapsed": 40,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50464,
+      "name": "M. Thiam"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 42,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 14565,
+      "name": "P. Ampem"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 49963,
+      "name": "B. Öztürk"
+    },
+    "assist": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 49,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 21447,
+      "name": "Umut Bozok"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 54,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 62915,
+      "name": "S. Dikmen"
+    },
+    "assist": {
+      "id": 513286,
+      "name": "H. İlçin"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 56,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50181,
+      "name": "Y. Kayan"
+    },
+    "assist": {
+      "id": 443,
+      "name": "E. Akbaba"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50464,
+      "name": "M. Thiam"
+    },
+    "assist": {
+      "id": 451830,
+      "name": "H. Maldar"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 1978,
+      "name": "C. Erkin"
+    },
+    "assist": {
+      "id": 47457,
+      "name": "Rúben Vezo"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 50176,
+      "name": "T. Bingöl"
+    },
+    "assist": {
+      "id": 364378,
+      "name": "H. Akman"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 49969,
+      "name": "B. Balcı"
+    },
+    "assist": {
+      "id": 128850,
+      "name": "M. Yılmaz"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 1964,
+      "name": "E. Rakip"
+    },
+    "assist": {
+      "id": 382221,
+      "name": "A. Gërxhaliu"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 85,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 50043,
+      "name": "B. Samudio"
+    },
+    "assist": {
+      "id": 497164,
+      "name": "T. Özmert"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3588,
+      "name": "Eyüpspor",
+      "logo": "https://media.api-sports.io/football/teams/3588.png"
+    },
+    "player": {
+      "id": 698,
+      "name": "T. Stepanenko"
+    },
+    "assist": {
+      "id": 454255,
+      "name": "E. Çalık"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  }
+]

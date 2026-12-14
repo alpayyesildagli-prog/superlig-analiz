@@ -1,0 +1,486 @@
+[
+  {
+    "time": {
+      "elapsed": 4,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 327386,
+      "name": "A. Aslan"
+    },
+    "assist": {
+      "id": 47461,
+      "name": "E. Bardhi"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 10,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 2139,
+      "name": "Zeki Yavru"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty confirmed",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 11,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 1130,
+      "name": "O. Ntcham"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 38,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 1434,
+      "name": "L. Dimata"
+    },
+    "assist": {
+      "id": 55949,
+      "name": "Ľ. Šatka"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 60,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 37382,
+      "name": "J. Okita"
+    },
+    "assist": {
+      "id": 305863,
+      "name": "M. Mohammed"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 60,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 152078,
+      "name": "Ü. Ergün"
+    },
+    "assist": {
+      "id": 182155,
+      "name": "E. Bilsel"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 60,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 48698,
+      "name": "T. Seferi"
+    },
+    "assist": {
+      "id": 31562,
+      "name": "G. Pușcaș"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 2139,
+      "name": "Z. Yavru"
+    },
+    "assist": {
+      "id": 453,
+      "name": "C. Yüksel"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 69,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 20044,
+      "name": "M. Bola"
+    },
+    "assist": {
+      "id": 62681,
+      "name": "S. Gönül"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 75,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 1130,
+      "name": "Olivier Ntcham"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 76,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 327386,
+      "name": "A. Aslan"
+    },
+    "assist": {
+      "id": 143705,
+      "name": "G. Bayrakdar"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 273762,
+      "name": "Y. Çift"
+    },
+    "assist": {
+      "id": 394,
+      "name": "M. Mouandilmadji"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 48566,
+      "name": "Arlind Ajeti"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 24873,
+      "name": "Rick Van Drongelen"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 1434,
+      "name": "Landry Dimata"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 15837,
+      "name": "Carlo Holse"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 50202,
+      "name": "T. Antalyalı"
+    },
+    "assist": {
+      "id": 63072,
+      "name": "C. Dumanlı"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 88,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 50091,
+      "name": "E. Kılınç"
+    },
+    "assist": {
+      "id": 137403,
+      "name": "A. Muja"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 14
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 49986,
+      "name": "Fredy"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 10
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 63072,
+      "name": "Celal Dumanli"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Penalty cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 4
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 31562,
+      "name": "George Pușcaș"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 11
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 62681,
+      "name": "Soner Gönül"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Argument"
+  }
+]

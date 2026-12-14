@@ -1,0 +1,354 @@
+[
+  {
+    "time": {
+      "elapsed": 5,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 49848,
+      "name": "S. Aydoğdu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 11,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 49848,
+      "name": "S. Aydoğdu"
+    },
+    "assist": {
+      "id": 20044,
+      "name": "M. Bola"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 23,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 442408,
+      "name": "M. Eser"
+    },
+    "assist": {
+      "id": 50105,
+      "name": "V. Karakuş"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 29,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 273763,
+      "name": "S. Kavrazlı"
+    },
+    "assist": {
+      "id": 36906,
+      "name": "Y. Barası"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 30,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 87368,
+      "name": "Aksel Aktaş"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal confirmed",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 48,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 237120,
+      "name": "Maestro"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 50,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 1130,
+      "name": "Olivier Ntcham"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 62,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 50091,
+      "name": "E. Kılınç"
+    },
+    "assist": {
+      "id": 2139,
+      "name": "Z. Yavru"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 66,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 335577,
+      "name": "B. Ersoy"
+    },
+    "assist": {
+      "id": 456146,
+      "name": "O. Demirbag"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 87368,
+      "name": "A. Aktaş"
+    },
+    "assist": {
+      "id": 70346,
+      "name": "A. Aymbetov"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 1130,
+      "name": "O. Ntcham"
+    },
+    "assist": {
+      "id": 1434,
+      "name": "L. Dimata"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 50091,
+      "name": "E. Kılınç"
+    },
+    "assist": {
+      "id": 137403,
+      "name": "A. Muja"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 74,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 24970,
+      "name": "K. Schindler"
+    },
+    "assist": {
+      "id": 21154,
+      "name": "F. Tait"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 80,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 62384,
+      "name": "T. Aydoğan"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 3563,
+      "name": "Adana Demirspor",
+      "logo": "https://media.api-sports.io/football/teams/3563.png"
+    },
+    "player": {
+      "id": 143268,
+      "name": "Abdulsamet Burak"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 49848,
+      "name": "S. Aydoğdu"
+    },
+    "assist": {
+      "id": 62681,
+      "name": "S. Gönül"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  }
+]

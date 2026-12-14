@@ -1,0 +1,354 @@
+[
+  {
+    "time": {
+      "elapsed": 9,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 2709,
+      "name": "Y. Bennasser"
+    },
+    "assist": {
+      "id": 273762,
+      "name": "Y. Çift"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 14,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 394,
+      "name": "Marius Mouandilmadji"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Simulation"
+  },
+  {
+    "time": {
+      "elapsed": 27,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2865,
+      "name": "Sam Larsson"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Var",
+    "detail": "Goal cancelled",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 62915,
+      "name": "S. Dikmen"
+    },
+    "assist": {
+      "id": 2151,
+      "name": "G. Vural"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 24970,
+      "name": "K. Schindler"
+    },
+    "assist": {
+      "id": 21154,
+      "name": "F. Tait"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 49,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 50043,
+      "name": "Braian Samudio"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 52,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 2139,
+      "name": "Z. Yavru"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 50043,
+      "name": "B. Samudio"
+    },
+    "assist": {
+      "id": 2114,
+      "name": "M. Djenepo"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 64,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 62915,
+      "name": "S. Dikmen"
+    },
+    "assist": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 67,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 128850,
+      "name": "M. Yılmaz"
+    },
+    "assist": {
+      "id": 49969,
+      "name": "B. Balcı"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2151,
+      "name": "G. Vural"
+    },
+    "assist": {
+      "id": 101413,
+      "name": "A. Dursun"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 81,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2865,
+      "name": "S. Larsson"
+    },
+    "assist": {
+      "id": 153565,
+      "name": "O. Petrusenko"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 50091,
+      "name": "E. Kılınç"
+    },
+    "assist": {
+      "id": 1434,
+      "name": "L. Dimata"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 87,
+      "extra": null
+    },
+    "team": {
+      "id": 3603,
+      "name": "Samsunspor",
+      "logo": "https://media.api-sports.io/football/teams/3603.png"
+    },
+    "player": {
+      "id": 273762,
+      "name": "Y. Çift"
+    },
+    "assist": {
+      "id": 1130,
+      "name": "O. Ntcham"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 90,
+      "extra": 2
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2114,
+      "name": "Moussa Djenepo"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Time wasting"
+  }
+]
