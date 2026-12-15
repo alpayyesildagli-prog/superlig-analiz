@@ -1,3 +1,4 @@
+from ayarlar import SEZON
 import json
 import sys
 from pathlib import Path
@@ -6,7 +7,7 @@ import pandas as pd
 pd.set_option("display.width", 200)
 pd.set_option("display.max_columns", None)
 
-KLASOR = Path("data/maclar/2024")
+KLASOR = Path(f"data/maclar/{SEZON}")
 
 satirlar = []
 for dosya in sorted(KLASOR.glob("*.json")):
@@ -73,8 +74,8 @@ sezon["kilit_pas_90"] = (sezon["kilit_pas"] / sezon["dakika"] * 90).round(2)
 sezon["faul_90"] = (sezon["faul"] / sezon["dakika"] * 90).round(2)
 sezon["kart"] = sezon["sari_kart"] + sezon["kirmizi_kart"]
 # Tüm oyuncuları CSV'ye kaydet
-sezon.to_csv("data/sezon_2024.csv", encoding="utf-8-sig")
-print("Kaydedildi: data/sezon_2024.csv,", len(sezon), "oyuncu")
+sezon.to_csv(f"data/sezon_{SEZON}.csv", encoding="utf-8-sig")
+print(f"Kaydedildi: data/sezon_{SEZON}.csv,", len(sezon), "oyuncu")
 
 # Dakika şartıyla sıralama
 MIN_DAKIKA = int(sys.argv[1]) if len(sys.argv) > 1 else 900

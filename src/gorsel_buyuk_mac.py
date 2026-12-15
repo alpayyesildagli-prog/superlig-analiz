@@ -9,6 +9,7 @@ data/buyuk_mac_2024.csv'yi (buyuk_mac.py üretir) okur. İki grup:
 Kullanım: python src/gorsel_buyuk_mac.py
 Çıktı:    gorseller/buyuk_mac_2024.png (logolu, prototip: repoya girmez)
 """
+from ayarlar import SEZON, SEZON_ADI
 import pandas as pd
 
 from gorsel_liste import liste_gorseli
@@ -22,7 +23,7 @@ KAPAK = "--kapak" in sys.argv  # fotoğraflı kapak düzeni: gruplar 5'er kişi
 if KAPAK:
     KISI = 5
 
-tablo = pd.read_csv("data/buyuk_mac_2024.csv", encoding="utf-8-sig")
+tablo = pd.read_csv(f"data/buyuk_mac_{SEZON}.csv", encoding="utf-8-sig")
 tablo = tablo[tablo["yeterli"] & (tablo["pozisyon"] != "G")].copy()
 tablo["ad"] = tablo["oyuncu"]
 tablo["alt"] = tablo["takim"] + " · " + tablo["buyuk_mac"].astype(str) + " büyük maç"
@@ -35,10 +36,10 @@ kapak = {"oyuncu_id": int(lider["oyuncu_id"]), "ad": lider["oyuncu"], "etiket": 
          "foto_kaynak": "Fotoğraf: Fanatik · sadece prototip", "dikey": 0.1} if KAPAK else None
 
 liste_gorseli(
-    "gorseller/buyuk_mac_2024" + ("_kapak" if KAPAK else "") + ".png",
+    f"gorseller/buyuk_mac_{SEZON}" + ("_kapak" if KAPAK else "") + ".png",
     "Büyük Maç Adamı mı?",
     "Büyük 4'e karşı reyting − diğer takımlara karşı reyting\n"
-    "Süper Lig 2024-25 · büyük 4 oyuncuları için \"büyük maç\" = diğer üç büyük",
+    f"Süper Lig {SEZON_ADI} · büyük 4 oyuncuları için \"büyük maç\" = diğer üç büyük",
     gruplar=[
         (tablo[tablo["fark"] > 0].nlargest(KISI, "fark"), RENK["az"],
          "▲ BÜYÜK MAÇ ADAMLARI  ·  büyükler gelince parlıyor"),

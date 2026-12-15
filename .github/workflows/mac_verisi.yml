@@ -15,6 +15,10 @@ permissions:
 jobs:
   veri-cek:
     runs-on: ubuntu-latest
+    env:
+      # Hangi sezon? GitHub'da Settings → Secrets and variables → Actions → Variables → SEZON.
+      # Değişken yoksa src/ayarlar.py'deki varsayılan (2024) kullanılır.
+      SEZON: ${{ vars.SEZON }}
     steps:
       - name: Kodu indir
         uses: actions/checkout@v5
@@ -27,6 +31,13 @@ jobs:
       - name: Kütüphaneleri kur
         run: pip install -r requirements.txt
 
+      # Güncel sezonda her hafta yeni maçlar biter: "hangi maçlar bitti" listesi her gün tazelenir (1 istek)
+      - name: Fikstürü güncelle
+        run: python src/fikstur_cek.py
+        continue-on-error: true  # yenilenemezse elimizdeki fikstürle devam
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+
       - name: Maç verisini çek
         run: python src/mac_verisi_cek.py ${{ inputs.limit || '90' }}
         env:
@@ -34,13 +45,13 @@ jobs:
 
       # Sıra kullanıcı kararı (9 Aralık): oyuncu verisi → gol dakikaları (olaylar) → takım xG
       - name: Maç olaylarını (gol dakikaları) çek
-        run: python src/olay_cek.py 90
+        run: python src/olay_cek.py ${{ inputs.limit || '90' }}
         continue-on-error: true  # bu adım hata verse de önceki veri kaydedilsin
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
 
       - name: Takım istatistiklerini (xG) çek
-        run: python src/takim_ist_cek.py 90
+        run: python src/takim_ist_cek.py ${{ inputs.limit || '90' }}
         continue-on-error: true  # bu adım hata verse de önceki veri kaydedilsin
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
@@ -49,6 +60,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/maclar data/olaylar data/takim_ist
+          git add data/fikstur_*.json data/maclar data/olaylar data/takim_ist
           git diff --cached --quiet || git commit -m "Maç verisi güncellendi"
           git push

@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-SEZON = 2024
+from ayarlar import SEZON  # sezon tek yerden: src/ayarlar.py
 BUYUK_DORT = {645: "Galatasaray", 611: "Fenerbahçe", 549: "Beşiktaş", 998: "Trabzonspor"}
 BITMIS = {"FT", "AET", "PEN"}
 

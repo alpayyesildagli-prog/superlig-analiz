@@ -15,6 +15,7 @@ maçların ORAN'ı (varsayılan yarısı): büyük 4 oyuncusu 3, diğerleri 4 ma
 Kullanım: python src/buyuk_mac.py [oran]   (varsayılan 0.5)
 Çıktı:    data/buyuk_mac_2024.csv
 """
+from ayarlar import SEZON
 import sys
 
 import pandas as pd
@@ -48,7 +49,7 @@ ozet["fark"] = (ozet["buyuk_reyting"] - ozet["diger_reyting"]).round(2)
 ozet["buyuk_takim"] = ozet["takim"].isin(BUYUK_ADLAR)
 ozet["min_buyuk"] = ozet["buyuk_takim"].map({True: 6, False: 8}) * ORAN
 ozet["yeterli"] = (ozet["buyuk_mac"] >= ozet["min_buyuk"]) & (ozet["diger_mac"] >= MIN_DIGER)
-ozet.to_csv("data/buyuk_mac_2024.csv", encoding="utf-8-sig")
+ozet.to_csv(f"data/buyuk_mac_{SEZON}.csv", encoding="utf-8-sig")
 
 liste = ozet[ozet["yeterli"]]
 # Kaleciler ayrı: büyüklere karşı çok şut geldiği için kurtarış ve reytingleri yapısal olarak artıyor

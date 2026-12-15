@@ -11,6 +11,7 @@ Yenilen gol kendi kalesine atılan golleri ve penaltıları da içerir.
 Kullanım: python src/kaleci.py [min_dakika]   (varsayılan 900)
 Çıktı: data/kaleci_2024.csv (tüm kaleciler, dakika şartı olmadan)
 """
+from ayarlar import SEZON
 import json
 import sys
 from pathlib import Path
@@ -20,7 +21,7 @@ import pandas as pd
 pd.set_option("display.width", 200)
 pd.set_option("display.max_columns", None)
 
-KLASOR = Path("data/maclar/2024")
+KLASOR = Path(f"data/maclar/{SEZON}")
 
 satirlar = []
 for dosya in sorted(KLASOR.glob("*.json")):
@@ -52,7 +53,7 @@ kaleci = tablo.groupby("oyuncu_id").agg(
 kaleci["kurtaris_yuzdesi"] = (100 * kaleci["kurtaris"] / (kaleci["kurtaris"] + kaleci["yenilen"])).round(1)
 kaleci["yenilen_90"] = (kaleci["yenilen"] / kaleci["dakika"] * 90).round(2)
 kaleci = kaleci.sort_values("kurtaris_yuzdesi", ascending=False)
-kaleci.to_csv("data/kaleci_2024.csv", encoding="utf-8-sig")
+kaleci.to_csv(f"data/kaleci_{SEZON}.csv", encoding="utf-8-sig")
 
 MIN_DAKIKA = int(sys.argv[1]) if len(sys.argv) > 1 else 900
 liste = kaleci[kaleci["dakika"] >= MIN_DAKIKA]

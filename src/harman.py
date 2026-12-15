@@ -13,6 +13,7 @@ istatistiklerinden) hesaplanır, API isteği atmaz. Her içerik data/ altına bi
 
 Kullanım: python src/harman.py [min_dakika]   (varsayılan 900)
 """
+from ayarlar import SEZON
 import json
 import sys
 from pathlib import Path
@@ -129,7 +130,7 @@ def bitirici(ozet, min_isabetli=12):
 def kisir_hakimiyet():
     """Takım: maç başına topa sahip olma ve üretilen xG (data/takim_ist)."""
     satirlar = []
-    for dosya in Path("data/takim_ist/2024").glob("*.json"):
+    for dosya in Path(f"data/takim_ist/{SEZON}").glob("*.json"):
         with open(dosya, encoding="utf-8") as f:
             mac = json.load(f)
         for takim in mac:
@@ -177,8 +178,8 @@ if __name__ == "__main__":
     }
     sonuc["super_yedek"], yedek_takim = super_yedek(maclar)
     for ad, tablo in sonuc.items():
-        tablo.round(3).to_csv(f"data/{ad}_2024.csv", encoding="utf-8-sig")
-    yedek_takim.to_csv("data/super_yedek_takim_2024.csv", encoding="utf-8-sig")
+        tablo.round(3).to_csv(f"data/{ad}_{SEZON}.csv", encoding="utf-8-sig")
+    yedek_takim.to_csv(f"data/super_yedek_takim_{SEZON}.csv", encoding="utf-8-sig")
 
     goster = {
         "hem_cok": ["oyuncu", "takim", "pas_90", "isabet", "beklenen_isabet", "kilit_pas_90", "skor", "ucunde_ustte", "yatay"],
