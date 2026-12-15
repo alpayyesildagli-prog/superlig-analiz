@@ -1,0 +1,332 @@
+[
+  {
+    "time": {
+      "elapsed": 12,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 16,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 48566,
+      "name": "Arlind Ajeti"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Card",
+    "detail": "Yellow Card",
+    "comments": "Foul"
+  },
+  {
+    "time": {
+      "elapsed": 27,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 569,
+      "name": "Gedson Fernandes"
+    },
+    "assist": {
+      "id": 915,
+      "name": "Gabriel Paulista"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 45,
+      "extra": 1
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "assist": {
+      "id": 18816,
+      "name": "A. Masuaku"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 31562,
+      "name": "G. Pușcaș"
+    },
+    "assist": {
+      "id": 143705,
+      "name": "G. Bayrakdar"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 46,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 107268,
+      "name": "C. Şen"
+    },
+    "assist": {
+      "id": 62684,
+      "name": "S. Özdamar"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 63,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 11307,
+      "name": "Z. Dimitrov"
+    },
+    "assist": {
+      "id": 380206,
+      "name": "E. Öğrüce"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 182155,
+      "name": "E. Bilsel"
+    },
+    "assist": {
+      "id": 63072,
+      "name": "C. Dumanlı"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 71,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 206,
+      "name": "João Mário"
+    },
+    "assist": {
+      "id": null,
+      "name": null
+    },
+    "type": "Goal",
+    "detail": "Penalty",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 573,
+      "name": "Rafa"
+    },
+    "assist": {
+      "id": 336567,
+      "name": "S. Kılıçsoy"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 72,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 3638,
+      "name": "E. Muçi"
+    },
+    "assist": {
+      "id": 414405,
+      "name": "K. Arroyo"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 50006,
+      "name": "A. Hadžiahmetović"
+    },
+    "assist": {
+      "id": 1997,
+      "name": "N. Uysal"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 18816,
+      "name": "A. Masuaku"
+    },
+    "assist": {
+      "id": 336664,
+      "name": "E. Terzi"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 77,
+      "extra": null
+    },
+    "team": {
+      "id": 549,
+      "name": "Besiktas",
+      "logo": "https://media.api-sports.io/football/teams/549.png"
+    },
+    "player": {
+      "id": 436179,
+      "name": "M. Hekimoğlu"
+    },
+    "assist": {
+      "id": 50046,
+      "name": "E. Topçu"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 86,
+      "extra": null
+    },
+    "team": {
+      "id": 3583,
+      "name": "BB Bodrumspor",
+      "logo": "https://media.api-sports.io/football/teams/3583.png"
+    },
+    "player": {
+      "id": 22164,
+      "name": "C. Hérelle"
+    },
+    "assist": {
+      "id": 49957,
+      "name": "O. Čelůstka"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]

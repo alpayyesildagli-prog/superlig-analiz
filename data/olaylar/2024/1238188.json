@@ -1,0 +1,266 @@
+[
+  {
+    "time": {
+      "elapsed": 55,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 105320,
+      "name": "O. Zubkov"
+    },
+    "assist": {
+      "id": 19104,
+      "name": "J. Lundstram"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 57,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 19104,
+      "name": "J. Lundstram"
+    },
+    "assist": {
+      "id": 105320,
+      "name": "O. Zubkov"
+    },
+    "type": "Goal",
+    "detail": "Normal Goal",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 65,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 105320,
+      "name": "O. Zubkov"
+    },
+    "assist": {
+      "id": 107303,
+      "name": "D. Sikan"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 65,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 49942,
+      "name": "O. Tufan"
+    },
+    "assist": {
+      "id": 493968,
+      "name": "B. Başkan"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 49969,
+      "name": "B. Balcı"
+    },
+    "assist": {
+      "id": 128850,
+      "name": "M. Yılmaz"
+    },
+    "type": "subst",
+    "detail": "Substitution 1",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 68,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 2151,
+      "name": "G. Vural"
+    },
+    "assist": {
+      "id": 505211,
+      "name": "B. Topdemir"
+    },
+    "type": "subst",
+    "detail": "Substitution 2",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 78,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 6629,
+      "name": "A. Gaich"
+    },
+    "assist": {
+      "id": 497164,
+      "name": "T. Özmert"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 79,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 50061,
+      "name": "V. Sarı"
+    },
+    "assist": {
+      "id": 382221,
+      "name": "A. Gërxhaliu"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 82,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 19104,
+      "name": "J. Lundstram"
+    },
+    "assist": {
+      "id": 338815,
+      "name": "A. Boşluk"
+    },
+    "type": "subst",
+    "detail": "Substitution 3",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 83,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 62323,
+      "name": "M. Eskihellaç"
+    },
+    "assist": {
+      "id": 496868,
+      "name": "T. İnce"
+    },
+    "type": "subst",
+    "detail": "Substitution 4",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 84,
+      "extra": null
+    },
+    "team": {
+      "id": 1005,
+      "name": "Antalyaspor",
+      "logo": "https://media.api-sports.io/football/teams/1005.png"
+    },
+    "player": {
+      "id": 50043,
+      "name": "B. Samudio"
+    },
+    "assist": {
+      "id": 523052,
+      "name": "A. Demirbilek"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  },
+  {
+    "time": {
+      "elapsed": 89,
+      "extra": null
+    },
+    "team": {
+      "id": 998,
+      "name": "Trabzonspor",
+      "logo": "https://media.api-sports.io/football/teams/998.png"
+    },
+    "player": {
+      "id": 302152,
+      "name": "Pedro Malheiro"
+    },
+    "assist": {
+      "id": 39,
+      "name": "S. Savić"
+    },
+    "type": "subst",
+    "detail": "Substitution 5",
+    "comments": null
+  }
+]
