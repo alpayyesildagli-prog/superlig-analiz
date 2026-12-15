@@ -73,9 +73,19 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `src/gorsel_liste.py` | **Ortak liste görseli şablonu** (`liste_gorseli`): 1-2 grup, satırda sıra, logo, ad + alt yazı, sayı sütunları, çubuk. **Kapaklı düzen** (`kapak={...}`, 11 Aralık, kullanıcı isteği): üstte listenin liderinin maç fotoğrafı, zemine eriyen geçiş, altında lider + değeri, altında 5'er kişilik liste. Fotoğraf `gorseller/fotolar/<oyuncu_id>.jpg` (gitignore'da), yoksa yer tutucu. Örnek: `python src/gorsel_buyuk_mac.py --kapak`. Satır boyu satır sayısına göre ayarlanır; `ortak_olcek=False` ile her grubun çubuğu kendi ölçeğinde. Uzun başlıklar `tema.yeni_kart`'ta otomatik küçülür |
 | `src/harman.py` | Harman istatistik içeriklerinin analizi (7 CSV): `hem_cok`, `sirk_silah`, `gecit`, `temiz_sert`, `bitirici`, `kisir`, `super_yedek` (+ `super_yedek_takim`). Argüman: min dakika (varsayılan 900) |
 | `src/gorsel_harman.py` | Bu 7 içeriğin görselleri (`gorseller/<ad>_2024.png`). Önce `harman.py` çalıştırılır. Veri eksikken alt bilgide "ÖN İZLEME x/342 maç" yazar. `--kapak`: liderin fotoğraflı kapaklı hali (`<ad>_2024_kapak.png`, 5'er kişi); foto kaynakları `FOTO_KAYNAK` sözlüğünde. Temiz Sertler'in lideri Tolga Kalender Eylül 2026'da hayatını kaybetti (haberler): o içerikte fotoğraflı kapak yok (`FOTO_YOK`) |
+| `src/sportmonks.py` | Sportmonks API v3 ortak bağlantı modülü (token `SPORTMONKS_TOKEN`) |
+| `src/sm_kesif.py` | Sportmonks keşif: sezon, açık include'lar, örnek maç, tip tanımları (`data/sm/`) |
 | `src/xg_testi.py` | Tek maçın **takım** istatistiklerini (`/fixtures/statistics`) yazar, 1 istek. xG'nin varlığını kanıtlamak için yazıldı |
 | `.github/workflows/mac_verisi.yml` | GitHub Actions robotu |
 | `.devcontainer/devcontainer.json` | Yeni Codespace'lerde `requirements.txt`'yi ve Claude Code'u (CLI + VS Code eklentisi) otomatik kurar |
+
+## Sportmonks'a geçiş (15 Aralık 2026, kullanıcı kararı: 14 günlük ücretsiz denemeyle başla)
+Amaç: 2026-27 sezonunu ücretsiz denemede çekmek, oyuncu xG'sini ve alanları görmek, sonra ödeme kararı.
+- Anahtar: `SPORTMONKS_TOKEN` ortam değişkeni (Windows kullanıcı değişkeni; robot için GitHub secret). Koda yazılmaz.
+- `src/sportmonks.py`: ortak bağlantı (`istek`, `hepsi` sayfalama), Süper Lig = 600.
+- `src/sm_kesif.py`: **anahtar gelince ilk çalışacak betik.** Lig/güncel sezon, maç listesi, hangi include'ların açık olduğu, örnek maç (`data/sm/ornek_mac.json`), tip tanımları (`data/sm/tipler.json`).
+- Plan: 1) keşif → 2) `sm_cek.py`: sezonun bütün oynanmış maçlarını tek istekle (kadro + oyuncu istatistiği + olay + takım ist. + xG) çeker → 3) dönüştürücü: Sportmonks verisini `veri.py`'nin beklediği tablolara (`fikstur`, `oyuncu_maclari`) çevirir, böylece analiz/görsel kodu değişmez → 4) robot Sportmonks'a geçer.
+- Deneme bitmeden (kayıt tarihi + 14 gün) devam/iptal kararı verilecek. Kayıt tarihi: (kullanıcı kaydolunca yazılacak).
 
 ## Robot (GitHub Actions)
 - Her gün **03:15 UTC (TR 06:15)** çalışıyor, `mac_verisi_cek.py`'yi 90 limitle çalıştırıp `data/maclar` klasörünü `github-actions[bot]` adıyla commit'liyor.
