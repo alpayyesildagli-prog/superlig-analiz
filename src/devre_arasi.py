@@ -9,6 +9,7 @@ API isteği atmaz; fikstür 342 maçın hepsini içerir.
 Kullanım: python src/devre_arasi.py
 Çıktı:    data/devre_arasi_2024.csv
 """
+from ayarlar import SEZON
 import pandas as pd
 
 from veri import fikstur, puan
@@ -54,6 +55,6 @@ tablo = tablo.sort_values(["devre_puani", "devre_averaj", "devre_atilan"], ascen
 tablo.insert(0, "devre_sira", range(1, len(tablo) + 1))
 tablo["sira_farki"] = tablo["gercek_sira"] - tablo["devre_sira"]  # + ise devre arası tablosunda daha yukarıda
 
-tablo.to_csv("data/devre_arasi_2024.csv", encoding="utf-8-sig")
+tablo.to_csv(f"data/devre_arasi_{SEZON}.csv", encoding="utf-8-sig")
 print(f"{len(f)} maç. Devre arası puan durumu (maçlar ilk yarıda bitseydi):\n")
 print(tablo)

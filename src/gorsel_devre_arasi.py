@@ -10,19 +10,20 @@ data/devre_arasi_2024.csv'yi (devre_arasi.py üretir) okur. Her satır:
 Kullanım: python src/gorsel_devre_arasi.py
 Çıktı:    gorseller/devre_arasi_2024.png (logolu, prototip: repoya girmez)
 """
+from ayarlar import SEZON, SEZON_ADI
 import pandas as pd
 from matplotlib.offsetbox import AnnotationBbox, OffsetImage
 from matplotlib.patches import FancyBboxPatch
 
 from tema import RENK, kaydet, logo, yeni_kart
 
-tablo = pd.read_csv("data/devre_arasi_2024.csv", encoding="utf-8-sig").sort_values("devre_sira")
+tablo = pd.read_csv(f"data/devre_arasi_{SEZON}.csv", encoding="utf-8-sig").sort_values("devre_sira")
 en_buyuk = tablo["ikinci_yari_etkisi"].abs().max()
 KAZANC, KAYIP = RENK["az"], RENK["fazla"]  # mavi: ikinci yarıda kazanılan, turuncu: kaybedilen
 
 fig, ax = yeni_kart(
     "Maçlar İlk Yarıda Bitseydi",
-    "Süper Lig 2024-25 puan durumu,\nher maçın ilk yarı skoruyla",
+    f"Süper Lig {SEZON_ADI} puan durumu,\nher maçın ilk yarı skoruyla",
     alan="piksel",
 )
 
@@ -100,5 +101,5 @@ for x, renk, metin in [(SOL + 10, KAZANC, "İkinci yarılarda kazanılan puan"),
                                 facecolor=renk, edgecolor="none"))
     ax.text(x + 36, alt, metin, fontsize=13.5, va="center", color=RENK["metin"])
 
-kaydet(fig, "gorseller/devre_arasi_2024.png",
+kaydet(fig, f"gorseller/devre_arasi_{SEZON}.png",
        kaynak="Veri: API-Football · 342 maç · Eşitlikte averaj · Puan silme cezaları dahil değil · Prototip")

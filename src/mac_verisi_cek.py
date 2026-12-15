@@ -1,3 +1,4 @@
+from ayarlar import SEZON
 import json
 import os
 import sys
@@ -54,4 +55,4 @@ def maclari_cek(sezon, limit):
 
 if __name__ == "__main__":
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else 90
-    maclari_cek(2024, limit)
+    maclari_cek(SEZON, limit)

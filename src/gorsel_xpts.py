@@ -9,13 +9,14 @@ Okuyucu takımı aramasın, listeyi yukarıdan aşağı okusun diye tasarlandı.
 Kullanım: python src/gorsel_xpts.py
 Çıktı:    gorseller/xpts_2024.png (logolu, prototip: repoya girmez)
 """
+from ayarlar import SEZON, SEZON_ADI
 import pandas as pd
 from matplotlib.offsetbox import AnnotationBbox, OffsetImage
 from matplotlib.patches import FancyBboxPatch
 
 from tema import RENK, kaydet, logo, yeni_kart
 
-tablo = pd.read_csv("data/xpts_2024.csv", encoding="utf-8-sig")
+tablo = pd.read_csv(f"data/xpts_{SEZON}.csv", encoding="utf-8-sig")
 tablo["fark"] = tablo["puan"] - tablo["xpts"]
 fazla = tablo[tablo["fark"] > 0].sort_values("fark", ascending=False)
 az = tablo[tablo["fark"] <= 0].sort_values("fark", ascending=True)  # en çok kaybeden en üstte
@@ -24,7 +25,7 @@ en_buyuk_fark = tablo["fark"].abs().max()
 
 fig, ax = yeni_kart(
     "Hak Eden Puan Durumu",
-    f"Süper Lig 2024-25 · ilk {mac_sayisi} hafta\n"
+    f"Süper Lig {SEZON_ADI} · ilk {mac_sayisi} hafta\n"
     "Hak ettiği puan (xPts): gol pozisyonlarının kalitesinden (xG) hesaplanır",
     alan="piksel",
 )
@@ -79,5 +80,5 @@ for x, ad, hiza in [(ALDIGI_X, "Aldığı puan", "right"), (HAK_X, "Hak ettiği"
 y = grup_ciz(BASLANGIC_Y, fazla, RENK["fazla"], "▲", "Hak ettiğinden FAZLA puan alanlar")
 grup_ciz(y + GRUP_ARASI, az, RENK["az"], "▼", "Hak ettiğinden AZ puan alanlar")
 
-kaydet(fig, "gorseller/xpts_2024.png",
+kaydet(fig, f"gorseller/xpts_{SEZON}.png",
        kaynak="Veri: API-Football · xPts: her maçın xG'sinden Poisson ile hesaplandı · Prototip")

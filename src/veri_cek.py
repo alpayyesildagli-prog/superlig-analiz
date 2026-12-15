@@ -1,3 +1,4 @@
+from ayarlar import SEZON
 import json
 import os
 import sys
@@ -33,5 +34,5 @@ def puan_durumunu_kaydet(sezon):
 
 
 if __name__ == "__main__":
-    sezon = int(sys.argv[1]) if len(sys.argv) > 1 else 2024
+    sezon = int(sys.argv[1]) if len(sys.argv) > 1 else SEZON
     puan_durumunu_kaydet(sezon)

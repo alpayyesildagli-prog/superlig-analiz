@@ -14,6 +14,7 @@ paylaşımda maç sayıları mutlaka gösterilmeli.
 Kullanım: python src/o_olmadan.py [min_olmadan_mac]   (varsayılan 4)
 Çıktı:    data/o_olmadan_2024.csv
 """
+from ayarlar import SEZON
 import sys
 
 import pandas as pd
@@ -50,7 +51,7 @@ for (oid, tid), o in t.groupby(["oyuncu_id", "takim_id"]):
 tablo = pd.DataFrame(satirlar).set_index("oyuncu_id")
 tablo["fark"] = tablo["ile_ppg"] - tablo["olmadan_ppg"]
 tablo = tablo.round(2)
-tablo.to_csv("data/o_olmadan_2024.csv", encoding="utf-8-sig")
+tablo.to_csv(f"data/o_olmadan_{SEZON}.csv", encoding="utf-8-sig")
 
 liste = tablo[(tablo["ile_mac"] >= MIN_ILE) & (tablo["olmadan_mac"] >= MIN_OLMADAN)]
 sutunlar = ["oyuncu", "takim", "ile_mac", "ile_ppg", "olmadan_mac", "olmadan_ppg", "fark"]

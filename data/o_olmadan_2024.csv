@@ -1,613 +1,727 @@
 ﻿oyuncu_id,oyuncu,takim,pozisyon,ile_mac,ile_ppg,olmadan_mac,olmadan_ppg,fark
-39,Stefan Savić,Trabzonspor,D,4,1.0,16,1.38,-0.38
+39,Stefan Savić,Trabzonspor,D,11,1.45,25,1.4,0.05
+59,Álvaro Morata,Galatasaray,F,6,2.5,9,2.56,-0.06
 67,Stefano Denswil,Trabzonspor,D,8,1.0,3,1.33,-0.33
-74,Sofyan Amrabat,Fenerbahçe,M,11,2.36,5,2.4,-0.04
+74,Sofyan Amrabat,Fenerbahçe,M,18,2.33,14,2.29,0.05
 111,Rony Lopes,Alanyaspor,F,2,1.0,17,1.29,-0.29
-168,Davinson Sánchez,Galatasaray,D,15,2.73,5,2.6,0.13
-206,João Mário,Beşiktaş,M,8,1.62,9,1.11,0.51
+168,Davinson Sánchez,Galatasaray,D,31,2.65,5,2.6,0.05
+198,Milan Škriniar,Fenerbahçe,D,16,2.25,0,,
+206,João Mário,Beşiktaş,M,18,1.83,15,1.33,0.5
 213,Keita Baldé,Sivasspor,F,5,1.2,9,0.89,0.31
 216,Mauro Icardi,Galatasaray,F,7,2.71,3,3.0,-0.29
-297,Alex Oxlade-Chamberlain,Beşiktaş,M,2,0.5,13,1.38,-0.88
-332,Dries Mertens,Galatasaray,M,18,2.78,2,2.0,0.78
-386,Vincent Aboubakar,Hatayspor,F,15,0.47,2,1.0,-0.53
-394,Marius Mouandilmadji,Samsunspor,F,19,2.11,1,0.0,2.11
-422,Ahmed Kutucu,Galatasaray,F,0,,1,3.0,
+297,Alex Oxlade-Chamberlain,Beşiktaş,M,14,1.71,14,1.5,0.21
+332,Dries Mertens,Galatasaray,M,23,2.83,13,2.31,0.52
+360,Veljko Simić,Sivasspor,F,7,0.14,8,1.38,-1.23
+386,Vincent Aboubakar,Hatayspor,F,22,0.73,4,0.5,0.23
+394,Marius Mouandilmadji,Samsunspor,F,29,1.86,7,1.43,0.43
+422,Ahmed Kutucu,Galatasaray,F,5,3.0,12,2.42,0.58
 422,Ahmed Kutucu,Eyüpspor,M,18,1.78,1,1.0,0.78
-429,Fernando Muslera,Galatasaray,G,20,2.7,0,,
-442,Emre Taşdemir,Gaziantep FK,D,4,0.5,15,1.4,-0.9
-443,Emre Akbaba,Eyüpspor,M,19,1.89,2,1.5,0.39
-451,Badou Ndiaye,Gaziantep FK,M,15,1.53,3,0.0,1.53
-453,Celil Yüksel,Samsunspor,M,4,3.0,16,1.75,1.25
-454,Yunus Akgün,Galatasaray,F,17,2.65,3,3.0,-0.35
+429,Fernando Muslera,Galatasaray,G,34,2.62,2,3.0,-0.38
+442,Emre Taşdemir,Gaziantep FK,D,6,0.83,29,1.28,-0.44
+443,Emre Akbaba,Eyüpspor,M,26,1.77,10,0.7,1.07
+451,Badou Ndiaye,Gaziantep FK,M,28,1.43,5,0.2,1.23
+453,Celil Yüksel,Samsunspor,M,10,2.3,26,1.58,0.72
+454,Yunus Akgün,Galatasaray,F,25,2.64,9,2.56,0.08
 459,Sinan Gümüş,Eyüpspor,F,0,,17,1.59,
-461,Ali Yavuz Kol,Adana Demirspor,F,16,0.25,4,1.0,-0.75
+461,Ali Yavuz Kol,Adana Demirspor,F,23,0.26,13,0.62,-0.35
 548,Hakim Ziyech,Galatasaray,M,1,3.0,13,2.69,0.31
-554,Dušan Tadić,Fenerbahçe,M,17,2.29,3,3.0,-0.71
-569,Gedson Fernandes,Beşiktaş,M,19,1.68,1,0.0,1.68
-573,Rafa Silva,Beşiktaş,M,20,1.6,0,,
+554,Dušan Tadić,Fenerbahçe,M,28,2.25,7,2.57,-0.32
+569,Gedson Fernandes,Beşiktaş,M,34,1.79,2,0.5,1.29
+573,Rafa Silva,Beşiktaş,M,35,1.69,1,3.0,-1.31
 650,Léo Dubois,Galatasaray,D,2,3.0,0,,
 650,Léo Dubois,Eyüpspor,D,9,1.56,4,1.25,0.31
-717,Kerem Demirbay,Galatasaray,M,4,2.5,15,2.73,-0.23
-785,Cengiz Ünder,Fenerbahçe,F,0,,20,2.4,
-790,Edin Džeko,Fenerbahçe,F,14,2.29,6,2.67,-0.38
+698,Taras Stepanenko,Eyüpspor,M,4,0.75,10,1.1,-0.35
+717,Kerem Demirbay,Galatasaray,M,5,2.6,31,2.65,-0.05
+785,Cengiz Ünder,Fenerbahçe,F,0,,22,2.45,
+790,Edin Džeko,Fenerbahçe,F,24,2.29,11,2.36,-0.07
 829,Rodrigo Becão,Fenerbahçe,D,6,2.33,9,2.33,0.0
-905,Fred,Fenerbahçe,M,15,2.33,4,2.5,-0.17
-915,Gabriel Paulista,Beşiktaş,D,9,2.0,3,1.0,1.0
-1130,Olivier Ntcham,Samsunspor,M,18,1.89,2,3.0,-1.11
-1186,Babajide David Akintola,Rizespor,M,16,1.31,4,1.5,-0.19
-1305,Dominik Livaković,Fenerbahçe,G,16,2.38,2,2.0,0.38
+905,Fred,Fenerbahçe,M,29,2.34,6,2.17,0.18
+915,Gabriel Paulista,Beşiktaş,D,20,1.8,16,1.62,0.18
+1130,Olivier Ntcham,Samsunspor,M,28,1.79,8,1.75,0.04
+1186,Babajide David Akintola,Rizespor,M,27,1.33,9,1.44,-0.11
+1305,Dominik Livaković,Fenerbahçe,G,22,2.36,14,2.29,0.08
 1330,Mislav Oršić,Trabzonspor,F,3,1.0,5,1.8,-0.8
-1337,Berke Özer,Eyüpspor,G,20,1.8,0,,
-1343,Sadık Çiftpınar,Kasımpaşa,D,7,1.14,13,1.31,-0.16
-1345,Hasan Ali Kaldırım,Kayserispor,D,15,0.73,5,1.2,-0.47
-1346,İsmail Köybaşı,Göztepe,D,3,2.0,17,1.65,0.35
-1355,Tolga Ciğerci,Sivasspor,M,2,1.5,1,0.0,1.5
+1337,Berke Özer,Eyüpspor,G,34,1.38,2,3.0,-1.62
+1343,Sadık Çiftpınar,Kasımpaşa,D,8,1.0,28,1.39,-0.39
+1345,Hasan Ali Kaldırım,Kayserispor,D,18,0.94,16,1.69,-0.74
+1346,İsmail Köybaşı,Göztepe,D,9,1.33,22,1.41,-0.08
+1355,Tolga Ciğerci,Sivasspor,M,10,0.8,8,0.88,-0.07
+1360,Muhammed Gümüşkaya,Gaziantep FK,M,0,,13,1.23,
 1361,Ferdi Kadıoğlu,Fenerbahçe,D,1,3.0,1,1.0,2.0
-1434,Landry Dimata,Samsunspor,F,7,1.14,13,2.46,-1.32
-1462,Lucas Torreira,Galatasaray,M,19,2.79,1,1.0,1.79
-1588,Andreas Gianniotis,Kasımpaşa,G,20,1.25,0,,
-1651,Krzysztof Piątek,Başakşehir,F,16,1.31,4,2.0,-0.69
-1719,Mert Müldür,Fenerbahçe,D,10,2.2,9,2.56,-0.36
+1434,Landry Dimata,Samsunspor,F,17,1.47,18,2.0,-0.53
+1462,Lucas Torreira,Galatasaray,M,32,2.66,2,2.0,0.66
+1588,Andreas Gianniotis,Kasımpaşa,G,33,1.24,2,3.0,-1.76
+1651,Krzysztof Piątek,Başakşehir,F,29,1.59,6,1.33,0.25
+1719,Mert Müldür,Fenerbahçe,D,21,2.14,14,2.57,-0.43
 1738,Borna Barišić,Trabzonspor,D,1,1.0,19,1.32,-0.32
-1821,Filip Kostić,Fenerbahçe,M,11,2.36,3,3.0,-0.64
-1863,Ciro Immobile,Beşiktaş,F,15,1.93,5,0.6,1.33
-1921,Yusuf Sarı,Başakşehir,F,0,,2,1.5,
+1821,Filip Kostić,Fenerbahçe,M,22,2.36,8,2.38,-0.01
+1863,Ciro Immobile,Beşiktaş,F,26,1.88,9,1.11,0.77
+1921,Yusuf Sarı,Başakşehir,F,13,1.62,5,1.4,0.22
 1921,Yusuf Sarı,Adana Demirspor,F,10,0.4,5,0.2,0.2
-1953,Lasse Nielsen,Göztepe,D,6,1.33,14,1.86,-0.52
-1964,Erdal Rakip,Antalyaspor,M,14,1.29,7,1.0,0.29
-1971,Ersin Destanoğlu,Beşiktaş,G,1,0.0,19,1.68,-1.68
-1978,Caner Erkin,Eyüpspor,D,13,1.54,8,2.38,-0.84
-1985,Dorukhan Toköz,Eyüpspor,M,2,1.0,18,2.0,-1.0
-1997,Necip Uysal,Beşiktaş,D,0,,2,3.0,
-1998,Kartal Kayra Yılmaz,Kayserispor,M,18,0.89,2,0.5,0.39
-2114,Moussa Djenepo,Antalyaspor,F,11,1.09,9,1.11,-0.02
-2127,Halil Yeral,Samsunspor,G,0,,20,2.0,
-2139,Zeki Yavru,Samsunspor,D,19,2.05,1,1.0,1.05
-2151,Güray Vural,Antalyaspor,M,16,1.0,5,1.8,-0.8
+1953,Lasse Nielsen,Göztepe,D,17,1.06,19,1.68,-0.63
+1964,Erdal Rakip,Antalyaspor,M,25,1.24,10,1.3,-0.06
+1971,Ersin Destanoğlu,Beşiktaş,G,2,1.5,34,1.74,-0.24
+1978,Caner Erkin,Eyüpspor,D,17,1.53,19,1.42,0.11
+1985,Dorukhan Toköz,Eyüpspor,M,5,0.6,30,1.63,-1.03
+1997,Necip Uysal,Beşiktaş,D,0,,36,1.72,
+1998,Kartal Kayra Yılmaz,Kayserispor,M,32,1.34,4,0.5,0.84
+2114,Moussa Djenepo,Antalyaspor,F,11,1.09,25,1.28,-0.19
+2127,Halil Yeral,Samsunspor,G,0,,36,1.78,
+2139,Zeki Yavru,Samsunspor,D,35,1.8,1,1.0,0.8
+2151,Güray Vural,Antalyaspor,M,28,1.04,8,1.88,-0.84
 2154,Sokol Cikalleshi,Konyaspor,F,0,,2,1.5,
-2211,Nicolas Janvier,Alanyaspor,M,13,1.46,7,0.86,0.6
-2335,Attila Mocsi,Rizespor,D,20,1.35,0,,
+2211,Nicolas Janvier,Alanyaspor,M,22,1.5,14,0.86,0.64
+2335,Attila Mocsi,Rizespor,D,31,1.39,5,1.2,0.19
 2374,Dimitrios Pelkas,Başakşehir,M,3,1.67,16,1.5,0.17
-2457,Sergio Córdova,Alanyaspor,F,17,1.24,3,1.33,-0.1
+2457,Sergio Córdova,Alanyaspor,F,31,1.23,4,1.0,0.23
 2664,Mahmoud Trézéguet,Trabzonspor,M,1,1.0,0,,
-2686,Majid Hosseini,Kayserispor,D,0,,3,0.33,
+2686,Majid Hosseini,Kayserispor,D,9,1.89,9,1.33,0.56
 2688,Milad Mohammadi,Adana Demirspor,D,2,0.0,0,,
-2709,Youssef Aït Bennasser,Samsunspor,M,17,1.94,3,2.33,-0.39
-2711,Mehdi Bourabia,Kayserispor,M,14,0.86,6,0.83,0.02
-2762,Josip Brekalo,Kasımpaşa,D,11,1.18,5,1.4,-0.22
+2709,Youssef Aït Bennasser,Samsunspor,M,29,1.76,7,1.86,-0.1
+2711,Mehdi Bourabia,Kayserispor,M,26,1.42,8,0.88,0.55
+2762,Josip Brekalo,Kasımpaşa,D,14,1.21,15,1.6,-0.39
 2772,Kenneth Omeruo,Kasımpaşa,D,1,0.0,7,1.14,-1.14
-2780,Victor Osimhen,Galatasaray,F,13,2.54,4,3.0,-0.46
-2830,Francisco Calvo,Hatayspor,D,15,0.6,1,0.0,0.6
-2865,Sam Larsson,Antalyaspor,F,17,1.12,4,1.5,-0.38
-2910,Ui-Jo Hwang,Alanyaspor,F,7,1.86,9,1.11,0.75
+2780,Victor Osimhen,Galatasaray,F,28,2.54,5,3.0,-0.46
+2830,Francisco Calvo,Hatayspor,D,25,0.76,4,0.0,0.76
+2865,Sam Larsson,Antalyaspor,F,29,1.28,4,1.5,-0.22
+2910,Ui-Jo Hwang,Alanyaspor,F,16,1.69,16,1.0,0.69
 2927,Michy Batshuayi,Galatasaray,F,1,3.0,19,2.68,0.32
-3407,Stéphane Bahoken,Kayserispor,F,9,0.56,10,1.1,-0.54
-3418,Nicholas Opoku,Kasımpaşa,D,16,1.31,3,1.33,-0.02
-3429,Emmanuel Boateng,Gaziantep FK,F,1,0.0,0,,
-3638,Ernest Muçi,Beşiktaş,M,9,1.78,11,1.45,0.32
-6629,Adolfo Gaich,Antalyaspor,F,8,1.25,12,1.17,0.08
-7213,Doğan Erdoğan,Göztepe,M,2,0.5,14,1.93,-1.43
+3007,Przemysław Frankowski,Galatasaray,M,10,2.3,4,3.0,-0.7
+3407,Stéphane Bahoken,Kayserispor,F,12,1.17,17,1.29,-0.13
+3418,Nicholas Opoku,Kasımpaşa,D,25,1.4,10,1.2,0.2
+3429,Emmanuel Boateng,Gaziantep FK,F,9,1.33,8,0.88,0.46
+3638,Ernest Muçi,Beşiktaş,M,15,1.73,21,1.71,0.02
+6629,Adolfo Gaich,Antalyaspor,F,10,1.1,25,1.28,-0.18
+7213,Doğan Erdoğan,Göztepe,M,7,1.0,24,1.5,-0.5
 7835,Godfrey Bitok Stephen,Gaziantep FK,D,1,0.0,1,3.0,-3.0
-8532,Charis Charisis,Sivasspor,M,20,1.1,1,1.0,0.1
-8642,Mamadou Fall,Kasımpaşa,M,17,1.18,3,1.67,-0.49
+8440,Sinan Bolat,Kasımpaşa,G,2,1.5,13,1.23,0.27
+8532,Charis Charisis,Sivasspor,M,33,1.03,3,0.33,0.7
+8642,Mamadou Fall,Kasımpaşa,M,33,1.27,3,1.67,-0.39
 8678,Arnaud Lusamba,Alanyaspor,M,0,,1,1.0,
-8681,Nabil Alioui,Adana Demirspor,F,8,0.12,12,0.58,-0.46
+8681,Nabil Alioui,Adana Demirspor,F,17,0.35,19,0.42,-0.07
 8682,Gianni Bruno,Eyüpspor,F,4,1.75,14,1.64,0.11
-9737,Thalisson Kelven,Antalyaspor,D,18,1.17,3,1.33,-0.17
-10160,Léo Duarte,Başakşehir,D,13,1.23,4,2.5,-1.27
-10240,Richard Cândido,Alanyaspor,M,17,1.18,3,1.67,-0.49
-10563,Cláudio Winck,Kasımpaşa,D,18,1.28,2,1.0,0.28
-11012,Ali Sowe,Rizespor,F,18,1.17,2,3.0,-1.83
-11116,Martin Minchev,Rizespor,F,1,0.0,19,1.42,-1.42
-11307,Zdravko Dimitrov,Bodrum FK,F,14,0.86,7,0.57,0.29
-14382,Ivo Grbić,Rizespor,G,14,1.36,1,1.0,0.36
-14565,Prince Ampem,Eyüpspor,F,11,2.0,7,1.43,0.57
-14691,Josip Ćalušić,Konyaspor,D,0,,2,1.5,
-15579,Casper Højer,Rizespor,D,7,1.0,13,1.54,-0.54
-15650,Louka Prip,Konyaspor,F,2,0.0,19,1.26,-1.26
-15837,Carlo Holse,Samsunspor,M,19,2.05,1,1.0,1.05
+9737,Thalisson Kelven,Antalyaspor,D,29,1.1,7,1.71,-0.61
+10160,Léo Duarte,Başakşehir,D,28,1.46,8,1.62,-0.16
+10240,Richard Cândido,Alanyaspor,M,30,1.13,5,1.6,-0.47
+10563,Cláudio Winck,Kasımpaşa,D,27,1.26,8,1.62,-0.37
+11012,Ali Sowe,Rizespor,F,34,1.26,2,3.0,-1.74
+11116,Martin Minchev,Rizespor,F,1,0.0,21,1.29,-1.29
+11307,Zdravko Dimitrov,Bodrum FK,F,15,0.8,21,1.19,-0.39
+12724,Anderson Talisca,Fenerbahçe,M,12,2.17,4,2.5,-0.33
+13283,Carlos Cuesta,Galatasaray,D,4,3.0,11,2.36,0.64
+14382,Ivo Grbić,Rizespor,G,22,1.55,10,1.1,0.45
+14565,Prince Ampem,Eyüpspor,F,25,1.32,8,1.62,-0.3
+14602,Ivan Brnić,Başakşehir,F,7,1.71,7,1.29,0.43
+14691,Josip Ćalušić,Konyaspor,D,4,1.5,13,1.46,0.04
+15579,Casper Højer,Rizespor,D,23,1.26,13,1.54,-0.28
+15650,Louka Prip,Konyaspor,F,7,1.0,28,1.39,-0.39
+15837,Carlo Holse,Samsunspor,M,34,1.76,2,2.0,-0.24
 15912,Victor Nelsson,Galatasaray,D,2,2.0,18,2.78,-0.78
-16528,Jhon Espinoza,Kasımpaşa,D,2,1.0,14,1.29,-0.29
-18768,Cenk Tosun,Fenerbahçe,F,0,,20,2.4,
-18776,Çağlar Söyüncü,Fenerbahçe,D,13,2.46,7,2.29,0.18
-18780,Rachid Ghezzal,Rizespor,F,11,1.55,4,1.5,0.05
-18816,Arthur Masuaku,Beşiktaş,D,16,1.5,4,2.0,-0.5
-18854,Andros Townsend,Antalyaspor,M,6,1.17,11,1.27,-0.11
+16528,Jhon Espinoza,Kasımpaşa,D,9,1.44,23,1.26,0.18
+18768,Cenk Tosun,Fenerbahçe,F,0,,36,2.33,
+18776,Çağlar Söyüncü,Fenerbahçe,D,19,2.37,17,2.29,0.07
+18780,Rachid Ghezzal,Rizespor,F,17,1.53,14,1.36,0.17
+18816,Arthur Masuaku,Beşiktaş,D,31,1.65,5,2.2,-0.55
+18854,Andros Townsend,Antalyaspor,M,6,1.17,15,1.27,-0.1
 18904,Jonjo Shelvey,Eyüpspor,M,2,2.0,6,1.33,0.67
-19042,Florent Hadergjonaj,Alanyaspor,M,20,1.25,0,,
-19051,Alex Pritchard,Sivasspor,M,12,1.17,9,1.0,0.17
-19104,John Lundstram,Trabzonspor,M,12,1.25,8,1.38,-0.12
-19347,Julian Jeanvier,Kayserispor,D,9,0.89,8,1.0,-0.11
-19588,Bright Osayi-Samuel,Fenerbahçe,D,10,2.6,10,2.2,0.4
-20044,Marc Bola,Samsunspor,D,19,1.95,1,3.0,-1.05
-20607,Cyril Mandouki,Gaziantep FK,M,7,1.0,13,1.46,-0.46
-20674,Simon Banza,Trabzonspor,F,17,1.35,1,1.0,0.35
-20686,Samba Camara,Sivasspor,D,7,1.0,9,1.22,-0.22
-20805,Guy-Marcelin Kilama,Hatayspor,D,18,0.56,2,0.0,0.56
-20968,Ousseynou Ba,Başakşehir,D,10,1.6,10,1.3,0.3
-21008,Salem M'Bakata,Gaziantep FK,D,8,2.0,12,0.83,1.17
-21082,Lucas Lima,Başakşehir,D,13,1.46,7,1.43,0.03
-21087,Batista Mendy,Trabzonspor,M,18,1.39,2,0.5,0.89
-21090,Diego Carlos,Fenerbahçe,D,0,,1,3.0,
-21101,Samuel Moutoussamy,Sivasspor,M,14,1.36,5,0.0,1.36
-21154,Flavien Tait,Samsunspor,M,1,1.0,16,2.06,-1.06
-21270,Philippe Keny,Başakşehir,M,5,1.4,15,1.47,-0.07
+18947,Mario Lemina,Galatasaray,M,9,2.56,5,2.4,0.16
+19042,Florent Hadergjonaj,Alanyaspor,M,31,1.35,5,0.6,0.75
+19051,Alex Pritchard,Sivasspor,M,12,1.17,24,0.88,0.29
+19104,John Lundstram,Trabzonspor,M,23,1.3,13,1.62,-0.31
+19347,Julian Jeanvier,Kayserispor,D,11,0.91,24,1.46,-0.55
+19588,Bright Osayi-Samuel,Fenerbahçe,D,15,2.4,21,2.29,0.11
+20044,Marc Bola,Samsunspor,D,32,1.91,4,0.75,1.16
+20607,Cyril Mandouki,Gaziantep FK,M,8,0.88,13,1.46,-0.59
+20674,Simon Banza,Trabzonspor,F,29,1.55,5,0.8,0.75
+20686,Samba Camara,Sivasspor,D,15,0.8,20,1.1,-0.3
+20805,Guy-Marcelin Kilama,Hatayspor,D,31,0.84,4,0.0,0.84
+20836,Christopher Operi,Başakşehir,D,10,1.8,2,0.0,1.8
+20968,Ousseynou Ba,Başakşehir,D,20,1.7,16,1.25,0.45
+21008,Salem M'Bakata,Gaziantep FK,D,15,1.47,21,1.1,0.37
+21082,Lucas Lima,Başakşehir,D,18,1.44,8,1.25,0.19
+21087,Batista Mendy,Trabzonspor,M,29,1.34,6,1.5,-0.16
+21090,Diego Carlos,Fenerbahçe,D,3,2.33,14,2.29,0.05
+21101,Samuel Moutoussamy,Sivasspor,M,28,1.11,5,0.0,1.11
+21154,Flavien Tait,Samsunspor,M,3,0.33,30,1.9,-1.57
+21270,Philippe Keny,Başakşehir,M,11,1.27,25,1.6,-0.33
 21447,Umut Bozok,Trabzonspor,F,0,,8,1.12,
-21589,Bilal Boutobba,Hatayspor,M,5,0.0,12,0.75,-0.75
-21633,Alexander Djiku,Fenerbahçe,D,15,2.33,5,2.6,-0.27
-22164,Christophe Herelle,Bodrum FK,D,4,0.75,16,0.81,-0.06
-22168,Pedro Brazão,Bodrum FK,M,6,0.67,13,0.92,-0.26
-22173,Allan Saint-Maximin,Fenerbahçe,M,11,2.27,9,2.56,-0.28
-22245,Lionel Carole,Kayserispor,D,16,0.94,2,0.5,0.44
-22265,Nuno Da Costa,Kasımpaşa,F,16,1.12,2,1.5,-0.38
-23121,Quentin Daubin,Gaziantep FK,M,4,1.0,16,1.38,-0.38
-24860,Carlos Mané,Kayserispor,M,9,0.89,11,0.82,0.07
-24873,Rick Van Drongelen,Samsunspor,D,18,1.89,1,3.0,-1.11
+21447,Umut Bozok,Eyüpspor,F,5,1.2,10,0.8,0.4
+21589,Bilal Boutobba,Hatayspor,M,19,0.84,13,0.69,0.15
+21633,Alexander Djiku,Fenerbahçe,D,19,2.21,17,2.47,-0.26
+22164,Christophe Herelle,Bodrum FK,D,9,0.56,27,1.19,-0.63
+22168,Pedro Brazão,Bodrum FK,M,10,0.8,26,1.12,-0.32
+22173,Allan Saint-Maximin,Fenerbahçe,M,14,2.29,16,2.5,-0.21
+22245,Lionel Carole,Kayserispor,D,28,1.29,8,1.12,0.16
+22265,Nuno Da Costa,Kasımpaşa,F,29,1.24,6,1.83,-0.59
+22408,Tim Jabol-Folcarelli,Trabzonspor,M,4,2.5,11,1.09,1.41
+23121,Quentin Daubin,Gaziantep FK,M,8,0.88,24,1.46,-0.58
+24860,Carlos Mané,Kayserispor,M,17,1.29,18,1.28,0.02
+24873,Rick Van Drongelen,Samsunspor,D,33,1.67,3,3.0,-1.33
 24885,Berkay Özcan,Başakşehir,F,6,1.33,6,1.33,0.0
-24970,Kingsley Schindler,Samsunspor,M,8,2.38,12,1.75,0.62
+24885,Berkay Özcan,Rizespor,M,8,0.88,6,2.5,-1.62
+24970,Kingsley Schindler,Samsunspor,M,17,2.12,19,1.47,0.64
 25053,Serdar Dursun,Alanyaspor,F,2,0.5,18,1.33,-0.83
-25076,Görkem Sağlam,Hatayspor,M,14,0.64,6,0.17,0.48
-25324,Milot Rashica,Beşiktaş,M,11,2.0,9,1.11,0.89
-25406,Felix Uduokhai,Beşiktaş,D,15,1.47,3,1.33,0.13
-25448,Kaan Ayhan,Galatasaray,D,15,2.87,5,2.2,0.67
-25522,Gökhan Gül,Kasımpaşa,M,13,1.23,6,1.0,0.23
-25921,Alexandru Maxim,Gaziantep FK,M,17,1.29,2,2.0,-0.71
-26128,Efkan Bekiroğlu,Sivasspor,M,0,,1,3.0,
-26252,Roland Sallai,Galatasaray,F,9,2.56,6,2.67,-0.11
-26275,Onur Bulut,Beşiktaş,D,2,1.5,18,1.61,-0.11
-26730,Sokratis Dioudis,Gaziantep FK,G,14,1.29,6,1.33,-0.05
-26737,Dimitris Kolovetsios,Kayserispor,D,9,0.89,11,0.82,0.07
-26741,Achilleas Poungouras,Sivasspor,D,6,0.67,15,1.27,-0.6
+25076,Görkem Sağlam,Hatayspor,M,27,0.81,8,0.5,0.31
+25324,Milot Rashica,Beşiktaş,M,24,2.0,10,1.1,0.9
+25406,Felix Uduokhai,Beşiktaş,D,25,1.64,9,1.67,-0.03
+25448,Kaan Ayhan,Galatasaray,D,19,2.89,17,2.35,0.54
+25522,Gökhan Gül,Kasımpaşa,M,17,1.35,19,1.26,0.09
+25921,Alexandru Maxim,Gaziantep FK,M,33,1.24,3,1.33,-0.09
+26128,Efkan Bekiroğlu,Sivasspor,M,13,0.85,3,1.33,-0.49
+26252,Roland Sallai,Galatasaray,F,18,2.56,13,2.62,-0.06
+26275,Onur Bulut,Beşiktaş,D,2,1.5,34,1.74,-0.24
+26730,Sokratis Dioudis,Gaziantep FK,G,18,1.17,16,1.38,-0.21
+26737,Dimitris Kolovetsios,Kayserispor,D,17,1.41,19,1.11,0.31
+26741,Achilleas Poungouras,Sivasspor,D,9,0.44,26,1.19,-0.75
 26748,Anastasios Chatzigiovanis,Eyüpspor,M,0,,10,1.6,
-27039,Giannis Papanikolaou,Rizespor,M,16,1.25,4,1.75,-0.5
-28630,Funsho Bamgboye,Hatayspor,M,9,0.33,12,0.58,-0.25
-29770,Ali Karimi,Kayserispor,M,8,0.75,12,0.92,-0.17
+27039,Giannis Papanikolaou,Rizespor,M,20,1.15,4,1.75,-0.6
+28630,Funsho Bamgboye,Hatayspor,M,16,0.38,19,1.05,-0.68
+29770,Ali Karimi,Kayserispor,M,20,1.35,14,1.21,0.14
 30444,Omar Colley,Beşiktaş,D,2,3.0,0,,
-30772,Koray Günter,Göztepe,D,10,1.5,10,1.9,-0.4
-30803,Antonín Barák,Kasımpaşa,M,8,1.25,8,1.25,0.0
-30848,David Okereke,Gaziantep FK,M,13,1.08,5,1.8,-0.72
-30918,Jure Balkovec,Alanyaspor,D,12,1.08,8,1.5,-0.42
+30772,Koray Günter,Göztepe,D,21,1.14,15,1.73,-0.59
+30803,Antonín Barák,Kasımpaşa,M,11,1.18,18,1.56,-0.37
+30848,David Okereke,Gaziantep FK,M,24,1.25,9,1.22,0.03
+30918,Jure Balkovec,Alanyaspor,D,20,1.15,16,1.38,-0.23
 31054,Rade Krunić,Fenerbahçe,M,0,,2,2.0,
-31058,Salih Uçan,Beşiktaş,M,5,1.2,15,1.73,-0.53
+31058,Salih Uçan,Beşiktaş,M,6,1.0,30,1.87,-0.87
 31280,Rigoberto Rivas,Hatayspor,F,12,0.67,9,0.22,0.44
 31483,Andreaw Gravillon,Adana Demirspor,D,8,0.12,0,,
-31562,George Pușcaș,Bodrum FK,F,14,1.0,6,0.33,0.67
-36889,Jonas Svensson,Beşiktaş,D,17,1.53,3,2.0,-0.47
+31562,George Pușcaș,Bodrum FK,F,23,1.17,12,0.83,0.34
+36889,Jonas Svensson,Beşiktaş,D,31,1.81,5,1.2,0.61
 36901,Fredrik Midtsjø,Eyüpspor,M,9,1.67,0,,
-36906,Yusuf Barası,Adana Demirspor,F,17,0.47,2,0.0,0.47
+36906,Yusuf Barası,Adana Demirspor,F,26,0.46,9,0.11,0.35
 37019,José Rodríguez,Adana Demirspor,D,2,0.0,0,,
-37111,Bilal Bayazit,Kayserispor,G,11,1.09,9,0.56,0.54
-37175,Riechedly Bazoer,Konyaspor,D,15,1.13,2,1.5,-0.37
-37182,Sander van de Streek,Antalyaspor,F,11,0.82,10,1.6,-0.78
-37382,Jonathan Okita,Bodrum FK,F,3,0.33,0,,
-37440,Halil Dervişoğlu,Gaziantep FK,F,8,2.0,8,0.88,1.12
-40165,Mateusz Lis,Göztepe,G,18,1.78,0,,
-40328,Jakub Słowik,Konyaspor,G,21,1.14,0,,
-40401,Cafú,Kasımpaşa,M,4,1.5,15,1.27,0.23
-40403,Sebastian Szymański,Fenerbahçe,M,15,2.4,5,2.4,0.0
-40472,Guilherme Haubert Sityá,Konyaspor,D,21,1.14,0,,
-40540,Patryk Szysz,Başakşehir,M,1,1.0,10,1.2,-0.2
-40722,Jan Biegański,Sivasspor,D,3,0.0,17,1.29,-1.29
-41100,Bruno Viana,Gaziantep FK,D,16,1.06,2,3.0,-1.94
-41161,Davidson,Başakşehir,F,11,1.55,9,1.33,0.21
-41284,Nanú,Samsunspor,D,0,,11,1.91,
+37111,Bilal Bayazit,Kayserispor,G,25,1.56,9,0.56,1.0
+37157,Tonny Vilhena,Alanyaspor,M,10,1.0,5,1.4,-0.4
+37175,Riechedly Bazoer,Konyaspor,D,23,1.26,9,1.44,-0.18
+37182,Sander van de Streek,Antalyaspor,F,23,1.17,10,1.6,-0.43
+37382,Jonathan Okita,Bodrum FK,F,12,1.08,5,1.8,-0.72
+37440,Halil Dervişoğlu,Gaziantep FK,F,18,1.5,14,1.07,0.43
+40165,Mateusz Lis,Göztepe,G,32,1.47,2,0.5,0.97
+40328,Jakub Słowik,Konyaspor,G,24,1.0,10,2.2,-1.2
+40401,Cafú,Kasımpaşa,M,14,1.43,21,1.29,0.14
+40403,Sebastian Szymański,Fenerbahçe,M,26,2.38,10,2.2,0.18
+40472,Guilherme Haubert Sityá,Konyaspor,D,34,1.18,2,3.0,-1.82
+40540,Patryk Szysz,Başakşehir,M,1,1.0,20,1.25,-0.25
+40722,Jan Biegański,Sivasspor,D,3,0.0,23,1.13,-1.13
+41100,Bruno Viana,Gaziantep FK,D,27,1.07,4,2.5,-1.43
+41161,Davidson,Başakşehir,F,11,1.55,10,1.5,0.05
+41284,Nanú,Samsunspor,D,0,,27,1.67,
 41370,Aylton Boa Morte,Kayserispor,F,13,0.69,6,1.17,-0.47
 41748,Jean Onana,Beşiktaş,M,0,,20,1.6,
-41953,Rui Pedro,Hatayspor,M,14,0.5,7,0.43,0.07
-41973,Miguel Crespo,Başakşehir,M,13,1.38,5,1.4,-0.02
-41975,Gaius Makouta,Alanyaspor,M,18,1.33,2,0.5,0.83
+41953,Rui Pedro,Hatayspor,M,14,0.5,14,0.86,-0.36
+41973,Miguel Crespo,Başakşehir,M,25,1.6,7,1.43,0.17
+41975,Gaius Makouta,Alanyaspor,M,26,1.15,10,1.5,-0.35
 42006,Mutassim Al Musrati,Beşiktaş,M,13,1.62,7,1.57,0.04
-43092,Denis Drăguş,Trabzonspor,F,8,1.0,7,1.14,-0.14
-43194,Deian Sorescu,Gaziantep FK,F,16,1.38,4,1.0,0.38
-43284,Hamidou Keyta,Konyaspor,F,2,3.0,15,0.93,2.07
-44612,Garry Rodrigues,Sivasspor,F,14,0.93,1,3.0,-2.07
-45020,Duckens Nazon,Kayserispor,F,9,1.22,10,0.6,0.62
-46725,Rey Manaj,Sivasspor,F,14,1.21,7,0.86,0.36
+43092,Denis Drăguş,Trabzonspor,F,11,1.09,25,1.56,-0.47
+43194,Deian Sorescu,Gaziantep FK,F,31,1.23,5,1.4,-0.17
+43284,Hamidou Keyta,Konyaspor,F,2,3.0,29,1.24,1.76
+44612,Garry Rodrigues,Sivasspor,F,22,1.09,9,0.44,0.65
+45020,Duckens Nazon,Kayserispor,F,20,1.4,15,1.13,0.27
+46725,Rey Manaj,Sivasspor,F,26,1.08,8,0.88,0.2
 47263,Samu Sáiz,Eyüpspor,M,7,1.57,11,1.73,-0.16
-47292,Kenan Kodro,Gaziantep FK,F,6,1.0,14,1.43,-0.43
-47304,Kévin Rodrigues,Kasımpaşa,D,13,1.46,5,0.6,0.86
-47422,Youssef En-Nesyri,Fenerbahçe,F,12,2.67,8,2.0,0.67
-47443,Okay Yokuşlu,Trabzonspor,M,11,1.09,7,1.43,-0.34
-47446,Emre Mor,Eyüpspor,F,2,3.0,5,2.0,1.0
-47457,Rúben Vezo,Eyüpspor,D,7,2.29,10,1.5,0.79
+47292,Kenan Kodro,Gaziantep FK,F,6,1.0,30,1.3,-0.3
+47304,Kévin Rodrigues,Kasımpaşa,D,26,1.42,8,1.25,0.17
+47422,Youssef En-Nesyri,Fenerbahçe,F,22,2.36,14,2.29,0.08
+47443,Okay Yokuşlu,Trabzonspor,M,20,1.1,16,1.81,-0.71
+47446,Emre Mor,Eyüpspor,F,12,1.17,9,1.44,-0.28
+47457,Rúben Vezo,Eyüpspor,D,18,1.17,14,1.71,-0.55
 47461,Enis Bardhi,Trabzonspor,M,6,1.17,3,1.67,-0.5
-47461,Enis Bardhi,Bodrum FK,M,0,,2,0.0,
-48091,Noah Sonko Sundberg,Sivasspor,D,19,1.05,2,1.5,-0.45
-48211,Fidan Aliti,Alanyaspor,D,20,1.25,0,,
-48312,Carlos Strandberg,Hatayspor,F,7,0.43,14,0.5,-0.07
-48566,Arlind Ajeti,Bodrum FK,D,15,0.67,2,1.5,-0.83
-48625,Nikola Boranijašević,Konyaspor,D,14,1.0,4,1.0,0.0
-48653,Đorđe Nikolić,Sivasspor,G,10,1.4,11,0.82,0.58
-48698,Taulant Seferi,Bodrum FK,F,14,0.93,3,0.0,0.93
-49469,Mortadha Ben Ouanes,Kasımpaşa,M,17,1.24,3,1.33,-0.1
-49835,Volkan Babacan,Başakşehir,G,0,,19,1.47,
-49837,Mert Günok,Beşiktaş,G,19,1.68,1,0.0,1.68
-49838,Joseph Attamah,Kayserispor,D,15,0.87,4,0.75,0.12
-49848,Soner Aydoğdu,Samsunspor,M,3,2.33,17,1.94,0.39
-49857,İrfan Can Kahveci,Fenerbahçe,M,6,2.67,14,2.29,0.38
-49860,Edin Višća,Trabzonspor,M,14,1.43,6,1.0,0.43
-49866,Uğurcan Çakır,Trabzonspor,G,20,1.3,0,,
-49870,Kamil Ahmet Çörekçi,Hatayspor,D,15,0.6,4,0.25,0.35
-49876,Hüseyin Türkmen,Trabzonspor,D,2,1.5,10,1.1,0.4
-49885,Abdulkadir Parmak,Hatayspor,M,8,0.25,13,0.62,-0.37
-49891,Anthony Nwakaeme,Trabzonspor,F,8,1.62,12,1.08,0.54
-49913,Ahmed Ildız,Göztepe,M,3,1.0,17,1.82,-0.82
-49917,Robin Yalçın,Eyüpspor,D,20,1.9,1,1.0,0.9
-49919,Danijel Aleksić,Konyaspor,M,13,0.85,8,1.62,-0.78
-49927,Yusuf Karagöz,Alanyaspor,G,0,,20,1.25,
-49941,Efecan Karaca,Alanyaspor,F,16,1.0,4,2.25,-1.25
-49942,Ozan Tufan,Trabzonspor,M,11,1.27,9,1.33,-0.06
-49957,Ondřej Čelůstka,Bodrum FK,D,14,0.79,7,0.71,0.07
-49963,Bahadır Öztürk,Antalyaspor,D,3,1.33,16,1.25,0.08
-49964,Nazım Sangaré,Göztepe,D,5,1.6,15,1.73,-0.13
-49969,Bünyamin Balcı,Antalyaspor,D,5,0.8,14,1.43,-0.63
-49986,Fredy,Bodrum FK,M,17,0.53,4,1.75,-1.22
-49991,Ertuğrul Taşkıran,Alanyaspor,G,20,1.25,0,,
-50006,Amir Hadžiahmetović,Rizespor,M,13,1.31,7,1.43,-0.12
-50008,Marko Jevtović,Konyaspor,M,17,1.24,4,0.75,0.49
-50010,Deni Milošević,Antalyaspor,M,0,,7,1.43,
-50018,Ömer Ali Şahiner,Başakşehir,M,5,1.0,15,1.6,-0.6
+47461,Enis Bardhi,Bodrum FK,M,10,1.2,6,1.5,-0.3
+48091,Noah Sonko Sundberg,Sivasspor,D,24,0.96,10,1.2,-0.24
+48211,Fidan Aliti,Alanyaspor,D,34,1.24,2,1.5,-0.26
+48312,Carlos Strandberg,Hatayspor,F,14,0.29,19,0.84,-0.56
+48566,Arlind Ajeti,Bodrum FK,D,28,1.07,4,1.0,0.07
+48625,Nikola Boranijašević,Konyaspor,D,16,1.06,17,1.53,-0.47
+48653,Đorđe Nikolić,Sivasspor,G,11,1.27,17,0.94,0.33
+48698,Taulant Seferi,Bodrum FK,F,22,1.14,10,0.9,0.24
+49469,Mortadha Ben Ouanes,Kasımpaşa,M,29,1.34,7,1.14,0.2
+49835,Volkan Babacan,Başakşehir,G,0,,34,1.56,
+49837,Mert Günok,Beşiktaş,G,34,1.74,2,1.5,0.24
+49838,Joseph Attamah,Kayserispor,D,30,1.27,6,1.17,0.1
+49848,Soner Aydoğdu,Samsunspor,M,5,2.0,31,1.74,0.26
+49857,İrfan Can Kahveci,Fenerbahçe,M,9,2.78,27,2.19,0.59
+49860,Edin Višća,Trabzonspor,M,25,1.48,10,1.1,0.38
+49866,Uğurcan Çakır,Trabzonspor,G,32,1.41,1,1.0,0.41
+49870,Kamil Ahmet Çörekçi,Hatayspor,D,21,0.76,14,0.71,0.05
+49876,Hüseyin Türkmen,Trabzonspor,D,4,1.5,14,1.21,0.29
+49883,Abdülkadir Ömür,Rizespor,M,3,2.0,9,1.11,0.89
+49885,Abdulkadir Parmak,Hatayspor,M,20,0.7,16,0.75,-0.05
+49891,Anthony Nwakaeme,Trabzonspor,F,13,1.69,22,1.18,0.51
+49913,Ahmed Ildız,Göztepe,M,11,1.09,25,1.52,-0.43
+49917,Robin Yalçın,Eyüpspor,D,31,1.55,4,0.5,1.05
+49919,Danijel Aleksić,Konyaspor,M,18,0.94,13,1.77,-0.82
+49927,Yusuf Karagöz,Alanyaspor,G,2,1.5,34,1.24,0.26
+49941,Efecan Karaca,Alanyaspor,F,22,1.14,14,1.43,-0.29
+49942,Ozan Tufan,Trabzonspor,M,19,1.53,17,1.29,0.23
+49957,Ondřej Čelůstka,Bodrum FK,D,20,1.0,16,1.06,-0.06
+49963,Bahadır Öztürk,Antalyaspor,D,9,1.11,24,1.38,-0.26
+49964,Nazım Sangaré,Göztepe,D,7,1.71,29,1.31,0.4
+49969,Bünyamin Balcı,Antalyaspor,D,16,1.19,18,1.33,-0.15
+49986,Fredy,Bodrum FK,M,31,0.97,5,1.4,-0.43
+49991,Ertuğrul Taşkıran,Alanyaspor,G,34,1.24,2,1.5,-0.26
+50006,Amir Hadžiahmetović,Beşiktaş,M,7,2.0,7,1.43,0.57
+50006,Amir Hadžiahmetović,Rizespor,M,14,1.21,8,1.25,-0.04
+50008,Marko Jevtović,Konyaspor,M,28,1.43,6,1.0,0.43
+50010,Deni Milošević,Antalyaspor,M,0,,26,1.27,
+50018,Ömer Ali Şahiner,Başakşehir,M,18,1.5,18,1.5,0.0
 50020,Gökhan Akkan,Rizespor,G,4,1.0,0,,
-50020,Gökhan Akkan,Bodrum FK,G,4,0.25,13,0.92,-0.67
-50043,Braian Samudio,Antalyaspor,F,15,1.33,6,0.83,0.5
-50046,Emirhan Topçu,Beşiktaş,D,12,1.33,8,2.0,-0.67
+50020,Gökhan Akkan,Bodrum FK,G,4,0.25,27,1.22,-0.97
+50043,Braian Samudio,Antalyaspor,F,28,1.36,8,0.75,0.61
+50046,Emirhan Topçu,Beşiktaş,D,20,1.65,16,1.81,-0.16
+50057,Eren Elmalı,Galatasaray,D,10,2.3,4,3.0,-0.7
 50057,Eren Elmalı,Trabzonspor,D,17,1.29,3,1.33,-0.04
-50061,Veysel Sarı,Antalyaspor,D,18,1.22,3,1.0,0.22
-50063,Uğurcan Yazğılı,Konyaspor,D,11,1.18,10,1.1,0.08
-50067,Haris Hajradinović,Kasımpaşa,M,18,1.28,2,1.0,0.28
+50061,Veysel Sarı,Antalyaspor,D,32,1.25,4,1.0,0.25
+50063,Uğurcan Yazğılı,Konyaspor,D,22,1.59,14,0.79,0.81
+50067,Haris Hajradinović,Kasımpaşa,M,33,1.27,3,1.67,-0.39
 50071,Loret Sadiku,Kasımpaşa,M,6,1.17,13,1.15,0.01
-50074,Bengali-Fodé Koita,Sivasspor,F,12,0.92,3,1.67,-0.75
-50078,Ali Şaşal Vural,Sivasspor,G,11,0.82,10,1.4,-0.58
-50079,Fatih Aksoy,Alanyaspor,D,6,1.33,14,1.21,0.12
-50082,Uğur Çiftçi,Sivasspor,D,18,1.28,2,0.0,1.28
-50083,Ziya Erdal,Sivasspor,D,1,0.0,20,1.15,-1.15
-50091,Emre Kılınç,Samsunspor,M,15,2.0,2,2.0,0.0
-50097,Mert Hakan Yandaş,Fenerbahçe,M,2,3.0,15,2.33,0.67
+50074,Bengali-Fodé Koita,Sivasspor,F,18,0.89,14,1.07,-0.18
+50078,Ali Şaşal Vural,Sivasspor,G,25,0.84,11,1.27,-0.43
+50079,Fatih Aksoy,Alanyaspor,D,20,1.2,15,1.2,0.0
+50082,Uğur Çiftçi,Sivasspor,D,30,1.13,6,0.17,0.97
+50083,Ziya Erdal,Sivasspor,D,5,0.2,31,1.1,-0.9
+50091,Emre Kılınç,Samsunspor,M,30,1.8,3,1.33,0.47
+50097,Mert Hakan Yandaş,Fenerbahçe,M,3,3.0,22,2.36,0.64
 50098,Erdoğan Yeşilyurt,Antalyaspor,M,9,1.56,6,1.17,0.39
-50105,Vedat Karakuş,Adana Demirspor,G,9,0.11,10,0.7,-0.59
-50125,Nurettin Korkmaz,Kayserispor,M,0,,17,0.88,
-50126,Deniz Türüç,Başakşehir,M,18,1.5,2,1.0,0.5
-50165,Arda Özçimen,Göztepe,G,2,1.0,18,1.78,-0.78
-50174,Halil Akbunar,Eyüpspor,M,8,1.88,13,1.85,0.03
-50176,Tayfur Bingöl,Eyüpspor,D,9,2.22,12,1.58,0.64
-50180,Serdar Gürler,Başakşehir,M,8,1.38,12,1.5,-0.12
+50105,Vedat Karakuş,Adana Demirspor,G,14,0.14,22,0.55,-0.4
+50125,Nurettin Korkmaz,Kayserispor,M,2,0.5,31,1.35,-0.85
+50126,Deniz Türüç,Başakşehir,M,26,1.42,10,1.7,-0.28
+50165,Arda Özçimen,Göztepe,G,4,0.75,32,1.47,-0.72
+50174,Halil Akbunar,Eyüpspor,M,13,1.23,22,1.55,-0.31
+50176,Tayfur Bingöl,Eyüpspor,D,21,1.62,15,1.27,0.35
+50180,Serdar Gürler,Başakşehir,M,8,1.38,27,1.59,-0.22
 50181,Yalçın Kayan,Göztepe,M,1,1.0,1,1.0,0.0
-50181,Yalçın Kayan,Eyüpspor,M,0,,3,3.0,
-50202,Taylan Antalyalı,Bodrum FK,M,11,0.55,3,0.33,0.21
-50204,Emrah Başsan,Sivasspor,M,7,1.43,13,1.0,0.43
-50217,Okan Kocuk,Samsunspor,G,20,2.0,0,,
-50218,Muhammed Şengezer,Başakşehir,G,19,1.53,1,0.0,1.53
-50220,Ertuğrul Ersoy,Gaziantep FK,D,12,1.5,8,1.0,0.5
-50223,Umut Meraş,Eyüpspor,D,8,2.12,13,1.69,0.43
-50234,Yusuf Erdoğan,Konyaspor,M,15,0.93,6,1.67,-0.73
-50235,Aytaç Kara,Kasımpaşa,M,14,1.29,6,1.17,0.12
-50239,Furkan Soyalp,Gaziantep FK,M,2,0.5,18,1.39,-0.89
-50244,Kubilay Kanatsızkuş,Göztepe,F,3,1.0,1,3.0,-2.0
-50246,Mehmet Umut Nayir,Konyaspor,F,10,1.3,11,1.0,0.3
+50181,Yalçın Kayan,Eyüpspor,M,13,1.0,5,2.0,-1.0
+50202,Taylan Antalyalı,Bodrum FK,M,21,0.95,7,1.14,-0.19
+50204,Emrah Başsan,Sivasspor,M,9,1.22,27,0.89,0.33
+50217,Okan Kocuk,Samsunspor,G,36,1.78,0,,
+50218,Muhammed Şengezer,Başakşehir,G,34,1.59,2,0.0,1.59
+50220,Ertuğrul Ersoy,Gaziantep FK,D,12,1.5,21,1.14,0.36
+50221,Burak Kapacak,Fenerbahçe,M,0,,12,2.25,
+50223,Umut Meraş,Eyüpspor,D,21,1.48,15,1.47,0.01
+50234,Yusuf Erdoğan,Konyaspor,M,29,1.24,7,1.43,-0.19
+50235,Aytaç Kara,Kasımpaşa,M,23,1.43,12,1.17,0.27
+50239,Furkan Soyalp,Gaziantep FK,M,5,0.8,31,1.32,-0.52
+50244,Kubilay Kanatsızkuş,Göztepe,F,10,1.3,26,1.42,-0.12
+50246,Mehmet Umut Nayir,Konyaspor,F,13,1.23,23,1.3,-0.07
 50272,Otabek Shukurov,Kayserispor,M,0,,1,0.0,
-50464,Mame Thiam,Eyüpspor,F,19,1.89,2,1.5,0.39
+50464,Mame Thiam,Eyüpspor,F,32,1.56,4,0.75,0.81
 53533,Bakhtiyar Zaynutdinov,Beşiktaş,M,3,1.67,15,1.4,0.27
-53659,Miguel Cardoso,Kayserispor,F,18,0.94,2,0.0,0.94
-55867,Visar Bekaj,Hatayspor,G,2,0.5,19,0.47,0.03
-55949,Ľubomír Šatka,Samsunspor,D,19,1.95,1,3.0,-1.05
-56115,Kenan Pirić,Antalyaspor,G,20,1.1,1,3.0,-1.9
-61809,Luccas Claro,Eyüpspor,D,19,1.89,1,0.0,1.89
+53659,Miguel Cardoso,Kayserispor,F,33,1.33,3,0.33,1.0
+55867,Visar Bekaj,Hatayspor,G,15,0.93,20,0.6,0.33
+55949,Ľubomír Šatka,Samsunspor,D,31,1.81,5,1.6,0.21
+56026,Andraž Šporar,Alanyaspor,F,7,1.14,5,0.6,0.54
+56115,Kenan Pirić,Antalyaspor,G,30,1.23,1,3.0,-1.77
+61809,Luccas Claro,Eyüpspor,D,33,1.52,3,1.0,0.52
 61812,Halil Ibrahim Pehlivan,Rizespor,D,4,1.5,14,1.29,0.21
-61820,Berat Ayberk Özdemir,Başakşehir,M,11,1.18,9,1.78,-0.6
-61837,Abdülkerim Bardakcı,Galatasaray,D,19,2.68,1,3.0,-0.32
-61847,Recep Niyaz,Eyüpspor,M,1,1.0,0,,
-61870,Murat Paluli,Sivasspor,D,20,1.15,1,0.0,1.15
+61820,Berat Ayberk Özdemir,Başakşehir,M,23,1.52,13,1.46,0.06
+61837,Abdülkerim Bardakcı,Galatasaray,D,32,2.59,2,3.0,-0.41
+61847,Recep Niyaz,Eyüpspor,M,1,1.0,35,1.49,-0.49
+61870,Murat Paluli,Sivasspor,D,31,1.13,4,0.0,1.13
 61901,Tugay Kaçar,Eyüpspor,M,0,,4,2.0,
 61925,Erce Kardeşler,Hatayspor,G,19,0.47,2,0.5,-0.03
-61927,Kerim Alıcı,Hatayspor,D,4,0.0,15,0.67,-0.67
-61939,Oğulcan Ülgün,Konyaspor,M,11,1.09,10,1.2,-0.11
-61949,Mustafa Burak Bozan,Gaziantep FK,G,6,1.33,14,1.29,0.05
-61950,Günay Güvenç,Galatasaray,G,0,,20,2.7,
+61927,Kerim Alıcı,Hatayspor,D,11,0.91,25,0.64,0.27
+61939,Oğulcan Ülgün,Konyaspor,M,17,1.24,18,1.39,-0.15
+61949,Mustafa Burak Bozan,Gaziantep FK,G,17,1.35,18,1.17,0.19
+61950,Günay Güvenç,Galatasaray,G,2,3.0,34,2.62,0.38
 61972,Kenan Özer,Bodrum FK,F,0,,15,0.93,
-61986,Adil Demirbağ,Konyaspor,D,20,1.2,1,0.0,1.2
-61987,Semih Güler,Adana Demirspor,D,19,0.42,1,0.0,0.42
-61993,Tayyip Talha Sanuç,Beşiktaş,D,4,1.25,11,1.45,-0.2
-62023,Yasir Subaşı,Konyaspor,D,0,,21,1.14,
-62033,Alaaddin Okumuş,Sivasspor,D,1,0.0,20,1.15,-1.15
-62100,Ali Aytemur,Bodrum FK,D,17,0.94,4,0.0,0.94
-62114,Onur Ergün,Başakşehir,M,11,1.82,8,1.12,0.69
-62137,İrfan Can Eğribayat,Fenerbahçe,G,4,2.5,14,2.43,0.07
-62158,Gökhan Sazdağı,Kayserispor,D,18,0.94,2,0.0,0.94
+61986,Adil Demirbağ,Konyaspor,D,33,1.21,3,2.0,-0.79
+61987,Semih Güler,Adana Demirspor,D,21,0.38,1,0.0,0.38
+61987,Semih Güler,Gaziantep FK,D,9,1.0,5,1.8,-0.8
+61993,Tayyip Talha Sanuç,Beşiktaş,D,7,1.14,27,1.78,-0.63
+62023,Yasir Subaşı,Konyaspor,D,2,3.0,34,1.18,1.82
+62033,Alaaddin Okumuş,Sivasspor,D,4,0.0,32,1.09,-1.09
+62100,Ali Aytemur,Bodrum FK,D,31,1.19,5,0.0,1.19
+62114,Onur Ergün,Başakşehir,M,11,1.82,25,1.36,0.46
+62137,İrfan Can Eğribayat,Fenerbahçe,G,13,2.46,21,2.29,0.18
+62158,Gökhan Sazdağı,Kayserispor,D,30,1.3,5,1.2,0.1
 62167,Ekrem Kılıçarslan,Göztepe,G,0,,4,1.5,
-62168,Cengiz Alp Köseer,Eyüpspor,G,0,,20,1.9,
-62195,Cemali Sertel,Hatayspor,D,16,0.38,5,0.8,-0.43
-62285,Taşkın Ilter,Eyüpspor,M,3,1.33,11,1.73,-0.39
-62323,Mustafa Eskihellaç,Gaziantep FK,F,13,1.77,7,0.43,1.34
+62168,Cengiz Alp Köseer,Eyüpspor,G,0,,35,1.49,
+62195,Cemali Sertel,Hatayspor,D,28,0.79,7,0.57,0.21
+62268,Ahmet Das,Konyaspor,G,0,,6,1.67,
+62285,Taşkın Ilter,Eyüpspor,M,3,1.33,33,1.48,-0.15
+62323,Mustafa Eskihellaç,Trabzonspor,D,14,1.71,2,0.5,1.21
+62323,Mustafa Eskihellaç,Gaziantep FK,F,14,1.64,7,0.43,1.21
+62378,Furkan Bayır,Göztepe,D,6,1.83,10,0.5,1.33
 62378,Furkan Bayır,Alanyaspor,D,2,0.5,2,0.5,0.0
-62384,Tayfun Aydoğan,Adana Demirspor,M,10,0.1,8,0.88,-0.78
-62401,Tarik Çetin,Rizespor,G,2,2.0,18,1.28,0.72
+62384,Tayfun Aydoğan,Adana Demirspor,M,26,0.27,10,0.7,-0.43
+62385,Atakan Ayna,Kasımpaşa,M,0,,9,1.22,
+62401,Tarik Çetin,Rizespor,G,10,1.1,24,1.33,-0.23
 62417,Ufuk Akyol,Konyaspor,M,3,2.33,17,0.82,1.51
-62419,Ramazan Civelek,Kayserispor,M,5,0.2,15,1.07,-0.87
-62472,Tolga Kalender,Adana Demirspor,M,10,0.7,9,0.11,0.59
+62419,Ramazan Civelek,Kayserispor,M,17,1.35,19,1.16,0.2
+62472,Tolga Kalender,Adana Demirspor,M,23,0.39,9,0.11,0.28
 62490,Samet Akaydın,Fenerbahçe,D,4,2.25,10,2.3,-0.05
-62490,Samet Akaydın,Rizespor,D,0,,1,3.0,
+62490,Samet Akaydın,Rizespor,D,13,1.62,4,1.0,0.62
 62510,Benhur Keser,Rizespor,M,0,,17,1.24,
 62530,Samet Yalçın,Bodrum FK,M,6,0.5,12,1.0,-0.5
-62681,Soner Gönül,Samsunspor,D,1,3.0,19,1.95,1.05
+62681,Soner Gönül,Samsunspor,D,3,1.0,33,1.85,-0.85
+62684,Suleyman Ozdamar,Bodrum FK,D,0,,12,1.17,
 62808,Fethi Özer,Eyüpspor,D,0,,3,2.33,
-62906,Muhammed Birkan Tetik,Eyüpspor,G,1,3.0,20,1.8,1.2
-62915,Soner Dikmen,Antalyaspor,M,10,1.4,7,1.0,0.4
-63030,Recep Burak Yılmaz,Hatayspor,D,9,0.33,12,0.58,-0.25
-63062,Erkan Degismez,Bodrum FK,M,0,,8,1.25,
-63072,Celal Dumanli,Bodrum FK,F,1,0.0,20,0.8,-0.8
-63149,Selimcan Temel,Hatayspor,M,0,,21,0.48,
-63222,Ali Emre Yanar,Kasımpaşa,G,0,,20,1.25,
-63274,Barış Alper Yılmaz,Galatasaray,M,18,2.78,2,2.0,0.78
-63284,Arda Kızıldağ,Gaziantep FK,D,12,1.42,8,1.12,0.29
+62906,Muhammed Birkan Tetik,Eyüpspor,G,2,3.0,34,1.38,1.62
+62915,Soner Dikmen,Antalyaspor,M,19,1.32,16,1.19,0.13
+63030,Recep Burak Yılmaz,Hatayspor,D,18,0.72,18,0.72,0.0
+63062,Erkan Degismez,Bodrum FK,M,4,2.25,32,0.88,1.38
+63072,Celal Dumanli,Bodrum FK,F,1,0.0,35,1.06,-1.06
+63149,Selimcan Temel,Hatayspor,M,2,0.0,34,0.76,-0.76
+63222,Ali Emre Yanar,Kasımpaşa,G,1,3.0,35,1.26,1.74
+63274,Barış Alper Yılmaz,Galatasaray,M,29,2.62,5,2.6,0.02
+63284,Arda Kızıldağ,Gaziantep FK,D,21,1.38,14,1.07,0.31
 63285,Metehan Mert,Konyaspor,D,0,,3,1.0,
 63304,İlker Karakaş,Gaziantep FK,F,0,,15,1.2,
-63627,Arseniy Batagov,Trabzonspor,M,7,1.57,12,1.17,0.4
-64261,Yaw Ackah,Kayserispor,M,0,,20,0.85,
-64304,Kacper Kozłowski,Gaziantep FK,F,14,1.64,6,0.5,1.14
-66013,Uroš Radaković,Sivasspor,D,19,1.0,2,2.0,-1.0
-66127,Václav Jurečka,Rizespor,F,2,3.0,14,1.21,1.79
-69942,João Figueiredo,Başakşehir,F,9,2.0,11,1.0,1.0
-70346,Abat Aimbetov,Adana Demirspor,F,8,0.88,12,0.08,0.79
-73509,Husniddin Alikulov,Rizespor,D,19,1.42,1,0.0,1.42
-80552,Gabriel Sara,Galatasaray,M,15,2.73,5,2.6,0.13
-85205,Olivier Kemen,Başakşehir,M,16,1.56,4,1.0,0.56
-85369,Gaëtan Laura,Samsunspor,F,1,3.0,19,1.95,1.05
-87368,Aksel Aktaş,Adana Demirspor,M,2,1.5,18,0.28,1.22
-87633,Malcom Bokele,Göztepe,D,16,1.75,3,1.67,0.08
-87818,Queensy Menig,Sivasspor,F,1,3.0,20,1.0,2.0
-96468,Diogo Sousa,Bodrum FK,G,17,0.88,4,0.25,0.63
-100612,Christophe Lungoyi,Gaziantep FK,M,13,1.23,5,1.4,-0.17
-101413,Abdurrahim Dursun,Antalyaspor,D,0,,16,1.12,
-103550,Azizbek Turgunboev,Sivasspor,M,11,1.09,10,1.1,-0.01
+63627,Arseniy Batagov,Trabzonspor,M,18,1.67,14,1.07,0.6
+64261,Yaw Ackah,Kayserispor,M,2,0.5,34,1.29,-0.79
+64304,Kacper Kozłowski,Gaziantep FK,F,26,1.35,9,1.0,0.35
+66013,Uroš Radaković,Sivasspor,D,29,1.07,6,0.67,0.4
+66127,Václav Jurečka,Rizespor,F,6,2.17,24,1.08,1.08
+69942,João Figueiredo,Başakşehir,F,13,1.62,23,1.43,0.18
+70346,Abat Aimbetov,Adana Demirspor,F,13,0.69,23,0.22,0.47
+73509,Husniddin Alikulov,Rizespor,D,30,1.33,5,1.2,0.13
+80552,Gabriel Sara,Galatasaray,M,28,2.61,8,2.75,-0.14
+85205,Olivier Kemen,Başakşehir,M,27,1.74,9,0.78,0.96
+85369,Gaëtan Laura,Samsunspor,F,2,1.5,19,1.95,-0.45
+87368,Aksel Aktaş,Adana Demirspor,M,3,1.0,31,0.23,0.77
+87633,Malcom Bokele,Göztepe,D,27,1.3,8,1.75,-0.45
+87818,Queensy Menig,Sivasspor,F,1,3.0,35,0.91,2.09
+94576,Morten Bjorlo,Konyaspor,M,3,1.0,10,1.9,-0.9
+96468,Diogo Sousa,Bodrum FK,G,31,1.16,5,0.2,0.96
+100612,Christophe Lungoyi,Gaziantep FK,M,20,1.3,13,1.15,0.15
+101413,Abdurrahim Dursun,Antalyaspor,D,4,1.5,27,1.15,0.35
+103550,Azizbek Turgunboev,Sivasspor,M,12,1.0,23,1.0,0.0
 104808,Enric Saborit,Gaziantep FK,D,8,0.75,3,2.0,-1.25
 104855,Óscar Pinchi,Rizespor,M,0,,2,1.5,
 105259,Yavuz Aygün,Konyaspor,G,0,,7,1.14,
-107268,Cenk Şen,Bodrum FK,D,15,1.0,6,0.17,0.83
-107303,Danylo Sikan,Trabzonspor,M,1,1.0,0,,
-107332,Djalma Silva,Göztepe,D,18,1.72,2,1.5,0.22
+105320,Oleksandr Zubkov,Trabzonspor,M,11,1.73,5,1.2,0.53
+107268,Cenk Şen,Bodrum FK,D,29,1.24,7,0.14,1.1
+107303,Danylo Sikan,Trabzonspor,M,9,1.33,8,1.75,-0.42
+107332,Djalma Silva,Göztepe,D,22,1.5,2,1.5,0.0
 109504,Omar Imeri,Bodrum FK,M,0,,2,0.0,
-109691,David Tijanič,Göztepe,M,13,2.15,7,0.86,1.3
+109691,David Tijanič,Göztepe,M,22,1.68,13,0.77,0.91
 109987,Svit Sešlar,Eyüpspor,M,0,,4,2.0,
-111274,Ramzi Safuri,Antalyaspor,M,4,1.5,17,1.12,0.38
-111314,Emmanuel Boateng,Konyaspor,M,3,0.0,14,1.21,-1.21
-119029,Lamine Diack,Hatayspor,M,19,0.53,0,,
-119139,Ercan Kara,Samsunspor,F,0,,20,2.0,
-119682,Héliton,Göztepe,D,20,1.7,0,,
-119749,Serkan Asan,Trabzonspor,D,1,3.0,16,1.25,1.75
-119780,Blaž Kramer,Konyaspor,F,11,1.0,6,1.5,-0.5
+111274,Ramzi Safuri,Antalyaspor,M,16,1.31,20,1.15,0.16
+111314,Emmanuel Boateng,Konyaspor,M,3,0.0,20,1.1,-1.1
+119029,Lamine Diack,Hatayspor,M,19,0.53,17,0.94,-0.41
+119139,Ercan Kara,Samsunspor,F,0,,21,1.9,
+119682,Héliton,Göztepe,D,33,1.39,3,1.33,0.06
+119749,Serkan Asan,Trabzonspor,D,1,3.0,17,1.35,1.65
+119762,Kamil Piątkowski,Kasımpaşa,D,12,1.5,1,3.0,-1.5
+119780,Blaž Kramer,Konyaspor,F,22,1.23,9,1.67,-0.44
 122125,Burak Çoban,Bodrum FK,M,1,0.0,1,0.0,0.0
-125450,Bunyamin Balat,Adana Demirspor,M,4,0.25,16,0.44,-0.19
-127164,Altin Zeqiri,Rizespor,M,5,0.8,12,1.42,-0.62
-127609,Münir Levent Mercan,Fenerbahçe,D,2,3.0,16,2.38,0.62
-128850,Mert Yilmaz,Antalyaspor,D,8,1.25,13,1.15,0.1
+125450,Bunyamin Balat,Adana Demirspor,M,16,0.38,20,0.4,-0.03
+127164,Altin Zeqiri,Rizespor,M,12,0.92,24,1.58,-0.67
+127609,Münir Levent Mercan,Fenerbahçe,D,5,3.0,29,2.24,0.76
+128850,Mert Yilmaz,Antalyaspor,D,11,1.27,25,1.2,0.07
 128853,Derrick Köhn,Galatasaray,D,1,3.0,0,,
-128928,Emrecan Uzunhan,Antalyaspor,D,3,1.0,18,1.22,-0.22
+128928,Emrecan Uzunhan,Antalyaspor,D,4,0.75,32,1.28,-0.53
 128955,Can Keleş,Beşiktaş,F,1,0.0,17,1.65,-1.65
-128955,Can Keleş,Kasımpaşa,F,0,,1,3.0,
-128968,Umut Güneş,Trabzonspor,M,5,2.0,15,1.07,0.93
+128955,Can Keleş,Kasımpaşa,F,5,1.0,12,1.67,-0.67
+128968,Umut Güneş,Başakşehir,M,7,0.86,7,2.14,-1.29
+128968,Umut Güneş,Trabzonspor,M,6,2.17,15,1.07,1.1
 128969,Veysel Unal,Alanyaspor,F,0,,2,0.5,
-128971,Doğukan Özkan,Antalyaspor,G,0,,15,1.4,
-129794,Matchoi Djaló,Başakşehir,F,0,,18,1.39,
-131294,Yusuf Demir,Galatasaray,F,0,,20,2.7,
-134492,Onurcan Piri,Kayserispor,G,9,0.56,11,1.09,-0.54
-134564,Ogün Bayrak,Göztepe,D,9,2.0,11,1.45,0.55
-134590,Oğuz Aydın,Fenerbahçe,F,7,2.57,13,2.31,0.26
-134755,Canberk Yurdakul,Rizespor,G,0,,4,1.75,
+128971,Doğukan Özkan,Antalyaspor,G,0,,36,1.22,
+129794,Matchoi Djaló,Başakşehir,F,1,0.0,33,1.52,-1.52
+131294,Yusuf Demir,Galatasaray,F,1,3.0,35,2.63,0.37
+134490,Enes Keskin,Alanyaspor,M,6,1.0,10,1.4,-0.4
+134492,Onurcan Piri,Kayserispor,G,11,0.55,25,1.56,-1.01
+134564,Ogün Bayrak,Göztepe,D,20,1.45,16,1.31,0.14
+134590,Oğuz Aydın,Fenerbahçe,F,18,2.28,18,2.39,-0.11
+134755,Canberk Yurdakul,Rizespor,G,0,,6,1.17,
 135247,Eren Erdoğan,Gaziantep FK,F,0,,18,1.39,
-135934,Muhammet Taha Tepe,Trabzonspor,G,0,,20,1.3,
-137223,Jerome Opoku,Başakşehir,D,19,1.47,1,1.0,0.47
-137255,Ömürcan Artan,Gaziantep FK,D,5,0.8,15,1.47,-0.67
-137403,Arbnor Muja,Samsunspor,M,9,1.67,11,2.27,-0.61
+135934,Muhammet Taha Tepe,Trabzonspor,G,4,1.5,32,1.41,0.09
+137223,Jerome Opoku,Başakşehir,D,29,1.31,7,2.29,-0.98
+137255,Ömürcan Artan,Gaziantep FK,D,6,0.83,30,1.33,-0.5
+137403,Arbnor Muja,Samsunspor,M,12,1.25,24,2.04,-0.79
 137430,Seyfettin Anil Yasar,Rizespor,D,2,0.0,18,1.5,-1.5
-138833,Dal Varešanović,Rizespor,M,16,1.62,4,0.25,1.38
+138833,Dal Varešanović,Rizespor,M,26,1.62,10,0.7,0.92
 142959,Kerem Aktürkoğlu,Galatasaray,F,2,3.0,1,3.0,0.0
-143268,Abdulsamet Burak,Adana Demirspor,D,17,0.47,3,0.0,0.47
-143295,Ogün Özçiçek,Gaziantep FK,M,4,0.75,15,1.33,-0.58
-143705,Gökdeniz Bayrakdar,Bodrum FK,F,14,0.79,7,0.71,0.07
-143825,Anthony Uzodimma,Kayserispor,M,0,,6,0.67,
+143268,Abdulsamet Burak,Adana Demirspor,D,31,0.42,4,0.0,0.42
+143295,Ogün Özçiçek,Gaziantep FK,M,11,1.0,24,1.29,-0.29
+143705,Gökdeniz Bayrakdar,Bodrum FK,F,17,0.94,19,1.11,-0.16
+143825,Anthony Uzodimma,Kayserispor,M,1,0.0,24,1.38,-1.38
 143827,Uğur Kaan Yıldız,Göztepe,D,0,,1,1.0,
 144656,Jackson Muleka,Beşiktaş,F,0,,1,3.0,
 144693,Erdem Çetinkaya,Kasımpaşa,F,0,,14,1.36,
 145497,Armin Hodžić,Hatayspor,M,1,0.0,3,0.33,-0.33
 145543,Adem Kabak,Konyaspor,D,0,,19,1.11,
-146008,Muhammed Cham-Saračević,Trabzonspor,M,9,1.56,10,1.1,0.46
-151943,Mithat Pala,Rizespor,M,10,1.4,9,1.11,0.29
-151971,Muhammet Taha Şahin,Rizespor,D,20,1.35,0,,
-152078,Uzeyir Ergun,Bodrum FK,D,11,0.55,10,1.0,-0.45
-152845,Melih Ibrahimoglu,Konyaspor,M,5,1.4,16,1.06,0.34
-153565,Oleksandr Petrusenko,Antalyaspor,M,12,1.08,4,1.25,-0.17
-157911,Abdullah Yiğiter,Antalyaspor,G,1,3.0,20,1.1,1.9
-158121,Ismail Jakobs,Galatasaray,D,11,2.64,6,2.67,-0.03
-158431,Melih Kabasakal,Eyüpspor,D,20,1.9,1,1.0,0.9
-161880,Muhammet Tunahan Tasci,Konyaspor,F,3,2.33,15,0.93,1.4
+146008,Muhammed Cham-Saračević,Trabzonspor,M,14,1.29,20,1.45,-0.16
+151943,Mithat Pala,Rizespor,M,20,1.35,16,1.38,-0.02
+151971,Muhammet Taha Şahin,Rizespor,D,35,1.4,1,0.0,1.4
+152078,Uzeyir Ergun,Bodrum FK,D,19,0.95,16,1.19,-0.24
+152845,Melih Ibrahimoglu,Konyaspor,M,16,1.44,20,1.15,0.29
+153565,Oleksandr Petrusenko,Antalyaspor,M,12,1.08,17,1.41,-0.33
+157911,Abdullah Yiğiter,Antalyaspor,G,6,1.17,30,1.23,-0.07
+158121,Ismail Jakobs,Galatasaray,D,14,2.71,19,2.53,0.19
+158431,Melih Kabasakal,Eyüpspor,D,31,1.55,5,1.0,0.55
+158440,Mustafa Erdilman,Bodrum FK,M,0,,1,3.0,
+161638,Festy Ebosele,Başakşehir,D,1,0.0,9,2.0,-2.0
+161880,Muhammet Tunahan Tasci,Konyaspor,F,5,2.0,20,1.05,0.95
 161980,Emrehan Gedikli,Konyaspor,F,0,,3,1.0,
-162000,Metehan Baltacı,Galatasaray,D,4,2.5,16,2.75,-0.25
+162000,Metehan Baltacı,Galatasaray,D,4,2.5,32,2.66,-0.16
 162004,Bartuğ Elmaz,Fenerbahçe,M,0,,19,2.37,
-162518,Emircan Secgin,Göztepe,G,0,,15,1.67,
+162518,Emircan Secgin,Göztepe,G,0,,29,1.31,
 163188,Mirza Cihan,Gaziantep FK,M,1,0.0,18,1.44,-1.44
 174609,Isaac Solet,Göztepe,M,11,1.91,1,0.0,1.91
-177988,Oguzhan Matur,Hatayspor,D,0,,21,0.48,
-180644,Ibrahim Olawoyin,Rizespor,M,17,1.24,3,2.0,-0.76
+177988,Oguzhan Matur,Hatayspor,D,0,,22,0.45,
+180644,Ibrahim Olawoyin,Rizespor,M,31,1.35,5,1.4,-0.05
 180736,Emre Kaplan,Başakşehir,D,0,,20,1.45,
-180756,Talha Sariarslan,Kayserispor,F,0,,20,0.85,
-180916,Juan,Göztepe,F,14,1.79,5,1.6,0.19
-182072,Pedrinho,Konyaspor,M,19,1.21,2,0.5,0.71
-182155,Ege Bilsel,Bodrum FK,F,9,0.33,12,1.08,-0.75
-182275,Mehmet Eray Özbek,Kayserispor,M,2,0.5,9,1.22,-0.72
-182422,Enis Destan,Trabzonspor,F,2,0.5,18,1.39,-0.89
-194850,Cengiz Demir,Hatayspor,D,4,0.75,17,0.41,0.34
-194880,Alassane Ndao,Konyaspor,M,13,1.0,8,1.38,-0.38
-197114,Turac Böke,Sivasspor,F,1,0.0,20,1.15,-1.15
-197784,Jakub Kałuziński,Antalyaspor,M,15,1.2,6,1.17,0.03
-207236,Ömer Faruk Beyaz,Başakşehir,M,2,0.0,15,1.47,-1.47
-210244,Osman Ertuğrul Çetin,Fenerbahçe,G,0,,20,2.4,
-214463,İsmail Yüksek,Fenerbahçe,M,9,2.44,7,2.0,0.44
+180756,Talha Sariarslan,Kayserispor,F,1,1.0,34,1.29,-0.29
+180916,Juan,Göztepe,F,21,1.38,7,1.29,0.1
+182072,Pedrinho,Konyaspor,M,30,1.3,5,1.4,-0.1
+182155,Ege Bilsel,Bodrum FK,F,14,0.64,22,1.27,-0.63
+182275,Mehmet Eray Özbek,Kayserispor,M,3,0.67,33,1.3,-0.64
+182422,Enis Destan,Trabzonspor,F,4,0.5,29,1.52,-1.02
+194850,Cengiz Demir,Hatayspor,D,9,0.67,27,0.74,-0.07
+194880,Alassane Ndao,Konyaspor,M,25,1.16,11,1.55,-0.39
+197114,Turac Böke,Sivasspor,F,8,0.88,28,1.0,-0.12
+197784,Jakub Kałuziński,Antalyaspor,M,29,1.28,7,1.0,0.28
+207236,Ömer Faruk Beyaz,Başakşehir,M,3,0.0,30,1.57,-1.57
+210244,Osman Ertuğrul Çetin,Fenerbahçe,G,1,0.0,35,2.4,-2.4
+214463,İsmail Yüksek,Fenerbahçe,M,13,2.38,23,2.3,0.08
+214470,Tunahan Akpınar,Bodrum FK,M,0,,12,1.17,
 214490,Hüseyin Arslan,Sivasspor,G,0,,1,0.0,
-216247,Jovan Manev,Adana Demirspor,D,13,0.08,7,1.0,-0.92
-237120,Maestro,Adana Demirspor,M,19,0.26,1,3.0,-2.74
-264118,Joelson Fernandes,Hatayspor,M,17,0.53,4,0.25,0.28
-264627,Berkan Kutlu,Galatasaray,M,4,2.5,16,2.75,-0.25
+216247,Jovan Manev,Adana Demirspor,D,13,0.08,8,0.88,-0.8
+237120,Maestro,Adana Demirspor,M,32,0.31,3,1.0,-0.69
+264118,Joelson Fernandes,Hatayspor,M,26,0.81,10,0.5,0.31
+264627,Berkan Kutlu,Galatasaray,M,6,2.67,30,2.63,0.03
 266487,Buluthan Bulut,Alanyaspor,M,1,1.0,16,1.25,-0.25
 268572,Édouard Michut,Adana Demirspor,M,2,0.0,0,,
 270689,Filip Damjanović,Konyaspor,D,2,1.5,12,1.25,0.25
 272721,Jayden Oosterwolde,Fenerbahçe,D,8,2.12,0,,
-273762,Yunus Emre Çift,Samsunspor,D,2,3.0,12,1.83,1.17
-273763,Salih Kavrazlı,Adana Demirspor,F,3,0.0,13,0.62,-0.62
+273762,Yunus Emre Çift,Samsunspor,D,9,1.89,21,1.67,0.22
+273763,Salih Kavrazlı,Adana Demirspor,F,8,0.0,26,0.54,-0.54
 278158,Murat Sipahioglu,Bodrum FK,D,0,,2,3.0,
-278162,Deniz Dilmen,Başakşehir,G,1,0.0,19,1.53,-1.53
+278162,Deniz Dilmen,Başakşehir,G,2,0.0,34,1.59,-1.59
 280239,Özkan Yigiter,Sivasspor,M,0,,18,1.11,
+280495,Atakan Mujde,Kasımpaşa,M,0,,5,1.0,
 282093,Ali Sühan Demirel,Kasımpaşa,F,0,,4,1.25,
-282773,İzzet Çelik,Adana Demirspor,M,11,0.64,8,0.12,0.51
-282946,Nuno Lima,Alanyaspor,D,15,1.53,5,0.4,1.13
-286825,Yusuf Özdemir,Alanyaspor,M,17,1.24,3,1.33,-0.1
-286839,Serdar Saatçı,Trabzonspor,D,4,0.5,13,1.62,-1.12
-289306,Loide Augusto,Alanyaspor,F,15,1.13,5,1.6,-0.47
+282773,İzzet Çelik,Adana Demirspor,M,22,0.41,10,0.1,0.31
+282946,Nuno Lima,Alanyaspor,D,28,1.43,7,0.29,1.14
+286825,Yusuf Özdemir,Alanyaspor,M,31,1.29,5,1.0,0.29
+286839,Serdar Saatçı,Trabzonspor,D,5,0.6,29,1.59,-0.99
+289306,Loide Augusto,Alanyaspor,F,17,1.0,6,1.83,-0.83
 291476,David Datro Fofana,Göztepe,F,3,2.0,7,1.71,0.29
-291531,Chandrel Massanga,Hatayspor,M,7,0.29,14,0.57,-0.29
-301272,Taha Altıkardeş,Göztepe,D,10,1.9,7,1.29,0.61
+291531,Chandrel Massanga,Hatayspor,M,20,0.9,15,0.53,0.37
+292173,Kerem Yusuf Ersunar,Bodrum FK,G,0,,5,2.6,
+301272,Taha Altıkardeş,Göztepe,D,15,1.8,21,1.1,0.7
 301382,Haqi Osman,Bodrum FK,F,0,,17,0.88,
-301489,Melih Bostan,Konyaspor,F,0,,19,1.11,
-302152,Pedro Malheiro,Trabzonspor,D,19,1.21,1,3.0,-1.79
-303493,Novatus Miroshi,Göztepe,D,9,1.44,11,1.91,-0.46
-305863,Musah Mohammed,Bodrum FK,M,18,0.89,3,0.0,0.89
-306559,Yucel Gurol,Adana Demirspor,D,0,,9,0.67,
+301489,Melih Bostan,Konyaspor,F,2,1.5,32,1.25,0.25
+302152,Pedro Malheiro,Trabzonspor,D,33,1.42,3,1.33,0.09
+303493,Novatus Miroshi,Göztepe,D,16,1.19,20,1.55,-0.36
+305863,Musah Mohammed,Bodrum FK,M,23,1.04,11,1.09,-0.05
+306559,Yucel Gurol,Adana Demirspor,D,0,,15,0.53,
 306566,Florent Shehu,Adana Demirspor,M,0,,20,0.4,
-307421,Juan Christian,Alanyaspor,F,0,,18,1.33,
+307421,Juan Christian,Alanyaspor,F,0,,19,1.42,
 311083,Cher Ndour,Beşiktaş,M,6,1.67,12,1.5,0.17
 312948,Ali Mevran Ablak,Gaziantep FK,F,0,,17,1.29,
-313071,Arif Kocaman,Kayserispor,D,5,0.8,15,0.87,-0.07
-313649,Erdem Gökçe,Eyüpspor,D,0,,3,3.0,
+313071,Arif Kocaman,Kayserispor,D,6,1.17,30,1.27,-0.1
+313649,Erdem Gökçe,Eyüpspor,D,0,,16,1.25,
 314359,Emre Karaal,Başakşehir,M,0,,1,3.0,
-319514,Cihan Çanak,Trabzonspor,M,8,1.25,12,1.33,-0.08
-321648,Emersonn,Göztepe,F,0,,1,0.0,
-322506,Eyüp Aydın,Galatasaray,M,0,,18,2.67,
+314849,Anel Husić,Gaziantep FK,D,12,1.58,3,0.0,1.58
+319514,Cihan Çanak,Trabzonspor,M,9,1.44,25,1.36,0.08
+321648,Emersonn,Göztepe,F,2,2.0,15,0.8,1.2
+322506,Eyüp Aydın,Galatasaray,M,0,,34,2.62,
 325888,Ali Yildiz,Hatayspor,F,0,,4,0.25,
-326102,Rômulo,Göztepe,F,17,1.65,3,2.0,-0.35
-327386,Ahmet Aslan,Bodrum FK,M,6,1.17,15,0.6,0.57
+326102,Rômulo,Göztepe,F,28,1.39,8,1.38,0.02
+327386,Ahmet Aslan,Bodrum FK,M,14,1.14,22,0.95,0.19
 327387,Bahri Can Tosun,Bodrum FK,G,0,,4,0.75,
-328155,Arda Kurtulan,Adana Demirspor,F,14,0.5,1,0.0,0.5
-329377,Muhamed Buljubasic,Rizespor,M,0,,20,1.35,
+327517,Jankat Yılmaz,Galatasaray,G,0,,15,2.53,
+328155,Arda Kurtulan,Adana Demirspor,F,26,0.35,3,0.0,0.35
+329377,Muhamed Buljubasic,Rizespor,M,0,,35,1.31,
 332155,Efecan Gülerce,Antalyaspor,D,0,,2,1.5,
 332964,Eren Altıntaş,Alanyaspor,M,0,,4,0.25,
+333526,Efe Doğan,Rizespor,G,0,,14,1.57,
 335555,Ismail Zehir,Alanyaspor,M,0,,4,0.5,
-335577,Burhan Ersoy,Adana Demirspor,M,0,,16,0.44,
-336567,Semih Kılıçsoy,Beşiktaş,M,11,1.18,9,2.11,-0.93
+335577,Burhan Ersoy,Adana Demirspor,M,13,0.38,18,0.39,-0.0
+336567,Semih Kılıçsoy,Beşiktaş,M,11,1.18,25,1.96,-0.78
 336570,Demir Ege Tıknaz,Beşiktaş,M,0,,1,3.0,
-336664,Serkan Emrecan Terzi,Beşiktaş,D,0,,11,1.18,
-336666,Göktuğ Baytekin,Beşiktaş,G,0,,14,1.14,
-338502,Eray Korkmaz,Rizespor,D,0,,17,1.24,
-338815,Arif Boşluk,Trabzonspor,D,2,1.5,15,1.07,0.43
-338816,Ali Şahin Yılmaz,Trabzonspor,D,1,3.0,16,1.12,1.88
-339950,Mert Furkan Bayram,Alanyaspor,G,0,,18,1.33,
+336664,Serkan Emrecan Terzi,Beşiktaş,D,2,3.0,29,1.48,1.52
+336666,Göktuğ Baytekin,Beşiktaş,G,0,,27,1.56,
+338502,Eray Korkmaz,Rizespor,D,0,,36,1.36,
+338815,Arif Boşluk,Trabzonspor,D,7,0.71,29,1.59,-0.87
+338816,Ali Şahin Yılmaz,Trabzonspor,D,2,3.0,33,1.33,1.67
+339950,Mert Furkan Bayram,Alanyaspor,G,0,,34,1.29,
 339951,Ali Turap Bülbül,Galatasaray,D,0,,1,3.0,
 339959,Ali Yeşilyurt,Galatasaray,D,0,,1,3.0,
-339960,Muhammet Ali Özbaskıcı,Samsunspor,M,0,,19,1.95,
-341234,Elias Jelert,Galatasaray,D,3,2.33,16,2.75,-0.42
-350319,Osman Kaynak,Adana Demirspor,F,2,1.5,9,0.44,1.06
-351013,Kuryu Matsuki,Göztepe,M,5,1.2,13,2.0,-0.8
+339960,Muhammet Ali Özbaskıcı,Samsunspor,M,0,,36,1.78,
+341234,Elias Jelert,Galatasaray,D,5,2.6,30,2.63,-0.03
+350319,Osman Kaynak,Adana Demirspor,F,7,0.86,19,0.32,0.54
+351013,Kuryu Matsuki,Göztepe,M,10,0.9,23,1.57,-0.67
 351316,Sarp Yavrucu,Kasımpaşa,F,0,,19,1.16,
-352371,Victor Hugo,Göztepe,M,5,1.4,11,2.18,-0.78
-354082,Arda Usluoğlu,Alanyaspor,F,0,,11,1.45,
-358558,Jonathan Okoronkwo,Hatayspor,F,0,,13,0.62,
-359301,Baran Sarka,Hatayspor,M,0,,2,0.0,
-364378,Hamza Akman,Eyüpspor,M,0,,2,3.0,
-365748,Breyton Fougeu,Adana Demirspor,F,1,1.0,10,0.1,0.9
+352371,Victor Hugo,Göztepe,M,9,1.0,24,1.58,-0.58
+354082,Arda Usluoğlu,Alanyaspor,F,1,3.0,26,1.27,1.73
+358558,Jonathan Okoronkwo,Hatayspor,F,3,2.0,33,0.61,1.39
+359301,Baran Sarka,Hatayspor,M,0,,17,0.94,
+361360,Batuhan Yavuz,Alanyaspor,D,1,3.0,13,1.08,1.92
+361361,Izzet Ali Erdal,Gaziantep FK,D,0,,11,0.91,
+361397,Fahri Ay,Beşiktaş,M,0,,11,1.82,
+364378,Hamza Akman,Eyüpspor,M,0,,17,1.18,
+364816,Elan Ricardo,Beşiktaş,M,0,,12,1.75,
+365748,Breyton Fougeu,Adana Demirspor,F,3,1.67,33,0.27,1.39
 365960,İzzet Furkan Malak,Göztepe,M,0,,20,1.7,
-367534,Halil Bağcı,Gaziantep FK,G,0,,4,1.75,
+367534,Halil Bağcı,Gaziantep FK,G,1,1.0,21,1.24,-0.24
 367637,Ümit Akdağ,Alanyaspor,D,0,,2,0.5,
-368103,Bedirhan Çetin,Samsunspor,D,1,3.0,16,1.88,1.12
-368122,Mehmet Şamil Öztürk,Kayserispor,G,0,,17,0.88,
+368103,Bedirhan Çetin,Samsunspor,D,1,3.0,35,1.74,1.26
+368122,Mehmet Şamil Öztürk,Kayserispor,G,0,,33,1.3,
 368149,Yusuf Sertkaya,Bodrum FK,M,0,,12,0.92,
-371929,Efe Akman,Galatasaray,M,0,,18,2.67,
+371929,Efe Akman,Galatasaray,M,0,,35,2.63,
 371930,Poyraz Efe Yıldırım,Trabzonspor,F,0,,18,1.33,
-371932,Baran Ali Gezek,Kayserispor,M,8,1.0,12,0.75,0.25
+371932,Baran Ali Gezek,Kayserispor,M,11,0.91,25,1.4,-0.49
 372573,Eren Cakir,Gaziantep FK,M,0,,4,0.75,
-376039,Yasin Özcan,Kasımpaşa,D,18,1.33,2,0.5,0.83
-378837,Emre Gökay,Sivasspor,M,0,,21,1.1,
-380206,Enes Ogruce,Bodrum FK,F,0,,19,0.84,
-380253,Ayberk Karapo,Rizespor,D,0,,15,1.53,
-382221,Amar Gerxhaliu,Antalyaspor,D,4,1.0,17,1.24,-0.24
-383860,Emrecan Bulut,Rizespor,F,3,3.0,17,1.06,1.94
-385737,Doğanay Avcı,Rizespor,F,0,,10,1.7,
+373895,Abdurrahman Üresin,Konyaspor,D,1,0.0,8,1.88,-1.88
+376039,Yasin Özcan,Kasımpaşa,D,33,1.39,3,0.33,1.06
+378837,Emre Gökay,Sivasspor,M,0,,36,0.97,
+380206,Enes Ogruce,Bodrum FK,F,0,,35,1.06,
+380253,Ayberk Karapo,Rizespor,D,0,,31,1.45,
+380989,Mehmet Kaya,Konyaspor,D,0,,1,0.0,
+382221,Amar Gerxhaliu,Antalyaspor,D,6,1.33,30,1.2,0.13
+383860,Emrecan Bulut,Rizespor,F,3,3.0,33,1.21,1.79
+385737,Doğanay Avcı,Rizespor,F,0,,26,1.5,
+391304,Efe Gecim,Rizespor,M,0,,1,0.0,
 391598,Emre Uzun,Antalyaspor,M,1,3.0,13,1.15,1.85
 393245,Burak Ingenc,Antalyaspor,M,2,1.5,8,1.0,0.5
 394215,Onuralp Çevikkan,Trabzonspor,G,0,,6,1.17,
 394221,Emir Yasar,Beşiktaş,G,0,,1,3.0,
-394222,Gökdeniz Gürpüz,Galatasaray,M,0,,12,2.67,
+394222,Gökdeniz Gürpüz,Galatasaray,M,0,,32,2.59,
 394223,Recep Yalın Dilek,Galatasaray,F,0,,1,3.0,
-394448,Habil Özbakir,Rizespor,D,0,,3,0.0,
+394448,Habil Özbakir,Rizespor,D,0,,34,1.32,
 394819,Enes Albak,Samsunspor,D,0,,1,3.0,
-394820,Taha Tosun,Samsunspor,G,0,,1,3.0,
-402493,Deniz Ertaş,Konyaspor,G,0,,20,1.05,
-406159,Ali Yıldız,Hatayspor,F,0,,3,0.33,
-412703,Yusuf Akçiçek,Fenerbahçe,D,1,3.0,15,2.33,0.67
+394820,Taha Tosun,Samsunspor,G,0,,22,1.45,
+399756,Efecan Mirzaoglu,Eyüpspor,F,0,,3,1.33,
+402493,Deniz Ertaş,Konyaspor,G,12,1.83,23,0.91,0.92
+404443,Arda Ünyay,Galatasaray,D,0,,1,3.0,
+406159,Ali Yıldız,Hatayspor,F,0,,18,0.94,
+409535,Umut Mert Toy,Alanyaspor,D,0,,15,1.13,
+412703,Yusuf Akçiçek,Fenerbahçe,D,5,2.6,27,2.26,0.34
 412791,Gabriel Obekpa,Bodrum FK,M,0,,15,0.93,
-414142,Anthony Junior Dennis,Göztepe,M,17,1.82,3,1.0,0.82
-416100,Taylan Utku Aydın,Kasımpaşa,D,1,1.0,19,1.26,-0.26
-422404,Salih Malkoçoglu,Trabzonspor,M,0,,14,1.29,
-430449,Emirhan Yiğit,Kasımpaşa,F,0,,20,1.25,
-431888,Adnan Aktas,Kasımpaşa,D,0,,20,1.25,
-431995,Bilal Güven,Bodrum FK,F,0,,3,0.33,
-432348,Bera Ceken,Alanyaspor,F,0,,18,1.33,
-436179,Mustafa Hekimoglu,Beşiktaş,F,0,,20,1.6,
-436324,Emirhan Basyigit,Sivasspor,D,3,1.33,18,1.06,0.28
+413017,Kaan Akyazı,Konyaspor,F,0,,10,1.8,
+414142,Anthony Junior Dennis,Göztepe,M,32,1.47,4,0.75,0.72
+414662,Keny Arroyo,Beşiktaş,M,1,0.0,14,1.93,-1.93
+416100,Taylan Utku Aydın,Kasımpaşa,D,4,0.5,32,1.41,-0.91
+416281,Melih Sen,Hatayspor,D,0,,1,0.0,
+419830,Rüzgar Adiyaman,Bodrum FK,G,1,0.0,13,1.54,-1.54
+422404,Salih Malkoçoglu,Trabzonspor,M,3,1.67,27,1.41,0.26
+430449,Emirhan Yiğit,Kasımpaşa,F,0,,27,1.3,
+431888,Adnan Aktas,Kasımpaşa,D,0,,36,1.31,
+431995,Bilal Güven,Bodrum FK,F,0,,18,1.22,
+432348,Bera Ceken,Alanyaspor,F,0,,19,1.42,
+436179,Mustafa Hekimoglu,Beşiktaş,F,6,1.83,30,1.7,0.13
+436324,Emirhan Basyigit,Sivasspor,D,5,0.8,31,1.0,-0.2
 436450,Motez Nourani,Adana Demirspor,M,0,,8,0.12,
-437786,Ege Yildirim,Göztepe,D,0,,14,1.79,
+437451,Yusuf Inci,Kasımpaşa,M,1,0.0,8,1.5,-1.5
+437786,Ege Yildirim,Göztepe,D,0,,32,1.38,
 441549,Burak Kavraz,Başakşehir,D,0,,5,2.0,
-441998,Sinan Alkas,Kasımpaşa,F,0,,20,1.25,
-442300,Demir Sarıcalı,Hatayspor,G,0,,19,0.53,
+441997,Muhammed Ayes,Kasımpaşa,F,0,,1,0.0,
+441998,Sinan Alkas,Kasımpaşa,F,0,,36,1.31,
+442300,Demir Sarıcalı,Hatayspor,G,1,0.0,35,0.74,-0.74
 442303,Harun Toprak,Antalyaspor,D,0,,14,1.43,
-442408,Murat Uğur Eser,Adana Demirspor,G,0,,14,0.5,
-442410,Deniz Eren Donmezer,Adana Demirspor,G,11,0.64,9,0.11,0.53
-443739,Hamza Güreler,Başakşehir,D,10,1.5,10,1.4,0.1
-445967,Yakup Arda Kilic,Beşiktaş,F,0,,12,1.17,
-448426,Muhammed Sinan Kaya,Sivasspor,M,0,,20,1.1,
-451828,Haluk Mustafa Tan,Samsunspor,D,0,,18,2.0,
-451830,Huseyin Maldar,Eyüpspor,F,0,,10,2.0,
+442408,Murat Uğur Eser,Adana Demirspor,G,4,0.25,26,0.46,-0.21
+442410,Deniz Eren Donmezer,Adana Demirspor,G,18,0.61,17,0.12,0.49
+443739,Hamza Güreler,Başakşehir,D,11,1.36,24,1.62,-0.26
+445967,Yakup Arda Kilic,Beşiktaş,F,0,,29,1.55,
+448426,Muhammed Sinan Kaya,Sivasspor,M,0,,24,0.96,
+449011,Emre Koroglu,Samsunspor,M,0,,1,0.0,
+451828,Haluk Mustafa Tan,Samsunspor,D,0,,21,1.9,
+451830,Huseyin Maldar,Eyüpspor,F,0,,25,1.36,
 451845,Arda Yavuz,Eyüpspor,D,0,,1,1.0,
-451883,Mehmet Talha Seker,Sivasspor,M,0,,18,1.11,
-454288,Oguzhan Aksoy,Sivasspor,F,0,,13,1.15,
-456146,Ozan Demirbağ,Adana Demirspor,F,2,1.5,15,0.27,1.23
-457999,Emir Dadük,Hatayspor,G,0,,2,0.0,
+451883,Mehmet Talha Seker,Sivasspor,M,0,,36,0.97,
+453916,Muhammet Ali Apaydin,Alanyaspor,M,0,,6,1.83,
+454255,Erdem Çalık,Eyüpspor,M,0,,12,1.08,
+454288,Oguzhan Aksoy,Sivasspor,F,1,0.0,27,1.0,-1.0
+456146,Ozan Demirbağ,Adana Demirspor,F,9,0.56,24,0.33,0.22
+456649,Serkan Kaan Sarman,Sivasspor,G,0,,6,0.67,
+457999,Emir Dadük,Hatayspor,G,1,3.0,16,0.81,2.19
 463101,Onuralp Çakıroğlu,Trabzonspor,M,0,,1,3.0,
 466971,Çinar Arbay,Eyüpspor,M,0,,1,3.0,
-468474,Batuhan Özgan,Kayserispor,D,0,,16,0.88,
+468474,Batuhan Özgan,Kayserispor,D,0,,32,1.31,
 469545,Sercan Kaya,Eyüpspor,M,0,,1,1.0,
+471384,Samet Duyur,Adana Demirspor,F,0,,12,0.42,
+472963,Halit Acun,Başakşehir,D,0,,3,1.33,
+474618,Arda Berk Özüarap,Beşiktaş,D,0,,9,1.78,
+475204,Arda Ercan,Göztepe,G,0,,14,1.07,
+475205,Emir Enes Araz,Göztepe,M,0,,1,3.0,
 475602,Yunus Emre Atakaya,Kasımpaşa,D,0,,20,1.25,
-479721,Ahmet Doğan Yıldırım,Trabzonspor,G,0,,1,1.0,
-480400,Yaman Suakar,Kasımpaşa,M,0,,20,1.25,
+478076,Emir Gundogdu,Konyaspor,G,0,,1,0.0,
+478077,Egemen Aydın,Konyaspor,G,0,,2,0.0,
+479721,Ahmet Doğan Yıldırım,Trabzonspor,G,0,,30,1.43,
+480400,Yaman Suakar,Kasımpaşa,M,0,,26,1.23,
 480405,Mehmet İlhan,Antalyaspor,F,0,,2,0.5,
 480872,Eymen Yurdcu,Sivasspor,M,0,,1,1.0,
-482604,Şant Kazancı,Kasımpaşa,G,0,,17,1.24,
+482604,Şant Kazancı,Kasımpaşa,G,0,,20,1.4,
 483136,Aegean Albayrak,Kasımpaşa,G,0,,1,3.0,
-484100,Kadir Karayigit,Adana Demirspor,D,0,,18,0.44,
+484100,Kadir Karayigit,Adana Demirspor,D,0,,34,0.41,
 491471,Hamza Baltaci,Sivasspor,D,0,,1,1.0,
 491472,Muhammed Kiraz,Sivasspor,M,0,,2,0.5,
-492270,Berat Luş,Galatasaray,F,0,,1,3.0,
+492270,Berat Luş,Galatasaray,F,0,,7,2.71,
 492544,Mustafa Tetik,Sivasspor,M,0,,1,0.0,
-493965,Arda Ozturk,Trabzonspor,D,0,,2,1.5,
+493962,Muhammet Can Aktas,Trabzonspor,G,0,,5,1.2,
+493963,Erol Can Colak,Trabzonspor,G,0,,1,1.0,
+493965,Arda Ozturk,Trabzonspor,D,0,,22,1.59,
+493968,Boran Baskan,Trabzonspor,M,0,,10,1.6,
 496446,Barış Nazlı,Sivasspor,F,0,,2,3.0,
-497164,Taha Özmert,Antalyaspor,F,0,,7,1.86,
-498073,Ali Tarkan,Samsunspor,D,0,,5,1.6,
+496868,Taha Emre Ince,Trabzonspor,D,0,,1,3.0,
+497164,Taha Özmert,Antalyaspor,F,0,,27,1.33,
+497528,Muzaffer Utku Eriş,Konyaspor,D,0,,7,1.71,
+497533,Kayra Cihan,Kayserispor,D,1,0.0,14,1.79,-1.79
+497535,Necip Özer,Kayserispor,M,0,,1,1.0,
+497536,Arda Kaya,Kayserispor,F,0,,1,0.0,
+497539,Burak Arslan,Kayserispor,M,0,,7,1.29,
+498073,Ali Tarkan,Samsunspor,D,0,,18,1.44,
 498233,Efe Yavman,Göztepe,F,0,,7,1.86,
-498252,Ahmet Yilmaz,Adana Demirspor,M,0,,11,0.64,
+498252,Ahmet Yilmaz,Adana Demirspor,M,0,,17,0.53,
 499052,Yilmaz Cin,Sivasspor,M,0,,1,0.0,
+499159,Islam Aydın,Alanyaspor,F,0,,2,3.0,
 500082,Yigit Ekiz,Fenerbahçe,M,0,,1,3.0,
+500088,Engin Biterge,Fenerbahçe,G,0,,14,2.14,
 501857,Ogulcan Basol,Bodrum FK,D,0,,9,0.56,
 501958,Bahtiyar Aras Ozden,Kasımpaşa,M,0,,4,1.5,
 502473,Baran Çetin,Bodrum FK,D,0,,1,0.0,
-502557,Batuhan Uzgul,Eyüpspor,D,0,,8,2.12,
+502557,Batuhan Uzgul,Eyüpspor,D,0,,21,1.33,
 502558,Suleyman Emre Atali,Eyüpspor,D,0,,1,1.0,
-502961,Nejdet Nezir Bilin,Alanyaspor,M,0,,1,0.0,
-502999,Yigit Ali Buz,Hatayspor,D,1,0.0,0,,
+502903,Efe Berat Törüz,Samsunspor,G,0,,1,3.0,
+502904,Timur Bulbul,Samsunspor,G,0,,1,1.0,
+502961,Nejdet Nezir Bilin,Alanyaspor,M,0,,12,1.42,
+502999,Yigit Ali Buz,Hatayspor,D,2,0.0,18,0.94,-0.94
+503002,Nevzat Gezer,Gaziantep FK,M,0,,4,0.75,
 503700,Hasan Yalçi,Kayserispor,G,0,,1,0.0,
-503988,Hasan Ürkmez,Antalyaspor,M,0,,5,0.2,
-504064,İsmai̇l Zobu,Hatayspor,M,0,,1,0.0,
+503891,Cagan Tas,Gaziantep FK,F,0,,1,1.0,
+503940,Berkay Muratoglu,Kasımpaşa,D,0,,11,1.36,
+503941,Daghan Erdogan,Kasımpaşa,M,0,,3,0.33,
+503988,Hasan Ürkmez,Antalyaspor,M,0,,10,0.9,
+504064,İsmai̇l Zobu,Hatayspor,M,0,,20,0.85,
 504142,Mustafa Dogru,Gaziantep FK,F,0,,1,3.0,
-504201,Mustafa Yigit Durmaz,Adana Demirspor,G,0,,1,3.0,
-505018,Deniz Aksoy,Hatayspor,M,0,,1,0.0,
-505210,Arda Erdursun,Sivasspor,G,0,,1,1.0,
-505211,Berkay Topdemir,Antalyaspor,M,0,,4,1.0,
-505259,Tibet Durakcay,Göztepe,F,0,,2,1.5,
-505906,Hüseyin Şen,Alanyaspor,F,0,,1,0.0,
-507614,Alperen Öztaş,Kayserispor,F,0,,1,1.0,
+504201,Mustafa Yigit Durmaz,Adana Demirspor,G,0,,21,0.43,
+505018,Deniz Aksoy,Hatayspor,M,0,,20,0.85,
+505210,Arda Erdursun,Sivasspor,G,0,,19,0.84,
+505211,Berkay Topdemir,Antalyaspor,M,0,,19,1.21,
+505259,Tibet Durakcay,Göztepe,F,0,,18,1.06,
+505906,Hüseyin Şen,Alanyaspor,F,0,,5,1.2,
+507614,Alperen Öztaş,Kayserispor,F,0,,17,1.71,
+507642,Omer Karslioglu,Alanyaspor,M,0,,1,3.0,
+507643,Taha Celik,Alanyaspor,M,0,,1,3.0,
+508266,Abdoulaye Yoro,Başakşehir,F,0,,1,1.0,
+511298,Berk Can Yildizli,Kasımpaşa,F,0,,5,1.0,
+511335,Yusuf Karademir,Alanyaspor,M,0,,9,1.56,
+513286,Hasan Yakub İlçin,Antalyaspor,M,1,0.0,9,1.22,-1.22
+515492,Baran Demir,Bodrum FK,G,0,,1,0.0,
+515608,Ali Arda Yildiz,Adana Demirspor,D,1,1.0,9,0.33,0.67
+515609,Yusuf Bugra Demirkiran,Adana Demirspor,D,2,2.0,8,0.0,2.0
+515610,Gokdeniz Tunc,Adana Demirspor,F,1,1.0,9,0.33,0.67
+518793,Eren Fidan,Adana Demirspor,G,0,,1,0.0,
+518794,Demir Yavuz,Adana Demirspor,M,0,,8,0.5,
+518795,Sefa Gülay,Adana Demirspor,M,0,,8,0.5,
+519236,Ersin Aydemir,Hatayspor,F,0,,7,1.0,
+519294,Korkmazcan Dernek,Kayserispor,D,0,,1,1.0,
+519920,Ali Eren Öztürk,Trabzonspor,G,0,,1,3.0,
+521018,Eyup Degirmenci,Samsunspor,M,0,,1,3.0,
+521024,Aykut Sarikaya,Adana Demirspor,D,0,,1,0.0,
+521716,Beytullah Gezer,Adana Demirspor,M,0,,4,1.0,
+522647,Ali Osman Kalın,Gaziantep FK,F,0,,2,1.0,
+522669,Arda Altun,Antalyaspor,F,0,,2,0.0,
+522691,Ali Fidan,Adana Demirspor,D,0,,2,2.0,
+523052,Ali Demirbilek,Antalyaspor,M,0,,1,0.0,
+523091,Muhammed Baltaci,Rizespor,M,0,,1,3.0,
+523092,Deniz Yasar,Rizespor,F,0,,1,3.0,
+523093,Berkay Irsad Göç,Hatayspor,M,0,,1,0.0,
+523095,Ismail Esat Buga,Konyaspor,M,0,,1,0.0,
+523096,Ekin Ciftci,Alanyaspor,D,0,,1,3.0,
+523097,Diyar Zengin,Adana Demirspor,F,0,,1,1.0,
+523098,Ibrahim Kagan Alkis,Gaziantep FK,G,0,,1,1.0,

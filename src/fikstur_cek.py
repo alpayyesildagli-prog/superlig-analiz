@@ -1,3 +1,4 @@
+from ayarlar import SEZON
 import json
 import os
 import sys
@@ -26,6 +27,9 @@ def fiksturu_kaydet(sezon):
         return
 
     maclar = veri["response"]
+    if not maclar:  # sezon henüz açıklanmamışsa ya da plan erişim vermiyorsa eski dosyayı ezme
+        print(f"{sezon} sezonu için maç gelmedi, dosya değiştirilmedi.")
+        return
     dosya = DATA_KLASORU / f"fikstur_{sezon}.json"
     with open(dosya, "w", encoding="utf-8") as f:
         json.dump(maclar, f, ensure_ascii=False, indent=2)
@@ -40,5 +44,5 @@ def fiksturu_kaydet(sezon):
 
 
 if __name__ == "__main__":
-    sezon = int(sys.argv[1]) if len(sys.argv) > 1 else 2024
+    sezon = int(sys.argv[1]) if len(sys.argv) > 1 else SEZON
     fiksturu_kaydet(sezon)

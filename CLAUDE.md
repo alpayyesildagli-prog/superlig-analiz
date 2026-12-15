@@ -73,6 +73,7 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `src/gorsel_liste.py` | **Ortak liste görseli şablonu** (`liste_gorseli`): 1-2 grup, satırda sıra, logo, ad + alt yazı, sayı sütunları, çubuk. **Kapaklı düzen** (`kapak={...}`, 11 Aralık, kullanıcı isteği): üstte listenin liderinin maç fotoğrafı, zemine eriyen geçiş, altında lider + değeri, altında 5'er kişilik liste. Fotoğraf `gorseller/fotolar/<oyuncu_id>.jpg` (gitignore'da), yoksa yer tutucu. Örnek: `python src/gorsel_buyuk_mac.py --kapak`. Satır boyu satır sayısına göre ayarlanır; `ortak_olcek=False` ile her grubun çubuğu kendi ölçeğinde. Uzun başlıklar `tema.yeni_kart`'ta otomatik küçülür |
 | `src/harman.py` | Harman istatistik içeriklerinin analizi (7 CSV): `hem_cok`, `sirk_silah`, `gecit`, `temiz_sert`, `bitirici`, `kisir`, `super_yedek` (+ `super_yedek_takim`). Argüman: min dakika (varsayılan 900) |
 | `src/gorsel_harman.py` | Bu 7 içeriğin görselleri (`gorseller/<ad>_2024.png`). Önce `harman.py` çalıştırılır. Veri eksikken alt bilgide "ÖN İZLEME x/342 maç" yazar. `--kapak`: liderin fotoğraflı kapaklı hali (`<ad>_2024_kapak.png`, 5'er kişi); foto kaynakları `FOTO_KAYNAK` sözlüğünde. Temiz Sertler'in lideri Tolga Kalender Eylül 2026'da hayatını kaybetti (haberler): o içerikte fotoğraflı kapak yok (`FOTO_YOK`) |
+| `src/ayarlar.py` | **Sezon ayarı** (`SEZON`, `SEZON_ADI`); ortam değişkeni `SEZON` ile değişir, varsayılan 2024 |
 | `src/sportmonks.py` | Sportmonks API v3 ortak bağlantı modülü (token `SPORTMONKS_TOKEN`) |
 | `src/sm_kesif.py` | Sportmonks keşif: sezon, açık include'lar, örnek maç, tip tanımları (`data/sm/`) |
 | `src/xg_testi.py` | Tek maçın **takım** istatistiklerini (`/fixtures/statistics`) yazar, 1 istek. xG'nin varlığını kanıtlamak için yazıldı |
@@ -81,6 +82,16 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 
 ## Bütçe kararı (15 Aralık 2026, kullanıcı): veri için en fazla **15–20 $/ay**, tek lig yeter
 Sportmonks kayıt ekranında görülen fiyatlar: Pro 249 €, xG Basic Pro'da 99 € / Starter'da ~19 €; Starter + xG Basic ≈ 50 $/ay → bütçe dışı, **Sportmonks'tan vazgeçildi** (abonelik tamamlanmadı). Bütçeye uyan seçenek **API-Football Pro (~19 $/ay)**: güncel sezon + mevcut kodumuz neredeyse aynen çalışır; oyuncu xG/xA yok (takım xG var, oyuncu için kilit pas vekil). Aşağıdaki Sportmonks kodu ileride bütçe büyürse diye duruyor.
+
+## 2026 sezonuna geçiş (15 Aralık 2026, kod HAZIR, Pro bekleniyor)
+- **Sezon tek yerden:** `src/ayarlar.py` → `SEZON` (varsayılan 2024) ve `SEZON_ADI` ("2024-25"). Bütün betikler dosya yollarını ve görsellerdeki sezon yazısını buradan alır. Başka sezon için kod değişmez, `SEZON` ortam değişkeni yeter (PowerShell: `$env:SEZON = "2026"`). Yeniden düzenleme sonrası 2024 çıktıları eski kodla bire bir aynı çıktı (test edildi).
+- **Robot:** sezonu GitHub repo değişkeni `SEZON`'dan okur (yoksa 2024). Her gün önce **fikstürü yeniler** (güncel sezonda yeni biten maçlar için; boş/erişimsiz gelirse eski dosyayı ezmez), sonra oyuncu → olay → takım ist. Elle çalıştırırken girilen limit üç adımın hepsine uygulanır.
+- **Pro alındığı gün yapılacaklar:**
+  1. API-Football panelinde Pro'ya geç (anahtar aynı kalmalı; değişirse GitHub secret `API_FOOTBALL_KEY` ve Windows değişkeni güncellenir).
+  2. GitHub → Settings → Secrets and variables → Actions → **Variables** → New repository variable: `SEZON` = `2026`.
+  3. Actions → "Günlük maç verisi" → Run workflow, limit **400** (biriken maçlar tek seferde; Pro günde 7.500 istek).
+  4. Bilgisayarda analiz için: `$env:SEZON = "2026"` sonra betikler. Kalıcı yapmak istenirse Windows kullanıcı değişkeni.
+  5. İlk veriyle kontrol: oyuncu alanları ve takım xG'si 2026'da da eksiksiz geliyor mu?
 
 ## Sportmonks'a geçiş (15 Aralık 2026, ASKIDA: bütçe kararıyla vazgeçildi)
 Amaç: 2026-27 sezonunu ücretsiz denemede çekmek, oyuncu xG'sini ve alanları görmek, sonra ödeme kararı.
@@ -94,7 +105,7 @@ Amaç: 2026-27 sezonunu ücretsiz denemede çekmek, oyuncu xG'sini ve alanları 
 - Her gün **03:15 UTC (TR 06:15)** çalışıyor, `mac_verisi_cek.py`'yi 90 limitle çalıştırıp `data/maclar` klasörünü `github-actions[bot]` adıyla commit'liyor.
 - Elle çalıştırma: Actions → "Günlük maç verisi" → Run workflow (limit girilebilir).
 - Anahtar repo Actions secret'ı olan `API_FOOTBALL_KEY`'den geliyor.
-- 11 Aralık 2026: **oyuncu verisi tamamlandı (342/342)**; olaylar ve takım istatistiği devam ediyor. Oyuncu verisi tahmini **11 Aralık**, takım verisi ~**15 Aralık**.
+- 15 Aralık 2026: oyuncu verisi 342/342, **olaylar 342/342 (tamam)**, takım istatistiği 163/342 (tahmini ~17 Aralık). Oyuncu verisi tahmini **11 Aralık**, takım verisi ~**15 Aralık**.
 - **Kurallar:**
   - `mac_verisi_cek.py` **elle çalıştırılmayacak**, yoksa robotla çakışır.
   - TR 03:00–06:15 arası API kullanılmayacak, robotun kotası yenmesin.

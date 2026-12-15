@@ -10,6 +10,7 @@ bugün kaç istek kaldığına bakar ve en fazla (kalan - YEDEK) kadar çeker.
 
 Kullanım: python src/takim_ist_cek.py [limit]   (varsayılan 90)
 """
+from ayarlar import SEZON
 import json
 import os
 import sys
@@ -83,4 +84,4 @@ def istatistikleri_cek(sezon, limit):
 
 if __name__ == "__main__":
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else 90
-    istatistikleri_cek(2024, limit)
+    istatistikleri_cek(SEZON, limit)

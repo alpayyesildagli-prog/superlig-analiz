@@ -10,6 +10,7 @@ Kullanım:
     ... ax üzerine çiz ...
     kaydet(fig, "gorseller/dosya.png", kaynak="Veri: API-Football")
 """
+from ayarlar import SEZON
 from pathlib import Path
 
 import matplotlib
@@ -47,7 +48,7 @@ plt.rcParams.update({
 LOGO_KLASORU = Path("gorseller/logolar")  # .gitignore'da: logolar repoya girmez
 
 
-def logo(takim_adi, sezon=2024):
+def logo(takim_adi, sezon=SEZON):
     """Takımın logosunu döndürür (ilk seferde API-Football'un medya adresinden indirir).
 
     SADECE PROTOTİP: Logolar kulüplerin tescilli markası. Yayın öncesi kaldırılacak.

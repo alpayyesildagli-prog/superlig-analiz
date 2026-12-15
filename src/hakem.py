@@ -11,6 +11,7 @@ hukuki risk taşır). Penaltı sayısı oyuncu verisindeki "penaltı kazandı" a
 Kullanım: python src/hakem.py [min_mac]   (varsayılan 8)
 Çıktı:    data/hakem_2024.csv, data/derbi_hakem_2024.csv
 """
+from ayarlar import SEZON
 import sys
 
 import pandas as pd
@@ -42,7 +43,7 @@ genel = genel.join(d)
 genel["faul_basina_kart"] = (genel["sari"] + genel["kirmizi"]) / genel["faul"]
 genel["ev_galibiyet"] = (100 * genel["ev_galibiyet"]).round(0)
 genel = genel.round(2).sort_values("mac", ascending=False)
-genel.to_csv("data/hakem_2024.csv", encoding="utf-8-sig")
+genel.to_csv(f"data/hakem_{SEZON}.csv", encoding="utf-8-sig")
 
 print(f"Fikstür: {len(f)} maç, oyuncu verisi: {len(mac_top)} maç.\n")
 print(f"HAKEM KARNESİ (en az {MIN_MAC} maç; kart/faul/penaltı maç başına):")
@@ -63,6 +64,6 @@ sutunlar = ["tarih", "ev", "skor", "dep", "hakem", "ev_sari", "dep_sari", "ev_ki
             "ev_faul", "dep_faul", "ev_penalti", "dep_penalti"]
 derbi = derbi.sort_values("tarih")[sutunlar]
 derbi["tarih"] = derbi["tarih"].dt.strftime("%d.%m.%Y")
-derbi.to_csv("data/derbi_hakem_2024.csv", encoding="utf-8-sig", index=False)
+derbi.to_csv(f"data/derbi_hakem_{SEZON}.csv", encoding="utf-8-sig", index=False)
 print(f"DERBİ KARNESİ ({len(derbi)} maç; boş hücre = oyuncu verisi henüz çekilmedi):")
 print(derbi.to_string(index=False))

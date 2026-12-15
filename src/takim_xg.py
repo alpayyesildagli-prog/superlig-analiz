@@ -15,7 +15,7 @@ from pathlib import Path
 
 import pandas as pd
 
-SEZON = 2024
+from ayarlar import SEZON  # sezon tek yerden: src/ayarlar.py
 FIKSTUR = Path(f"data/fikstur_{SEZON}.json")
 IST_KLASORU = Path(f"data/takim_ist/{SEZON}")
 EN_COK_GOL = 10  # Poisson hesabında bakılacak en yüksek gol sayısı
