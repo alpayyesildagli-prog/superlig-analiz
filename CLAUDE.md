@@ -79,7 +79,10 @@ Bu dosyayı Claude Code her oturumun başında otomatik okur. Projenin geçmişi
 | `.github/workflows/mac_verisi.yml` | GitHub Actions robotu |
 | `.devcontainer/devcontainer.json` | Yeni Codespace'lerde `requirements.txt`'yi ve Claude Code'u (CLI + VS Code eklentisi) otomatik kurar |
 
-## Sportmonks'a geçiş (15 Aralık 2026, kullanıcı kararı: 14 günlük ücretsiz denemeyle başla)
+## Bütçe kararı (15 Aralık 2026, kullanıcı): veri için en fazla **15–20 $/ay**, tek lig yeter
+Sportmonks kayıt ekranında görülen fiyatlar: Pro 249 €, xG Basic Pro'da 99 € / Starter'da ~19 €; Starter + xG Basic ≈ 50 $/ay → bütçe dışı, **Sportmonks'tan vazgeçildi** (abonelik tamamlanmadı). Bütçeye uyan seçenek **API-Football Pro (~19 $/ay)**: güncel sezon + mevcut kodumuz neredeyse aynen çalışır; oyuncu xG/xA yok (takım xG var, oyuncu için kilit pas vekil). Aşağıdaki Sportmonks kodu ileride bütçe büyürse diye duruyor.
+
+## Sportmonks'a geçiş (15 Aralık 2026, ASKIDA: bütçe kararıyla vazgeçildi)
 Amaç: 2026-27 sezonunu ücretsiz denemede çekmek, oyuncu xG'sini ve alanları görmek, sonra ödeme kararı.
 - Anahtar: `SPORTMONKS_TOKEN` ortam değişkeni (Windows kullanıcı değişkeni; robot için GitHub secret). Koda yazılmaz.
 - `src/sportmonks.py`: ortak bağlantı (`istek`, `hepsi` sayfalama), Süper Lig = 600.
